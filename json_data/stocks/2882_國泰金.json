@@ -6,16 +6,23 @@
     "sub_industries": [
       "金控",
       "壽險銀行證券",
-      "金控與壽險銀行"
+      "金控與壽險銀行",
+      "壽險與金控龍頭"
     ],
     "theme_tags": [
       "獲利創歷史新高",
       "FVOCI超亮眼",
       "前十月賺逾千億",
       "前10月獲利加計FVOCI處分損益達2,457億元、調整後EPS 16.5元",
-      "總經理李長庚對股利5元以上表示當然期望更高"
+      "總經理李長庚對股利5元以上表示當然期望更高",
+      "萬寶上調2026年預估EPS至8元"
     ],
     "classification_history": [
+      {
+        "date": "2026-11-30",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "萬寶2026年預估EPS上調"
+      },
       {
         "date": "2026-11-27",
         "source": "萬寶晚報-今晚爆個股",
@@ -24,12 +31,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-27",
+    "as_of_date": "2026-11-30",
     "close_price": 102.0,
-    "est_eps_2026": 7.2,
+    "est_eps_2026": 8.0,
     "est_pe": 14.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-30",
+      "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
+      "title": "萬寶投顧上調國泰金2026年預估EPS至8.0元",
+      "est_eps": 8.0,
+      "content": "萬寶投顧精選圖表(Key Charts)最新調整，上調國泰金(2882) 2026年預估EPS至8.0元。",
+      "key_points": [
+        "2026年預估EPS上調至8.0元"
+      ]
+    },
     {
       "date": "2026-11-27",
       "source_file": "reports/11月份/萬寶晚報-11_27.pdf",

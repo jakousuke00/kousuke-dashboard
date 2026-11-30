@@ -4,18 +4,43 @@
   "industry_profile": {
     "main_industry": "工業電腦",
     "sub_industries": [
-      "POS系統/支付整合"
+      "POS系統/支付整合",
+      "IPC-POS機系統與餐飲零售自動化"
     ],
     "theme_tags": [
       "獲利創高",
-      "支付整合"
+      "支付整合",
+      "10月營收年增48.8%",
+      "2026估EPS 11.0元、本益比10.1倍"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-11-28",
+        "source": "萬寶產業報告-IPC工業電腦",
+        "category_mentioned": "IPC-POS機"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13"
+    "as_of_date": "2026-11-28",
+    "close_price": 111.0,
+    "est_eps_2026": 11.0,
+    "est_pe": 10.1
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-28",
+      "source_file": "reports/11月份/萬寶產業報告-1128(萬寶晚報贈品).pdf",
+      "title": "10月營收年增48.8%、近5日上漲6.73%收111元，萬寶估2026年EPS 11.0元(P/E 10.1倍)",
+      "close_price": 111.0,
+      "est_eps": 11.0,
+      "est_pe": 10.1,
+      "content": "11/27收盤111.00元，近5日上漲6.73%，10月營收年增48.8%。萬寶研究部預估2026年EPS 11.0元，預估本益比僅10.1倍。",
+      "key_points": [
+        "10月營收年增48.8%",
+        "2026估EPS 11.0元(P/E 10.1倍)"
+      ]
+    },
     {
       "date": "2026-11-13",
       "content": "估EPS 11元。受惠美洲市場強勁及支付整合產品放量，Q3 EPS 2.72元年增74%，前三季EPS 8.65元創同期新高並超越歷年任一全年。支付整合在手訂單已超今年全年業績，明年料況已掌握。",

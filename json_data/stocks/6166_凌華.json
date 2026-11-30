@@ -5,16 +5,43 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "邊緣AI",
-      "機器人與智慧製造"
+      "機器人與智慧製造",
+      "邊緣AI運算平台與工業電腦"
     ],
     "theme_tags": [
       "前三季獲利年增2.17倍",
-      "超越去年全年"
+      "超越去年全年",
+      "10月營收年增57.1%、今年累計年增44.1%",
+      "近5日上漲9.97%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-11-28",
+        "source": "萬寶產業報告-IPC工業電腦",
+        "category_mentioned": "IPC工業電腦"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-11-28",
+    "close_price": 80.5,
+    "est_eps_2026": 6.0,
+    "est_pe": 13.4
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-11-28",
+      "source_file": "reports/11月份/萬寶產業報告-1128(萬寶晚報贈品).pdf",
+      "title": "10月營收年增57.1%、今年累計年增44.1%，近5日上漲9.97%獲外資買超，2026估EPS 6.0元(P/E 13.4倍)",
+      "close_price": 80.5,
+      "est_eps": 6.0,
+      "est_pe": 13.4,
+      "content": "近5日上漲9.97%收80.50元；10月營收年增57.1%，今年累計年增44.1%。近5日外資買超170張，以萬寶預估2026年EPS 6.0元計算，預估本益比13.4倍。",
+      "key_points": [
+        "10月營收年增57.1%、累計年增44.1%",
+        "萬寶估2026年EPS 6.0元(P/E 13.4倍)"
+      ]
+    },
     {
       "report_date": "2026-11-06",
       "source_section": "今晚爆個股",

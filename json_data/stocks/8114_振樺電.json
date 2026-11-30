@@ -5,14 +5,23 @@
     "main_industry": "電腦周邊",
     "sub_industries": [
       "POS機",
-      "產業物聯網"
+      "產業物聯網",
+      "IPC-POS機與KIOSK",
+      "AI半導體檢測設備主板"
     ],
     "theme_tags": [
       "前三季賺逾股本",
       "半導體測試物聯",
-      "歐美市場成長"
+      "歐美市場成長",
+      "10月營收年增38.2%",
+      "2026估EPS 14.0元、本益比10.3倍"
     ],
     "classification_history": [
+      {
+        "date": "2026-11-28",
+        "source": "萬寶產業報告-IPC工業電腦",
+        "category_mentioned": "IPC-POS機"
+      },
       {
         "date": "2026-10-29",
         "source": "萬寶晚報-10_29",
@@ -21,11 +30,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-29",
+    "as_of_date": "2026-11-28",
     "est_eps_2026": 14.0,
-    "est_pe": 12.0
+    "est_pe": 10.3,
+    "close_price": 144.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-28",
+      "source_file": "reports/11月份/萬寶產業報告-1128(萬寶晚報贈品).pdf",
+      "title": "10月營收年增38.2%、近5日上漲7.46%收144元，萬寶估2026年EPS 14.0元(P/E 10.3倍)",
+      "close_price": 144.0,
+      "est_eps": 14.0,
+      "est_pe": 10.3,
+      "content": "11/27收盤144.00元，近5日上漲7.46%，10月營收年增38.2%，近5日外資買超32張。萬寶研究部預估2026年EPS 14.0元，預估本益比僅10.3倍。",
+      "key_points": [
+        "10月營收年增38.2%",
+        "2026估EPS 14.0元(P/E 10.3倍)"
+      ]
+    },
     {
       "date": "2026-10-29",
       "source_file": "萬寶晚報-10_29.pdf",

@@ -4,14 +4,22 @@
   "industry_profile": {
     "main_industry": "金融保險產業",
     "sub_industries": [
-      "公股金控"
+      "公股金控",
+      "公股金控與銀行"
     ],
     "theme_tags": [
       "獲利創高",
       "10大抗跌股",
-      "累計營收年增23%"
+      "累計營收年增23%",
+      "MSCI半年度權重調整尾盤急拉7.47%居全市場第1",
+      "尾盤爆量17,365張占全天43%"
     ],
     "classification_history": [
+      {
+        "date": "2026-11-30",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "MSCI半年度權重調整尾盤拉升股"
+      },
       {
         "date": "2026-11-19",
         "source": "萬寶晚報-10大抗跌股",
@@ -20,11 +28,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-19",
-    "close_price": 48.85,
-    "est_eps_2026": 2.3
+    "as_of_date": "2026-11-30",
+    "close_price": 45.3,
+    "est_eps_2026": 2.3,
+    "est_pe": 19.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-30",
+      "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
+      "title": "MSCI半年度權重調整生效，尾盤急拉7.47%收45.3元居21檔尾盤做價股第1名，2026估EPS 2.3元",
+      "close_price": 45.3,
+      "est_eps": 2.3,
+      "est_pe": 19.7,
+      "content": "11/30 MSCI半年度權重調整生效，華南金尾盤急拉7.47%(全天大漲7.47%)收45.30元，居21檔尾盤拉升股第1名，尾盤成交量達17,365張(占全天成交量40,700張之43%)。萬寶預估2026年EPS 2.3元。",
+      "key_points": [
+        "MSCI生效尾盤急拉7.47%收45.3元居冠",
+        "2026估EPS 2.3元"
+      ]
+    },
     {
       "date": "2026-11-19",
       "source_file": "reports/11月份/萬寶晚報-11_19.pdf",

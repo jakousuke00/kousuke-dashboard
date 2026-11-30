@@ -1,0 +1,35 @@
+{
+  "stock_id": "3289",
+  "stock_name": "宜特",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "半導體可靠度驗證與太空輻射測試"
+    ],
+    "theme_tags": [
+      "SpaceX太空算力與FCC去中化雙重紅利"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-11-30",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "檢測"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-11-30"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-11-30",
+      "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
+      "title": "SpaceX Starmind衛星結合175kW高功率運算機櫃，2028~2031密集部署期恰與FCC限制中國實驗室新制重疊，檢測族群迎雙重紅利",
+      "content": "法人指出，SpaceX的Starmind衛星結合175kW高功率運算機櫃(單顆搭載72顆GPU及36顆CPU)，2028至2031年密集部署期恰與FCC限制中國實驗室新制生效重疊，台灣檢測族群迎太空算力與FCC去中化雙重紅利。",
+      "key_points": [
+        "SpaceX Starmind單星搭載72顆GPU與36顆CPU(175kW)",
+        "2028~2031部署期重疊FCC限制中國實驗室新制"
+      ]
+    }
+  ]
+}

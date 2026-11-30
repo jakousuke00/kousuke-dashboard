@@ -5,15 +5,22 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "生技新藥與醫材",
-      "硼中子捕獲治療BNCT"
+      "硼中子捕獲治療BNCT",
+      "加速器型硼中子捕獲治療(AB-BNCT)設備與臨床"
     ],
     "theme_tags": [
       "BNCT",
       "質子治療",
       "東南亞擴張",
-      "2026估EPS上調至-2.7元"
+      "2026估EPS上調至-2.7元",
+      "萬寶上調2026年預估EPS至-2.7元"
     ],
     "classification_history": [
+      {
+        "date": "2026-11-30",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "萬寶2026年預估EPS上調"
+      },
       {
         "date": "2026-11-25",
         "source": "萬寶晚報-2026年預估表",
@@ -22,10 +29,20 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-25",
+    "as_of_date": "2026-11-30",
     "est_eps_2026": -2.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-30",
+      "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
+      "title": "萬寶投顧上調禾榮科2026年預估EPS至-2.7元",
+      "est_eps": -2.7,
+      "content": "萬寶投顧精選圖表(Key Charts)最新調整，上調禾榮科(7799) 2026年預估EPS至-2.7元。",
+      "key_points": [
+        "2026年預估EPS上調至-2.7元"
+      ]
+    },
     {
       "date": "2026-11-25",
       "source_file": "reports/11月份/萬寶晚報-11_25.pdf",

@@ -9,9 +9,16 @@
     "theme_tags": [
       "10大抗跌股",
       "前三季EPS 3.11元",
-      "稅後淨利年增30.67%"
+      "稅後淨利年增30.67%",
+      "MSCI半年度權重調整尾盤急拉4.12%居第4",
+      "全天大漲6.63%收53.1元"
     ],
     "classification_history": [
+      {
+        "date": "2026-11-30",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "MSCI半年度權重調整尾盤拉升股"
+      },
       {
         "date": "2026-11-20",
         "source": "萬寶晚報-今晚爆個股",
@@ -25,11 +32,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-20",
-    "close_price": 49.6,
-    "est_eps_2026": 4.0
+    "as_of_date": "2026-11-30",
+    "close_price": 53.1,
+    "est_eps_2026": 4.0,
+    "est_pe": 13.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-30",
+      "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
+      "title": "MSCI生效尾盤急拉4.12%(全天大漲6.63%)收53.1元，2026估EPS 4.0元(P/E 13.3倍)",
+      "close_price": 53.1,
+      "est_eps": 4.0,
+      "est_pe": 13.3,
+      "content": "11/30 MSCI生效尾盤急拉4.12%(全天大漲6.63%)收53.10元，尾盤成交15,176張(占全天27,768張之55%)。萬寶預估2026年EPS 4.0元。",
+      "key_points": [
+        "MSCI生效尾盤急拉4.12%收53.1元",
+        "2026估EPS 4.0元(P/E 13.3倍)"
+      ]
+    },
     {
       "date": "2026-11-20",
       "source_file": "reports/11月份/萬寶晚報-11_20.pdf",

@@ -4,19 +4,44 @@
   "industry_profile": {
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
-      "資安與工業電腦"
+      "資安與工業電腦",
+      "強固型工業平板與國防醫療IPC"
     ],
     "theme_tags": [
       "邊緣AI",
       "國防軍工",
-      "無人載具"
+      "無人載具",
+      "10月營收年增17.4%",
+      "2026估EPS 10.0元、本益比13.5倍"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-11-28",
+        "source": "萬寶產業報告-IPC工業電腦",
+        "category_mentioned": "IPC工業電腦"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-10"
+    "as_of_date": "2026-11-28",
+    "close_price": 134.5,
+    "est_eps_2026": 10.0,
+    "est_pe": 13.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-28",
+      "source_file": "reports/11月份/萬寶產業報告-1128(萬寶晚報贈品).pdf",
+      "title": "10月營收年增17.4%、近5日上漲6.75%收134.5元，萬寶估2026年EPS 10.0元(P/E 13.5倍)",
+      "close_price": 134.5,
+      "est_eps": 10.0,
+      "est_pe": 13.5,
+      "content": "11/27收盤134.50元，近5日上漲6.75%，10月營收年增17.4%(月減34.2%)。萬寶研究部預估2026年EPS 10.0元，預估本益比13.5倍。",
+      "key_points": [
+        "10月營收年增17.4%",
+        "2026估EPS 10.0元(P/E 13.5倍)"
+      ]
+    },
     {
       "date": "2026-11-10",
       "source": "今晚爆個股",

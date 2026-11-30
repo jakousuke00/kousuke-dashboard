@@ -7,15 +7,23 @@
       "航太維修與零組件製造",
       "航太維修與機體引擎零組件",
       "航太維修與製造",
-      "無人機"
+      "無人機",
+      "航太維修與機體製造",
+      "軍用商規無人機"
     ],
     "theme_tags": [
       "2026估EPS上調至9.6元",
       "2027維修產能全數被預訂",
       "合約價調升3-5%",
-      "2026估EPS下調至8.8元"
+      "2026估EPS下調至8.8元",
+      "萬寶調整2026年預估EPS為8.8元"
     ],
     "classification_history": [
+      {
+        "date": "2026-11-30",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "萬寶2026年預估EPS下調"
+      },
       {
         "date": "2026-11-27",
         "source": "萬寶晚報-2026年預估表",
@@ -34,12 +42,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-27",
+    "as_of_date": "2026-11-30",
     "est_eps_2026": 8.8,
     "close_price": 148.5,
     "est_pe": 15.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-30",
+      "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
+      "title": "萬寶投顧調整長榮航太2026年預估EPS為8.8元",
+      "est_eps": 8.8,
+      "content": "萬寶投顧精選圖表(Key Charts)最新調整，長榮航太(2645) 2026年預估EPS調整為8.8元。",
+      "key_points": [
+        "2026年預估EPS調整為8.8元"
+      ]
+    },
     {
       "date": "2026-11-27",
       "source_file": "reports/11月份/萬寶晚報-11_27.pdf",

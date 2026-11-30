@@ -1,0 +1,42 @@
+{
+  "stock_id": "3236",
+  "stock_name": "千如",
+  "industry_profile": {
+    "main_industry": "被動元件產業",
+    "sub_industries": [
+      "電感與濾波器元件"
+    ],
+    "theme_tags": [
+      "近5日大漲18.74%居被動元件第2",
+      "10月營收年增17.7%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-11-29",
+        "source": "萬寶產業報告-被動元件",
+        "category_mentioned": "被動元件-電感"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-11-29",
+    "close_price": 32.0,
+    "est_eps_2026": 1.0,
+    "est_pe": 32.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-11-29",
+      "source_file": "reports/11月份/萬寶產業報告-1129(萬寶晚報贈品).pdf",
+      "title": "近5日強彈18.74%收32.00元，10月營收年增17.7%，2026估EPS 1.0元",
+      "close_price": 32.0,
+      "est_eps": 1.0,
+      "est_pe": 32.0,
+      "content": "11/27收盤32.00元，近5日大漲18.74%居表列第二，10月營收年增17.7%。萬寶研究部預估2026年EPS 1.0元(預估本益比32.0倍)。",
+      "key_points": [
+        "近5日大漲18.74%",
+        "10月營收年增17.7%、估EPS 1.0元"
+      ]
+    }
+  ]
+}

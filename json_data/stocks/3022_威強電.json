@@ -5,20 +5,46 @@
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
       "工業電腦",
-      "資安與工業電腦"
+      "資安與工業電腦",
+      "醫療與網通工業電腦",
+      "IPC-博弈"
     ],
     "theme_tags": [
       "醫療IPC",
       "網通ODM",
       "網通專案",
-      "北美專案"
+      "北美專案",
+      "10月營收年增11.9%",
+      "2026估EPS 7.5元、本益比僅9.0倍"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-11-28",
+        "source": "萬寶產業報告-IPC工業電腦",
+        "category_mentioned": "IPC工業電腦"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-10"
+    "as_of_date": "2026-11-28",
+    "close_price": 67.3,
+    "est_eps_2026": 7.5,
+    "est_pe": 9.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-28",
+      "source_file": "reports/11月份/萬寶產業報告-1128(萬寶晚報贈品).pdf",
+      "title": "10月營收年增11.9%、近5日上漲4.18%收67.3元，萬寶估2026年EPS 7.5元、本益比僅9.0倍",
+      "close_price": 67.3,
+      "est_eps": 7.5,
+      "est_pe": 9.0,
+      "content": "11/27收盤67.30元，近5日上漲4.18%，10月營收年增11.9%(月減38.2%)。萬寶研究部預估2026年EPS 7.5元，預估本益比僅9.0倍，為表列IPC最低。",
+      "key_points": [
+        "10月營收年增11.9%",
+        "2026估EPS 7.5元(P/E僅9.0倍)"
+      ]
+    },
     {
       "date": "2026-11-10",
       "source": "今晚爆個股",

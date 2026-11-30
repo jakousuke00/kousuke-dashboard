@@ -6,12 +6,19 @@
     "sub_industries": [
       "被動元件",
       "保護元件",
-      "天線"
+      "天線",
+      "高頻電感與天線保護元件"
     ],
     "theme_tags": [
-      "華新科集團"
+      "華新科集團",
+      "AI用MLCC與被動元件缺口延伸至明年上半年"
     ],
     "classification_history": [
+      {
+        "date": "2026-11-30",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "被動元件"
+      },
       {
         "date": "2026-10-01",
         "source": "萬寶晚報-1001",
@@ -20,12 +27,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-01",
+    "as_of_date": "2026-11-30",
     "close_price": 80.3,
     "est_eps_2026": 2.0,
     "est_pe": 40.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-11-30",
+      "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
+      "title": "TrendForce指AI用MLCC缺口由GPU主板延伸至CPU電源、交換器及光通訊模組，美系CSP已簽2027年長約，明年Q1中高容與網通特規品漲勢延續",
+      "content": "TrendForce指出，MLCC需求「AI強、消費弱」分化擴大，AI伺服器訂單穩健使明年Q1淡季仍季增約5%；AI用MLCC缺口由GPU主板延伸至CPU電源、交換器及光通訊模組，延續至2027上半年，美系CSP已簽2027年長約，明年首季中高容與網通特規品漲勢延續。",
+      "key_points": [
+        "AI用MLCC缺口延伸至CPU電源、交換器與光通訊模組",
+        "美系CSP已簽2027年長約、明年Q1中高容漲勢延續"
+      ]
+    },
     {
       "date": "2026-10-01",
       "source_file": "萬寶晚報-1001.pdf",
