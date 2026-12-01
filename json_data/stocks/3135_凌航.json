@@ -5,16 +5,23 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "記憶體模組",
-      "記憶體與模組"
+      "記憶體與模組",
+      "記憶體模組與AI邊緣運算儲存"
     ],
     "theme_tags": [
       "Q3 EPS 9.14元創高",
       "前三季賺3個股本",
       "AI伺服器",
       "國家磐石獎",
-      "企業級SSD"
+      "企業級SSD",
+      "萬寶下修2026 EPS至40元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "記憶體"
+      },
       {
         "date": "2026-10-22",
         "source": "萬寶晚報-10_22",
@@ -23,11 +30,21 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11",
-    "est_eps_2026": 45.0,
+    "as_of_date": "2026-12-01",
+    "est_eps_2026": 40.0,
     "est_pe": 3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "萬寶投顧最新精選圖表調降2026年EPS預估至40元",
+      "est_eps": 40.0,
+      "content": "在12/1萬寶晚報「萬寶投顧2026年預估」精選圖表中，調降凌航2026年預估EPS至40元。",
+      "key_points": [
+        "萬寶調降2026年EPS預估至40元"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "阿樂情報站",

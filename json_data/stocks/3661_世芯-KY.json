@@ -13,7 +13,9 @@
       "客製化晶片(ASIC)",
       "AI客製化晶片(ASIC)設計服務",
       "AI ASIC晶片設計服務龍頭",
-      "AI ASIC晶片設計服務"
+      "AI ASIC晶片設計服務",
+      "AI ASIC設計服務",
+      "AWS Trainium供應鏈"
     ],
     "theme_tags": [
       "AI晶片",
@@ -51,9 +53,17 @@
       "10月單月賺10.11元",
       "11/30亮燈漲停3,950元領軍ASIC反攻",
       "三大法人買超639張(+25.22億元)",
-      "看好世芯-KY與聯發科比價行情(ASIC > GPU)"
+      "看好世芯-KY與聯發科比價行情(ASIC > GPU)",
+      "12/1股價正式超車聯發科",
+      "Trainium 4朝台積電2奈米推進",
+      "主動型ETF獲6檔基金加碼"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-頭版 / 今晚HOT NEWS",
+        "category_mentioned": "IC設計 / ASIC"
+      },
       {
         "date": "2026-11-30",
         "source": "萬寶晚報-頭版主筆室",
@@ -107,12 +117,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-30",
+    "as_of_date": "2026-12-01",
     "close_price": 3950.0,
     "est_eps_2026": 120.0,
     "est_pe": 26.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "股價超車聯發科！亞馬遜自研晶片Trainium對外銷售且Trainium 4朝2奈米推進，三大法人買超65.24億元",
+      "est_eps": 120.0,
+      "content": "12/1世芯-KY股價正式超越聯發科(2454)，市場預估其2026全年EPS 120元大於聯發科的72元；亞馬遜準備將自研AI晶片Trainium對外銷售(2027年底潛在年化規模可望達千億美元)，隨Trainium 4朝台積電2奈米量產時程底定，世芯-KY為最受惠IC設計廠。12/1三大法人買超1,542張(+65.24億元，上市買超金額第2)，主動型ETF獲6檔基金加碼。",
+      "key_points": [
+        "股價正式超車聯發科、Trainium 4朝2奈米推進",
+        "三大法人買超65.24億元、主動ETF獲6檔加碼"
+      ]
+    },
     {
       "date": "2026-11-30",
       "source_file": "reports/11月份/萬寶晚報-11_30.pdf",

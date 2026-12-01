@@ -1,0 +1,43 @@
+{
+  "stock_id": "4561",
+  "stock_name": "健椿",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "精密主軸",
+      "工具機零組件"
+    ],
+    "theme_tags": [
+      "10月營收年增68.0%、月增20.4%",
+      "外資近5日買超569張"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶產業報告-工具機",
+        "category_mentioned": "工具機零組件"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-01",
+    "close_price": 44.6,
+    "est_eps_2026": 2.8,
+    "est_pe": 15.9
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶產業報告-1201(萬寶晚報贈品).pdf",
+      "title": "10月營收年增68.0%、月增20.4%，近5日上漲8.78%收44.60元，萬寶估2026 EPS 2.8元(P/E 15.9倍)",
+      "close_price": 44.6,
+      "est_eps": 2.8,
+      "est_pe": 15.9,
+      "content": "12/1收盤44.60元，近5日上漲8.78%；10月營收年增68.0%、月增20.4%，外資近5日買超569張。萬寶研究部預估2026年EPS 2.8元，預估本益比15.9倍。",
+      "key_points": [
+        "10月營收年增68.0%、月增20.4%",
+        "萬寶估2026 EPS 2.8元(P/E 15.9倍)"
+      ]
+    }
+  ]
+}

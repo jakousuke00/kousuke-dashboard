@@ -6,19 +6,39 @@
     "sub_industries": [
       "光波長分合波器WDM",
       "高密度光跳接線",
-      "CPO模組零件"
+      "CPO模組零件",
+      "矽光子CPO光被動元件與光纖套件"
     ],
     "theme_tags": [
       "邁威爾台鏈",
       "三大法人櫃買買超第六",
-      "800G模組分波"
+      "800G模組分波",
+      "萬寶下修2026 EPS至6.6元"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-精選圖表 / 籌碼排行",
+        "category_mentioned": "光通訊"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-03"
+    "as_of_date": "2026-12-01",
+    "est_eps_2026": 6.6
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "萬寶投顧調降2026年EPS預估至6.6元，12/1三大法人賣超333張(-1.37億元)",
+      "est_eps": 6.6,
+      "content": "在12/1萬寶晚報精選圖表中，調降波若威2026年預估EPS至6.6元；12/1上櫃三大法人賣超333張(-1.37億元)。",
+      "key_points": [
+        "萬寶調降2026年EPS預估至6.6元",
+        "12/1三大法人賣超1.37億元"
+      ]
+    },
     {
       "date": "2026-11-03",
       "source_file": "萬寶晚報-11_03.pdf",

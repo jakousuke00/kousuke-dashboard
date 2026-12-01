@@ -14,7 +14,9 @@
       "水冷板與分歧管",
       "氫能燃料電池",
       "燃料電池",
-      "燃料電池/液冷散熱"
+      "燃料電池/液冷散熱",
+      "氫燃料電池Hot Box機構件",
+      "AI資料中心液冷散熱"
     ],
     "theme_tags": [
       "水冷散熱",
@@ -28,9 +30,17 @@
       "抗跌反彈",
       "燃料電池",
       "SMR",
-      "Q3單季EPS前十"
+      "Q3單季EPS前十",
+      "12/1漲停1,110元",
+      "SpaceX擬採Bloom Energy 4.3GW燃料電池+甲骨文2.45GW",
+      "Q3 EPS 5.7元創新高"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-今晚爆個股 / 10檔千金股低檔彈幅",
+        "category_mentioned": "燃料電池 / 散熱"
+      },
       {
         "date": "2026-10-02",
         "source": "萬寶晚報-10_02",
@@ -44,12 +54,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13",
-    "close_price": 1510.0,
-    "est_eps_2026": 20.0,
-    "est_pe": 76.0
+    "as_of_date": "2026-12-01",
+    "close_price": 1110.0,
+    "est_eps_2026": 22.0,
+    "est_pe": 50.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "SpaceX德州Starbase擬採4.3GW Bloom燃料電池！高力Q3 EPS 5.7元創高，12/1漲停收1,110元(估EPS 22元)",
+      "close_price": 1110.0,
+      "est_eps": 22.0,
+      "est_pe": 50.0,
+      "content": "12/1強勢漲停收1,110元(+9.90%、量544張)。SpaceX計畫採用Bloom Energy燃料電池系統(4.3GW)為德州Starbase 240億美元AI資料中心供電，甲骨文亦擬裝設最高2.45GW；Bloom Energy產能規劃由2025年1GW擴至5GW，可望大舉帶動高力零組件訂單成長。高力Q3 EPS 5.7元、前三季14.39元均創同期新高，看好進入未來3~5年營運倍增期。估EPS 22元(P/E 50倍)。",
+      "key_points": [
+        "SpaceX與甲骨文導入Bloom Energy燃料電池帶動訂單",
+        "Q3 EPS 5.7元創新高、未來3~5年進入倍增期"
+      ]
+    },
     {
       "date": "2026-11-13",
       "content": "11/13新公布Q3單季EPS 5.7元（年增101.4%）居上市第9，季營收37.4億元年增109.6%、毛利率28.3%、淨利率14.2%。",

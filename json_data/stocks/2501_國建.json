@@ -9,9 +9,15 @@
     ],
     "theme_tags": [
       "2026估EPS上調至3.3元",
-      "萬寶上調2026年預估EPS至3.3元"
+      "萬寶上調2026年預估EPS至3.3元",
+      "萬寶調升2026 EPS至3.3元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "房地產/營造"
+      },
       {
         "date": "2026-11-30",
         "source": "萬寶晚報-Key Charts",
@@ -25,10 +31,20 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-30",
+    "as_of_date": "2026-12-01",
     "est_eps_2026": 3.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "萬寶投顧最新精選圖表調升2026年EPS預估至3.3元",
+      "est_eps": 3.3,
+      "content": "在12/1萬寶晚報「萬寶投顧2026年預估」精選圖表中，調升國建2026年預估EPS至3.3元。",
+      "key_points": [
+        "萬寶調升2026年EPS預估至3.3元"
+      ]
+    },
     {
       "date": "2026-11-30",
       "source_file": "reports/11月份/萬寶晚報-11_30.pdf",

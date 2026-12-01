@@ -6,16 +6,35 @@
     "sub_industries": [
       "AI PC",
       "電競筆電",
-      "集團小金雞"
+      "集團小金雞",
+      "NB/PC品牌"
     ],
     "theme_tags": [
       "Q3獲利年增92%",
-      "高層世代交替"
+      "高層世代交替",
+      "Q3底存貨972億元"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "NB/PC產業"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-12-01"
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "四大PC品牌Q3底存貨創歷史新高，宏碁Q3底存貨達972億元",
+      "content": "因應PC關鍵零組件價格高漲及策略性備料，四大PC品牌Q3底存貨合計逼近8,600億元創歷史新高，其中宏碁第三季底存貨為972億元。",
+      "key_points": [
+        "Q3底存貨972億元因應零組件漲價與備料"
+      ]
+    },
     {
       "report_date": "2026-11-06",
       "source_section": "今晚爆個股",

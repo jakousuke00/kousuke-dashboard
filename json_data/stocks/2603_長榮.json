@@ -24,9 +24,15 @@
       "船隊擴充",
       "10月營收年增96.1%",
       "近20日成交值569.9億運輸之首",
-      "股價淨值比0.83倍"
+      "股價淨值比0.83倍",
+      "Q3 EBIT利潤率35.3%居全球第三"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "航運"
+      },
       {
         "date": "2026-11-21",
         "source": "萬寶產業報告-陸海空運輸",
@@ -50,12 +56,21 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-21",
+    "as_of_date": "2026-12-01",
     "close_price": 233.0,
     "est_eps_2026": 50.0,
     "est_pe": 6.8
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "Alphaliner統計Q3貨櫃航商EBIT利潤率達35.3%居全球第三",
+      "content": "Alphaliner統計全球前九大貨櫃航商Q3營業利潤約132億美元、季年雙增逾2倍，其中長榮EBIT利潤率達35.3%名列全球第三。",
+      "key_points": [
+        "Q3 EBIT利潤率35.3%名列全球第三"
+      ]
+    },
     {
       "date": "2026-11-21",
       "source_file": "reports/11月份/萬寶產業報告-1121(萬寶晚報贈品).pdf",

@@ -11,7 +11,9 @@
       "高階PCB",
       "IC載板",
       "AI伺服器載板",
-      "HDI與AI伺服器板"
+      "HDI與AI伺服器板",
+      "ABF高階載板",
+      "輝達Vera/Rubin AI載板"
     ],
     "theme_tags": [
       "ABF載板",
@@ -33,9 +35,16 @@
       "2027年ABF產能增三成",
       "資本支出537億",
       "長約洽談",
-      "10月營收年增67.6%"
+      "10月營收年增67.6%",
+      "12/1連兩日漲停領軍載板反攻",
+      "取得輝達Vera CPU與Rubin GPU載板份額"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-01",
+        "source": "萬寶晚報-頭版 / 今晚產業新聞",
+        "category_mentioned": "ABF載板"
+      },
       {
         "date": "2026-11-26",
         "source": "萬寶產業報告-網通/電信產業",
@@ -79,12 +88,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-26",
+    "as_of_date": "2026-12-01",
     "close_price": 643.0,
     "est_eps_2026": 24.5,
     "est_pe": 26.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-01",
+      "source_file": "reports/12月份/萬寶晚報-12_01.pdf",
+      "title": "連兩日亮燈漲停領軍載板族群！受惠Ibiden轉攻EMIB與輝達擴單Vera/Rubin高階載板",
+      "content": "12/1欣興連兩日漲停領軍載板一改11月弱勢陰霾。受惠日本Ibiden部分產能轉向英特爾EMIB先進封裝，輝達加強與台灣載板供應鏈合作，台廠已取得Vera CPU載板份額、次世代Rubin GPU載板可望擴大供貨，欣興2027年高階載板供貨比重可望提升。惟12/1三大法人賣超1,776張(-13.87億元)、00406A調節1,000張。",
+      "key_points": [
+        "連兩日漲停領軍載板反攻",
+        "2027年輝達Vera/Rubin高階載板供貨比重提升"
+      ]
+    },
     {
       "date": "2026-11-26",
       "source_file": "reports/11月份/萬寶產業報告-1126(萬寶晚報贈品).pdf",
