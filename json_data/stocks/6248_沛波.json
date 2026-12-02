@@ -4,15 +4,40 @@
   "industry_profile": {
     "main_industry": "傳產製造、營建航運與利基消費",
     "sub_industries": [
-      "鋼筋加工與配送"
+      "鋼筋加工與配送",
+      "鋼筋加工買賣"
     ],
     "theme_tags": [
-      "Q3獲利年增56.8%"
+      "Q3獲利年增56.8%",
+      "買回2,000張庫藏股全數轉讓員工",
+      "連8年配發現金股利配發率近八成"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "鋼鐵"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-12-02",
+    "est_eps_2026": 1.4,
+    "est_pe": 12.0
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "實施2,000張庫藏股全數轉讓員工！前三季EPS 1.01元、連8年配息，估EPS 1.4元(P/E 12倍)",
+      "est_eps": 1.4,
+      "est_pe": 12.0,
+      "content": "台鋼集團旗下沛波董事會通過11/30至明年1/26買回2,000張庫藏股(區間10.85~24.42元，總額約4,884萬元)全數轉讓員工。前三季EPS 1.01元、9月底每股淨值22.36元，已連續8年配現金股利(2025年EPS 1.53元配1.22元)。萬寶估EPS 1.4元(P/E 12倍)。",
+      "key_points": [
+        "買回2,000張庫藏股全數轉讓員工",
+        "前三季EPS 1.01元、每股淨值22.36元、估EPS 1.4元"
+      ]
+    },
     {
       "report_date": "2026-11-06",
       "source_section": "今晚爆個股",

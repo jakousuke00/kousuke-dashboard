@@ -28,9 +28,15 @@
       "Q3單季EPS前十",
       "千金股高點以來回檔-67%",
       "11/24漲停1465元",
-      "萬寶下修2026 EPS至55元"
+      "萬寶下修2026 EPS至55元",
+      "萬寶2026年預估EPS下調至55元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-萬寶投顧2026年預估調整",
+        "category_mentioned": "EPS預估下調"
+      },
       {
         "date": "2026-12-01",
         "source": "萬寶晚報-精選圖表 / 籌碼排行",
@@ -54,12 +60,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-01",
+    "as_of_date": "2026-12-02",
     "est_eps_2026": 55.0,
     "est_pe": 38.0,
     "close_price": 1465.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "萬寶研究部下調2026年預估EPS至55元",
+      "est_eps": 55.0,
+      "content": "12/2萬寶晚報「萬寶投顧2026年預估」統計，將弘塑2026年預估EPS下調至55元。",
+      "key_points": [
+        "萬寶2026年預估EPS下調至55元"
+      ]
+    },
     {
       "date": "2026-12-01",
       "source_file": "reports/12月份/萬寶晚報-12_01.pdf",

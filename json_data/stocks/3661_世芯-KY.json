@@ -56,9 +56,16 @@
       "看好世芯-KY與聯發科比價行情(ASIC > GPU)",
       "12/1股價正式超車聯發科",
       "Trainium 4朝台積電2奈米推進",
-      "主動型ETF獲6檔基金加碼"
+      "主動型ETF獲6檔基金加碼",
+      "AWS發表Trainium3SR搭SRAM並擬外售ASIC",
+      "昨日大漲後外資獲利調節重挫7%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-頭版 / 籌碼排行",
+        "category_mentioned": "AI ASIC"
+      },
       {
         "date": "2026-12-01",
         "source": "萬寶晚報-頭版 / 今晚HOT NEWS",
@@ -117,12 +124,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-01",
+    "as_of_date": "2026-12-02",
     "close_price": 3950.0,
     "est_eps_2026": 120.0,
     "est_pe": 26.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "AWS年度大會發表Trainium3SR(T3搭SRAM)並擬外售ASIC有利中長線；昨日大漲後12/2遭獲利調節重挫7%",
+      "content": "亞馬遜AWS本週年度大會發表Trainium3SR(透過T3晶片搭配SRAM提升推論性能)並宣布對外銷售ASIC晶片，有利與AWS深度綁定的世芯-KY；惟昨日大漲後12/2遭遇短線外資獲利了結賣壓重挫7%，三大法人賣超385張(-15.12億元，上市賣超金額第7)。",
+      "key_points": [
+        "AWS推Trainium3SR搭SRAM並外售ASIC有利長線",
+        "12/2遭遇短線獲利調節重挫7%、法人賣超15.12億元"
+      ]
+    },
     {
       "date": "2026-12-01",
       "source_file": "reports/12月份/萬寶晚報-12_01.pdf",

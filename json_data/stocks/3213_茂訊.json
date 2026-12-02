@@ -16,9 +16,15 @@
       "列入台灣自產無人機供鏈",
       "國防標案增溫",
       "獲利優質",
-      "萬寶調升2026 EPS至13元"
+      "萬寶調升2026 EPS至13元",
+      "萬寶2026年預估EPS上調至13元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-萬寶投顧2026年預估調整",
+        "category_mentioned": "EPS預估上調"
+      },
       {
         "date": "2026-12-01",
         "source": "萬寶晚報-精選圖表",
@@ -32,12 +38,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-01",
+    "as_of_date": "2026-12-02",
     "close_price": 82.5,
     "est_eps_2026": 13.0,
     "est_pe": 11.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "萬寶研究部上調2026年預估EPS至13元",
+      "est_eps": 13.0,
+      "content": "12/2萬寶晚報「萬寶投顧2026年預估」統計，將茂訊2026年預估EPS調升至13元。",
+      "key_points": [
+        "萬寶2026年預估EPS上調至13元"
+      ]
+    },
     {
       "date": "2026-12-01",
       "source_file": "reports/12月份/萬寶晚報-12_01.pdf",

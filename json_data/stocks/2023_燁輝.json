@@ -1,0 +1,35 @@
+{
+  "stock_id": "2023",
+  "stock_name": "燁輝",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "鍍面鋼廠"
+    ],
+    "theme_tags": [
+      "外銷鍍面鋼廠受惠美國鋼價大漲"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "鋼鐵"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-02"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "美國熱軋鋼價創近四年新高且台亞鋼價差優勢顯著，外銷鍍面鋼廠受惠最深",
+      "content": "受美國50%鋼鋁關稅及AI資料中心、電力基建搶鋼推升美國熱軋鋼捲衝破每噸1,430美元，亞洲鋼材加計關稅運費仍較美國便宜約440美元，外銷鍍面鋼廠燁輝受惠最深。",
+      "key_points": [
+        "美國鋼價創近四年新高，亞洲鋼材仍具價差優勢",
+        "外銷鍍面鋼廠受惠最深"
+      ]
+    }
+  ]
+}

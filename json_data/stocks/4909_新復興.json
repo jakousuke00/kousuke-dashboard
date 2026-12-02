@@ -1,0 +1,39 @@
+{
+  "stock_id": "4909",
+  "stock_name": "新復興",
+  "industry_profile": {
+    "main_industry": "網通/電信與光通訊",
+    "sub_industries": [
+      "低軌衛星高頻天線板"
+    ],
+    "theme_tags": [
+      "低軌衛星跌深反彈漲停收35元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-四大類18檔強勢漲停族群",
+        "category_mentioned": "低軌衛星"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-02",
+    "close_price": 35.0,
+    "est_eps_2026": -0.5
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "低軌衛星題材激勵漲停收35元(今年仍跌41%)，萬寶估2026 EPS -0.5元",
+      "close_price": 35.0,
+      "est_eps": -0.5,
+      "content": "12/2受低軌衛星題材帶動強勢漲停收35.00元，惟今年以來仍下跌41%，1~10月累計營收年減33%、前三季EPS -0.28元，萬寶預估2026年EPS -0.5元。",
+      "key_points": [
+        "12/2低軌衛星強勢漲停收35元",
+        "前三季EPS -0.28元、2026估EPS -0.5元"
+      ]
+    }
+  ]
+}

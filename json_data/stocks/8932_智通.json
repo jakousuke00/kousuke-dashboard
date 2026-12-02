@@ -5,7 +5,8 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "遊戲",
-      "海外FinTech與軟體服務"
+      "海外FinTech與軟體服務",
+      "AIDC算力資料中心與企業軟體"
     ],
     "theme_tags": [
       "海外遊戲金流",
@@ -14,9 +15,16 @@
       "外資買超",
       "印度FinTech",
       "Letul股權交割",
-      "OPPO及realme預載"
+      "OPPO及realme預載",
+      "斥資上限2,800萬美元投資馬來西亞AIDC業者SKYVAST",
+      "威剛已簽約承租2,016kW"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "AIDC資料中心"
+      },
       {
         "date": "2026-10-25",
         "source": "萬寶產業報告-1025",
@@ -35,12 +43,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-25",
-    "close_price": 89.2,
-    "est_eps_2026": 2.5,
-    "est_pe": 35.7
+    "as_of_date": "2026-12-02",
+    "close_price": 53.5,
+    "est_eps_2026": 2.3,
+    "est_pe": 23.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "投資馬來西亞AIDC業者SKYVAST(上限2,800萬美元)，威剛已簽約承租2,016kW，估EPS 2.3元(P/E 23倍)",
+      "close_price": 53.5,
+      "est_eps": 2.3,
+      "est_pe": 23.0,
+      "content": "12/2收盤53.5元(+1.13%，量6,885張)。董事會通過策略投資馬來西亞AIDC業者SKYVAST DATA，預估投入上限2,800萬美元進軍當地AI資料中心市場。SKYVAST位於賽城資料中心聚落，首期規劃4MW容量，威剛(3260)已簽約承租2,016kW，其餘鎖定台歐美企業客戶，採機房託管及AI Cloud算力服務雙線並進。萬寶估EPS 2.3元(P/E 23倍)。",
+      "key_points": [
+        "投入上限2,800萬美元策略投資馬來西亞AIDC業者SKYVAST",
+        "首期4MW威剛已簽約承租2,016kW、估EPS 2.3元"
+      ]
+    },
     {
       "date": "2026-10-25",
       "source_file": "萬寶產業報告-1025(萬寶晚報贈品).pdf",

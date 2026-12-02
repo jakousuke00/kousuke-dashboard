@@ -16,7 +16,9 @@
       "燃料電池",
       "燃料電池/液冷散熱",
       "氫燃料電池Hot Box機構件",
-      "AI資料中心液冷散熱"
+      "AI資料中心液冷散熱",
+      "電源儲能",
+      "Bloom Energy燃料電池HotBox與液冷CDU"
     ],
     "theme_tags": [
       "水冷散熱",
@@ -33,9 +35,17 @@
       "Q3單季EPS前十",
       "12/1漲停1,110元",
       "SpaceX擬採Bloom Energy 4.3GW燃料電池+甲骨文2.45GW",
-      "Q3 EPS 5.7元創新高"
+      "Q3 EPS 5.7元創新高",
+      "傳SpaceX採用Bloom Energy燃料電池激勵連2日漲停",
+      "千金股唯一漲停收1,220元",
+      "今年漲幅111%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-頭版 / 四大類18檔強勢漲停族群",
+        "category_mentioned": "電源儲能"
+      },
       {
         "date": "2026-12-01",
         "source": "萬寶晚報-今晚爆個股 / 10檔千金股低檔彈幅",
@@ -54,12 +64,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-01",
-    "close_price": 1110.0,
+    "as_of_date": "2026-12-02",
+    "close_price": 1220.0,
     "est_eps_2026": 22.0,
-    "est_pe": 50.0
+    "est_pe": 55.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "千金股唯一連二日漲停收1,220元！受Bloom Energy大漲18%及SpaceX燃料電池商機激勵，今年漲111%",
+      "close_price": 1220.0,
+      "est_eps": 22.0,
+      "est_pe": 55.5,
+      "content": "受昨日Bloom Energy大漲18%及市場傳出SpaceX決定採用Bloom Energy燃料電池方案激勵，高力成為12/2千金股唯一強勢亮燈個股並維持連2日漲停收1,220元(今年累計漲幅111%)。1~10月累計營收年增達121%、前三季EPS 14.39元，萬寶預估2026年EPS 22.0元(本益比55.5倍)。",
+      "key_points": [
+        "千金股唯一連兩日漲停收1,220元(今年漲111%)",
+        "1~10月營收年增121%、前三季EPS 14.39元、估2026 EPS 22元"
+      ]
+    },
     {
       "date": "2026-12-01",
       "source_file": "reports/12月份/萬寶晚報-12_01.pdf",

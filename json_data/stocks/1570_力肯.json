@@ -1,0 +1,42 @@
+{
+  "stock_id": "1570",
+  "stock_name": "力肯",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "工具機自動化設備機器人",
+      "氣動釘槍與電動工具"
+    ],
+    "theme_tags": [
+      "工具機機器人題材漲停收26.95元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-四大類18檔強勢漲停族群",
+        "category_mentioned": "工具機自動化設備機器人"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-02",
+    "close_price": 26.95,
+    "est_eps_2026": 1.0,
+    "est_pe": 27.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "工具機自動化族群逆勢漲停收26.95元！前三季EPS 0.61元、萬寶估2026 EPS 1元",
+      "close_price": 26.95,
+      "est_eps": 1.0,
+      "est_pe": 27.0,
+      "content": "受供應鏈去中化與自動化需求帶動，力肯12/2亮燈漲停收26.95元(今年跌幅收斂至-14%)；1~10月累計營收年減7%、前三季EPS 0.61元，萬寶預估2026年EPS 1.0元(本益比約27倍)。",
+      "key_points": [
+        "12/2工具機自動化族群漲停收26.95元",
+        "前三季EPS 0.61元、2026估EPS 1元"
+      ]
+    }
+  ]
+}

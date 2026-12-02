@@ -6,15 +6,24 @@
     "sub_industries": [
       "健身器材/無人載具",
       "健身器材",
-      "無人載具"
+      "無人載具",
+      "商用與家用健身器材",
+      "復健醫療設備"
     ],
     "theme_tags": [
       "轉虧為盈",
       "無人載具",
       "庫藏股2200張",
-      "前3季EPS 0.81元轉盈"
+      "前3季EPS 0.81元轉盈",
+      "切入Planet Fitness供應鏈",
+      "前三季稅後純益1.33億元轉盈"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "運動健身 / 復健醫療"
+      },
       {
         "date": "2026-11-24",
         "source": "萬寶晚報-今晚爆個股",
@@ -23,11 +32,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-24",
+    "as_of_date": "2026-12-02",
     "close_price": 18.0,
-    "est_eps_2026": 1.0
+    "est_eps_2026": 1.0,
+    "est_pe": 19.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "切入Planet Fitness供應鏈並推出HYROX商用器材！前三季轉盈賺1.33億、有信心全年轉盈(估EPS 1元)",
+      "est_eps": 1.0,
+      "est_pe": 19.0,
+      "content": "董事長林佑穎宣布切入海外大型連鎖健身房Planet Fitness供應鏈，並推出HYROX賽事組合器材開發商用新客戶(已供貨Anytime Fitness、Orangetheory等)。10月收購英國商用重訓品牌Exigo，復健醫療產品取得歐盟MDR認證並開始貢獻營收；前三季稅後純益1.33億元由虧轉盈。萬寶估EPS 1元(P/E 19倍)。",
+      "key_points": [
+        "切入Planet Fitness供應鏈、推出HYROX商用器材",
+        "前三季純益1.33億元轉盈、估EPS 1元(P/E 19倍)"
+      ]
+    },
     {
       "date": "2026-11-24",
       "source_file": "reports/11月份/萬寶晚報-11_24.pdf",

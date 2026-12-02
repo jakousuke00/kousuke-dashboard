@@ -5,13 +5,23 @@
     "main_industry": "PCB/MB產業",
     "sub_industries": [
       "低軌衛星HDI板",
-      "車用PCB"
+      "車用PCB",
+      "低軌衛星地面接收板",
+      "高階HDI板"
     ],
     "theme_tags": [
       "SpaceX台廠供應鏈",
-      "11/26亮燈漲停收33.95元"
+      "11/26亮燈漲停收33.95元",
+      "SpaceX太空算力商機連拉三根漲停",
+      "12/2收45.35元",
+      "今年漲幅68%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-四大類18檔強勢漲停族群",
+        "category_mentioned": "低軌衛星"
+      },
       {
         "date": "2026-11-26",
         "source": "萬寶晚報-SpaceX台廠供應鏈",
@@ -20,11 +30,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-26",
-    "close_price": 33.95,
+    "as_of_date": "2026-12-02",
+    "close_price": 45.35,
     "est_eps_2026": -0.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "低軌衛星地面接收板廠連拉三根漲停收45.35元！受惠SpaceX太空算力發酵，今年累計上漲68%",
+      "close_price": 45.35,
+      "est_eps": -0.7,
+      "content": "受惠SpaceX太空算力商機發酵，低軌衛星地面接收板廠燿華連拉三根漲停，12/2收45.35元、今年以來上漲68%；1~10月累計營收年增2%，前三季EPS -0.74元，萬寶預估2026年EPS -0.7元。",
+      "key_points": [
+        "受惠SpaceX太空算力連拉三根漲停收45.35元",
+        "今年漲幅68%、累計營收年增2%"
+      ]
+    },
     {
       "date": "2026-11-26",
       "source_file": "reports/11月份/萬寶晚報-11_26.pdf",

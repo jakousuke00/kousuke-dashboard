@@ -1,0 +1,40 @@
+{
+  "stock_id": "3379",
+  "stock_name": "彬台",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "工具機自動化設備機器人",
+      "食品飲料整廠自動化與AMR"
+    ],
+    "theme_tags": [
+      "機器人自動化漲停收30.9元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-四大類18檔強勢漲停族群",
+        "category_mentioned": "工具機自動化設備機器人"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-02",
+    "close_price": 30.9,
+    "est_eps_2026": 0.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "自動化設備與機器人族群漲停收30.9元，萬寶估2026 EPS 0.1元",
+      "close_price": 30.9,
+      "est_eps": 0.1,
+      "content": "12/2在工具機自動化設備機器人題材帶動下強勢漲停收30.90元(今年以來下跌34%)；1~10月累計營收年減54%、前三季EPS -0.91元，萬寶預估2026年EPS 0.1元。",
+      "key_points": [
+        "12/2自動化機器人族群漲停收30.9元",
+        "前三季EPS -0.91元、2026估EPS 0.1元"
+      ]
+    }
+  ]
+}

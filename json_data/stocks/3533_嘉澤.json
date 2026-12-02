@@ -6,14 +6,22 @@
     "sub_industries": [
       "CPU Socket與高速連接器",
       "CPU Socket插槽",
-      "連接器"
+      "連接器",
+      "AI伺服器插槽與SOCAMM連接器"
     ],
     "theme_tags": [
       "千金股高點以來回檔-51%",
       "Oak Stream新平台明年起發酵",
-      "千金股11/24漲停"
+      "千金股11/24漲停",
+      "美系券商提及受惠太空資料中心SOCAMM插槽訂單",
+      "12/2逆勢收漲3%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-02",
+        "source": "萬寶晚報-頭版",
+        "category_mentioned": "連接器 / SOCAMM"
+      },
       {
         "date": "2026-11-23",
         "source": "萬寶產業報告-連接線器",
@@ -27,11 +35,21 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-24",
+    "as_of_date": "2026-12-02",
     "close_price": 1565.0,
     "est_eps_2026": 74.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-02",
+      "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
+      "title": "美系券商看好受惠太空資料中心SOCAMM插槽(socket)訂單維持強勢，12/2逆勢收漲3%",
+      "content": "美系券商報告提及嘉澤可望受惠太空資料中心SOCAMM插槽(socket)訂單維持強勢，激勵12/2在大盤震盪回檔中逆勢收漲3%。",
+      "key_points": [
+        "美系券商看好受惠太空資料中心SOCAMM插槽訂單",
+        "12/2逆勢收漲3%"
+      ]
+    },
     {
       "date": "2026-11-24",
       "source_file": "reports/11月份/萬寶晚報-11_24.pdf",
