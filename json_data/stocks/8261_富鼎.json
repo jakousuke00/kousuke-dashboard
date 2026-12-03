@@ -4,18 +4,43 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "晶圓代工與ASIC"
+      "晶圓代工與ASIC",
+      "功率半導體MOSFET"
     ],
     "theme_tags": [
       "MOSFET",
-      "強彈前20名"
+      "強彈前20名",
+      "高檔跌深70%後反彈34%",
+      "近5日外資買超498張"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-15檔高檔跌深反彈且近五日法人買超股",
+        "category_mentioned": "跌深反彈強股"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-10"
+    "as_of_date": "2026-12-03",
+    "close_price": 113.5,
+    "est_eps_2026": 6.6,
+    "est_pe": 17.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "高檔回檔70%後自低點強彈34%收113.5元！近5日外資買超498張，估2026 EPS 6.6元",
+      "close_price": 113.5,
+      "est_eps": 6.6,
+      "est_pe": 17.2,
+      "content": "高檔至今跌幅達70%居15檔跌深反彈表之首，近期低點反彈34%收113.5元；近5日外資買超498張，前三季EPS 4.58元，萬寶預估2026年EPS 6.6元(P/E 17.2倍)。",
+      "key_points": [
+        "高檔跌幅70%、近期低點彈幅34%收113.5元",
+        "前三季EPS 4.58元、估2026 EPS 6.6元"
+      ]
+    },
     {
       "date": "2026-11-10",
       "source": "20強彈股",

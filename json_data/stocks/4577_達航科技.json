@@ -4,13 +4,20 @@
   "industry_profile": {
     "main_industry": "PCB/MB產業",
     "sub_industries": [
-      "PCB載板雷射加工機與鑽孔"
+      "PCB載板雷射加工機與鑽孔",
+      "PCB鑽孔成型設備與雷射加工"
     ],
     "theme_tags": [
       "載板客戶占比目標76%",
-      "2027年產能倍增"
+      "2027年產能倍增",
+      "PCB製程設備12/3強勢漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-頭版",
+        "category_mentioned": "PCB製程設備"
+      },
       {
         "date": "2026-11-19",
         "source": "萬寶晚報-今晚爆個股",
@@ -19,11 +26,20 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-19",
+    "as_of_date": "2026-12-03",
     "close_price": 92.7,
     "est_eps_2026": 0.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "PCB鑽孔成型設備需求升溫，12/3與大量雙雙強勢亮燈漲停",
+      "content": "12/3盤面資金大舉湧入PCB製程設備族群，鑽孔成型設備廠達航(4577)與大量(3167)雙雙亮燈漲停。",
+      "key_points": [
+        "PCB鑽孔成型設備12/3亮燈漲停"
+      ]
+    },
     {
       "date": "2026-11-19",
       "source_file": "reports/11月份/萬寶晚報-11_19.pdf",

@@ -5,12 +5,22 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "低軌衛星地面接收設備代工",
-      "EMS電子代工"
+      "EMS電子代工",
+      "高毛利ODM與AI伺服器電源",
+      "直流快充充電樁與POS"
     ],
     "theme_tags": [
-      "SpaceX台廠供應鏈"
+      "SpaceX台廠供應鏈",
+      "明年首季估優於今年同期",
+      "與康舒合作AI伺服器電源由LVDC朝HVDC發展",
+      "四大新品下半年放量"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "AI電源與ODM"
+      },
       {
         "date": "2026-11-26",
         "source": "萬寶晚報-SpaceX台廠供應鏈",
@@ -19,12 +29,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-26",
+    "as_of_date": "2026-12-03",
     "close_price": 22.5,
     "est_eps_2026": 1.4,
-    "est_pe": 16.0
+    "est_pe": 19.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "明年Q1估優於今年同期、全年毛利率看升！攜康舒推HVDC AI電源且四大新品H2放量(估EPS 1.4元)",
+      "est_eps": 1.4,
+      "est_pe": 19.0,
+      "content": "金寶持續朝高毛利產品及ODM轉型，客戶對明年Q1偏向樂觀(估優於今年同期)且全年毛利率有望恢復成長；POS機、畜牧智慧項圈、電源產品及直流快充充電樁四大新品明年下半年貢獻大於上半年；與康舒合作布局AI伺服器電源將由LVDC朝HVDC發展。泰國第14、15廠滿載，明年資本支出約30億元持平今年。萬寶估EPS 1.4元(P/E 19倍)。",
+      "key_points": [
+        "明年Q1估優於今年同期、攜康舒朝HVDC AI電源發展",
+        "四大新品明年H2放量、泰廠滿載(估EPS 1.4元)"
+      ]
+    },
     {
       "date": "2026-11-26",
       "source_file": "reports/11月份/萬寶晚報-11_26.pdf",

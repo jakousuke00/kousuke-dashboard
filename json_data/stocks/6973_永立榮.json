@@ -1,0 +1,36 @@
+{
+  "stock_id": "6973",
+  "stock_name": "永立榮",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "羊水幹細胞新藥研發"
+    ],
+    "theme_tags": [
+      "治療男性勃起功能障礙新藥UA002完成台灣Phase 2a收案",
+      "近期將公布期中數據並啟動台澳Phase 2b"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "生技新藥"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-03"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "ED羊水幹細胞新藥UA002完成台灣Phase 2a收案、近期公布期中數據並規劃啟動台澳Phase 2b",
+      "content": "永立榮(6973)表示治療男性勃起功能障礙(ED)羊水幹細胞新藥UA002已完成台灣Phase 2a全數收案，給藥後一個月未發生藥物相關嚴重不良事件，近期將公布期中數據並規劃在台灣、澳洲啟動跨國多中心Phase 2b試驗以加速國際授權(鎖定口服藥反應不佳患者，全球ED市場估由2026年35.3億美元增至2034年71.8億美元)。",
+      "key_points": [
+        "UA002完成台灣Phase 2a全數收案且安全性良好",
+        "近期公布期中數據並啟動台澳多中心Phase 2b試驗"
+      ]
+    }
+  ]
+}

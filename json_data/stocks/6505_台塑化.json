@@ -4,14 +4,21 @@
   "industry_profile": {
     "main_industry": "傳產製造、營建航運與利基消費",
     "sub_industries": [
-      "煉油與烯烴石化"
+      "煉油與烯烴石化",
+      "煉油與石化上游"
     ],
     "theme_tags": [
       "Q3 EPS 2.76元創高",
       "投信連買冠軍",
-      "EPS上修至9.6元"
+      "EPS上修至9.6元",
+      "萬寶2026年預估EPS下調至9元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-萬寶投顧2026年預估調整",
+        "category_mentioned": "EPS預估下調"
+      },
       {
         "date": "2026-10-12",
         "source": "萬寶晚報-10_12",
@@ -20,12 +27,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-12",
+    "as_of_date": "2026-12-03",
     "close_price": 108.5,
-    "est_eps_2026": 9.6,
+    "est_eps_2026": 9.0,
     "est_pe": 12.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "萬寶研究部下調2026年預估EPS至9元",
+      "est_eps": 9.0,
+      "content": "12/3萬寶晚報「萬寶投顧2026年預估」將台塑化2026年預估EPS下調至9元。",
+      "key_points": [
+        "萬寶2026年預估EPS下調至9元"
+      ]
+    },
     {
       "date": "2026-10-12",
       "source_file": "萬寶晚報-10_12.pdf",

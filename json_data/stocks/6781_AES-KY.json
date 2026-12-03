@@ -5,15 +5,23 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "BBU伺服器備援電池模組",
-      "BBU備援電池"
+      "BBU備援電池",
+      "AI伺服器BBU備援電池模組"
     ],
     "theme_tags": [
       "Q3營收52.34億元首破50億",
       "全年EPS估破50元",
       "800V高壓BBU",
-      "AGV機器人"
+      "AGV機器人",
+      "高檔跌46%後反彈30%收726元",
+      "主動型ETF新進買超53張"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-15檔高檔跌深反彈 / ETF報馬仔",
+        "category_mentioned": "跌深反彈強股"
+      },
       {
         "date": "2026-10-05",
         "source": "萬寶晚報-10_05",
@@ -22,10 +30,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-09",
-    "est_eps_2026": 50.0
+    "as_of_date": "2026-12-03",
+    "est_eps_2026": 50.0,
+    "close_price": 726.0,
+    "est_pe": 14.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "BBU指標低點反彈30%收726元並獲主動型ETF新進建倉！前三季EPS 35.95元、估2026 EPS 50元",
+      "close_price": 726.0,
+      "est_eps": 50.0,
+      "est_pe": 14.5,
+      "content": "高檔至今跌幅46%，近期低點反彈30%收726.0元；近5日外資買超140張，12/3獲主動型ETF新增買進53張。前三季EPS 35.95元，萬寶預估2026年EPS 50.0元(P/E僅14.5倍)。",
+      "key_points": [
+        "低點反彈30%收726元、獲主動ETF新進買進53張",
+        "前三季EPS 35.95元、估2026 EPS 50元(P/E 14.5倍)"
+      ]
+    },
     {
       "date": "2026-11-09",
       "source": "今晚爆個股",

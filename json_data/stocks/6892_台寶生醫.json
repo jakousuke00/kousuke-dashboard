@@ -1,0 +1,36 @@
+{
+  "stock_id": "6892",
+  "stock_name": "台寶生醫",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "細胞治療新藥與CDMO"
+    ],
+    "theme_tags": [
+      "擴大與日本泰爾茂比司特合作",
+      "膝骨關節炎幹細胞新藥Chondrochymal布局三期與商業化量產"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "細胞治療CDMO"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-03"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "擴大與日本泰爾茂合作！膝骨關節炎幹細胞新藥布局臨床三期與商業化量產並搶攻細胞治療CDMO",
+      "content": "台寶生醫(6892)擴大與日本泰爾茂集團旗下泰爾茂比司特合作，由調節性T細胞延伸至膝骨關節炎幹細胞新藥Chondrochymal，布局臨床三期及商業化量產並搶攻細胞治療CDMO商機；將評估導入Quantum Flex自動化封閉式細胞擴增系統，已完成初步小規模製程可行性評估。",
+      "key_points": [
+        "擴大與日本泰爾茂集團合作搶攻細胞治療CDMO",
+        "幹細胞新藥Chondrochymal布局臨床三期與量產"
+      ]
+    }
+  ]
+}

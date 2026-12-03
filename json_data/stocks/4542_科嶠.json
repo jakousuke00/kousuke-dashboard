@@ -4,12 +4,19 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "PCB與半導體清洗乾燥設備"
+      "PCB與半導體清洗乾燥設備",
+      "PCB烘烤與自動化乾燥設備"
     ],
     "theme_tags": [
-      "10月營收年增79%惟自結每股虧0.12元"
+      "10月營收年增79%惟自結每股虧0.12元",
+      "切入先進製程PCB烘烤設備12/3漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-頭版",
+        "category_mentioned": "PCB製程設備"
+      },
       {
         "date": "2026-11-25",
         "source": "萬寶晚報-包打聽快報",
@@ -18,9 +25,18 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-25"
+    "as_of_date": "2026-12-03"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "切入先進製程PCB烘烤設備獲資金青睞，12/3強攻漲停",
+      "content": "PCB烘烤設備方面，切入先進製程的科嶠(4542)於12/3強攻漲停。",
+      "key_points": [
+        "切入先進製程PCB烘烤設備12/3強攻漲停"
+      ]
+    },
     {
       "date": "2026-11-25",
       "source_file": "reports/11月份/萬寶晚報-11_25.pdf",

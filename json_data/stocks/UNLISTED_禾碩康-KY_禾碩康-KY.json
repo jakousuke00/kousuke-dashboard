@@ -1,0 +1,39 @@
+{
+  "stock_id": "UNLISTED_禾碩康-KY",
+  "stock_name": "禾碩康-KY",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "寵物機能性食品與保健品"
+    ],
+    "theme_tags": [
+      "12/7~12/9競拍底價89.84元(暫訂承銷價115元)、12/22上市",
+      "前三季EPS 7.42元/毛利率40.4%",
+      "打入Walmart/Petco通路"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "新股掛牌 / 寵物消費"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-03",
+    "close_price": 115.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "寵物機能食品廠12/7競拍底價89.84元(暫訂承銷115元、12/22上市)！打入Walmart/Petco、前三季EPS 7.42元",
+      "close_price": 115.0,
+      "content": "寵物機能性食品廠禾碩康-KY上市前競價拍賣2,475張(12/7~12/9競拍底價89.84元、12/11開標、12/10~14公開申購暫訂承銷價115元、12/22掛牌上市)。前三季營收14.4億元(年增19.3%)、毛利率40.4%、稅後純益2億元、EPS 7.42元；自有品牌N-BONE、Get Naked已進入Walmart、Petco等美國通路，與美國寵物牙科品牌合作逾15年。",
+      "key_points": [
+        "12/7競拍底價89.84元、暫訂承銷115元、預計12/22上市",
+        "打入Walmart/Petco美國通路，前三季EPS 7.42元(毛利率40.4%)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "stock_id": "1436",
+  "stock_name": "華友聯",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "南部建商與營建入帳"
+    ],
+    "theme_tags": [
+      "11月營收3.9億元(月增1,842.3%、年增1,275.6%)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-11月營收快報",
+        "category_mentioned": "建材營造"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-03"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "11月營收3.9億元暴衝(月增1,842.3%、年增1,275.6%)，前11月累計12億元",
+      "content": "11月營收3.9億元(上月與去年同月均為0.2億元)，單月月增1,842.3%、年增1,275.6%；前11月累計12億元(年減67.8%)。",
+      "key_points": [
+        "11月營收3.9億元，月增1,842%、年增1,276%"
+      ]
+    }
+  ]
+}

@@ -15,7 +15,8 @@
       "AI ASIC晶片設計服務龍頭",
       "AI ASIC晶片設計服務",
       "AI ASIC設計服務",
-      "AWS Trainium供應鏈"
+      "AWS Trainium供應鏈",
+      "AWS Trainium4 2奈米"
     ],
     "theme_tags": [
       "AI晶片",
@@ -58,9 +59,17 @@
       "Trainium 4朝台積電2奈米推進",
       "主動型ETF獲6檔基金加碼",
       "AWS發表Trainium3SR搭SRAM並擬外售ASIC",
-      "昨日大漲後外資獲利調節重挫7%"
+      "昨日大漲後外資獲利調節重挫7%",
+      "Trainium4唯一實體設計合作夥伴採台積電2奈米",
+      "法人估明年營收40億~50億美元",
+      "12/3強彈6.87%收4,200元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "AI ASIC"
+      },
       {
         "date": "2026-12-02",
         "source": "萬寶晚報-頭版 / 籌碼排行",
@@ -124,12 +133,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-02",
-    "close_price": 3950.0,
+    "as_of_date": "2026-12-03",
+    "close_price": 4200.0,
     "est_eps_2026": 120.0,
-    "est_pe": 26.3
+    "est_pe": 35.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "AWS Trainium4唯一實體設計夥伴(2奈米明年底量產)！法人估明年營收40~50億美元，12/3強彈6.87%收4,200元",
+      "close_price": 4200.0,
+      "est_eps": 120.0,
+      "est_pe": 35.0,
+      "content": "12/3強彈6.87%收4,200元(量2,748張)。已展開AWS新一代AI晶片Trainium4最後實作階段，為唯一實體設計合作夥伴，採台積電2奈米製程目標明年底量產、2028年全面放量(2奈米專案僅客戶及世芯可直接向台積電下單)；2027年3奈米加速器續放量加上美系新客戶專案達10億美元等級，法人估明年營收40億至50億美元。萬寶估EPS 120元(P/E 35倍)。",
+      "key_points": [
+        "Trainium4唯一實體設計夥伴(2奈米明年底量產)",
+        "法人估明年營收40~50億美元、估EPS 120元(P/E 35倍)"
+      ]
+    },
     {
       "date": "2026-12-02",
       "source_file": "reports/12月份/萬寶晚報-12_02.pdf",

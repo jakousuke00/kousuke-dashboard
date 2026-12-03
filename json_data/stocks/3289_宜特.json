@@ -4,12 +4,19 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "半導體可靠度驗證與太空輻射測試"
+      "半導體可靠度驗證與太空輻射測試",
+      "IC驗證測試與可靠度分析"
     ],
     "theme_tags": [
-      "SpaceX太空算力與FCC去中化雙重紅利"
+      "SpaceX太空算力與FCC去中化雙重紅利",
+      "高檔跌48%後反彈32%收111元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-03",
+        "source": "萬寶晚報-15檔高檔跌深反彈且近五日法人買超股",
+        "category_mentioned": "跌深反彈強股"
+      },
       {
         "date": "2026-11-30",
         "source": "萬寶晚報-今晚產業新聞",
@@ -18,9 +25,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-30"
+    "as_of_date": "2026-12-03",
+    "close_price": 111.0,
+    "est_eps_2026": 5.2,
+    "est_pe": 21.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-03",
+      "source_file": "reports/12月份/萬寶晚報-12_03.pdf",
+      "title": "近5日外資買超274張、低點反彈32%收111元，前三季EPS 4.14元、估2026 EPS 5.2元",
+      "close_price": 111.0,
+      "est_eps": 5.2,
+      "est_pe": 21.3,
+      "content": "高檔至今跌幅48%，近期低點反彈32%收111.0元；近5日外資買超274張，前三季EPS 4.14元，萬寶預估2026年EPS 5.2元(P/E 21.3倍)。",
+      "key_points": [
+        "低點反彈32%收111元、前三季EPS 4.14元",
+        "估2026 EPS 5.2元"
+      ]
+    },
     {
       "date": "2026-11-30",
       "source_file": "reports/11月份/萬寶晚報-11_30.pdf",
