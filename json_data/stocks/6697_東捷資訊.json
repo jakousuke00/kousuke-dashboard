@@ -4,18 +4,44 @@
   "industry_profile": {
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
-      "ERP/MES系統整合"
+      "ERP/MES系統整合",
+      "綜合資訊軟體服務",
+      "資安系統整合"
     ],
     "theme_tags": [
       "AI Agent",
-      "資安"
+      "資安",
+      "近5日上漲37.47%",
+      "10月營收年增8.1%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶產業報告-軟體業",
+        "category_mentioned": "資安系統整合"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13"
+    "as_of_date": "2026-12-04",
+    "close_price": 68.6,
+    "est_eps_2026": 3.0,
+    "est_pe": 22.9
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶產業報告-1204(萬寶晚報贈品).pdf",
+      "title": "近5日上漲37.47%收68.60元，萬寶估2026年EPS 3.0元(預估P/E 22.9倍)",
+      "close_price": 68.6,
+      "est_eps": 3.0,
+      "est_pe": 22.9,
+      "content": "東捷資訊(6697)12/4收盤68.60元，近5日上漲37.47%、今年漲幅49%，10月營收年增8.1%(累計年增4.1%)，近5日外資賣超72張。萬寶研究部預估2026年EPS 3.0元(前三季2.5元)，預估本益比22.9倍。",
+      "key_points": [
+        "近5日漲37.47%收68.60元",
+        "估2026 EPS 3.0元(P/E 22.9倍)"
+      ]
+    },
     {
       "date": "2026-11-13",
       "content": "估EPS 3元。10月自結EPS 0.21元年增75%。Q4為資服傳統旺季，MES製造執行系統AI加值與企業資安為主要動能，自研MES AI Agent已導入大型製造業工廠，並自建SOC資安中心。",

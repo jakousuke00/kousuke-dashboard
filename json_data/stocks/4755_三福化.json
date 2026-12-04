@@ -4,18 +4,42 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "精密化學品"
+      "精密化學品",
+      "CoWoS先進封裝化學品與光阻剝離劑"
     ],
     "theme_tags": [
       "預估EPS上調",
-      "CoWoS"
+      "CoWoS",
+      "擴建善化廠明年H1完工搶CoWoS商機",
+      "橋頭擴廠上限15億(2028 Q4投產)",
+      "前三季獲利翻倍"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "半導體特化材料"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13"
+    "as_of_date": "2026-12-04",
+    "est_eps_2026": 6.6,
+    "est_pe": 18.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "前三季獲利翻倍！擴建善化廠搶CoWoS商機(明年H1完工)、橋頭擴廠上限15億，估EPS 6.6元(P/E 18倍)",
+      "est_eps": 6.6,
+      "est_pe": 18.0,
+      "content": "三福化(4755)受惠半導體客戶CoWoS先進封裝材料需求升溫，11月營收4.51億元(+10.53%)、前11月營收46.06億元(+4.18%)，前三季獲利翻倍。將擴建善化廠增加CoWoS用光阻剝離劑產能(明年H1完工並支應美國廠用量)，橋頭園區先進封裝化學品擴廠上限15億元預計2028 Q4投產。半導體營收占比逾4成，SoIC用蝕刻液已通過驗證。萬寶估2026年EPS 6.6元(P/E 18倍)。",
+      "key_points": [
+        "前三季獲利翻倍、半導體占比逾4成，SoIC蝕刻液通過驗證",
+        "善化廠CoWoS剝離劑明年H1完工、橋頭擴廠上限15億，估EPS 6.6元"
+      ]
+    },
     {
       "date": "2026-11-13",
       "content": "列入萬寶投顧2026年預估EPS上調名單，2026年預估EPS上調至6元。",

@@ -1,0 +1,45 @@
+{
+  "stock_id": "6590",
+  "stock_name": "普鴻",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "資安系統整合",
+      "PQC後量子密碼資安應用",
+      "金融資安與支付系統"
+    ],
+    "theme_tags": [
+      "12/4漲停收106元",
+      "PQC後量子密碼資安應用",
+      "今年漲幅67%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "資安系統整合 / PQC資安應用"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-04",
+    "close_price": 106.0,
+    "est_eps_2026": 5.1,
+    "est_pe": 20.8
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "具PQC資安應用題材！12/4漲停收106元(今年漲67%)，前三季EPS 3.39元、估EPS 5.1元",
+      "close_price": 106.0,
+      "est_eps": 5.1,
+      "est_pe": 20.8,
+      "content": "普鴻(6590)同列資安系統整合與量子電腦PQC資安應用概念股，12/4亮燈漲停收106.00元(今年漲幅67%)，前10月累計營收年增15%，前三季EPS 3.39元；萬寶估2026年EPS 5.1元，本益比約21倍。",
+      "key_points": [
+        "12/4漲停收106元，具PQC後量子密碼資安應用題材",
+        "前三季EPS 3.39元、估2026 EPS 5.1元(P/E 21倍)"
+      ]
+    }
+  ]
+}

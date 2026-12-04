@@ -1,0 +1,40 @@
+{
+  "stock_id": "8432",
+  "stock_name": "東生華",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "眼科新藥與專科藥品代理開發"
+    ],
+    "theme_tags": [
+      "老花眼新藥BCSA25進軍馬來西亞",
+      "眼科產品首度跨足東南亞"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "生技製藥"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-04",
+    "est_eps_2026": 6.5,
+    "est_pe": 10.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "FDA核准老花眼新藥BCSA25進軍馬來西亞(眼科首跨東南亞)！預估P/E僅10倍、估EPS 6.5元",
+      "est_eps": 6.5,
+      "est_pe": 10.0,
+      "content": "東生華(8432)擴大與兆科眼科旗下子公司Optima合作，將今年1月獲美國FDA核准的老花眼新藥BCSA25引進馬來西亞，為眼科產品首度跨足東南亞並以台灣及馬來西亞為布局重點。BCSA25透過誘導瞳孔收縮增加景深、改善近距離視力，臨床三期在8小時內均有統計顯著改善。萬寶估2026年EPS 6.5元(P/E 10倍)。",
+      "key_points": [
+        "FDA核准老花眼新藥BCSA25進軍馬來西亞，首度跨足東南亞",
+        "估2026年EPS 6.5元(本益比約10倍)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "stock_id": "2453",
+  "stock_name": "凌群",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "資安系統整合"
+    ],
+    "theme_tags": [
+      "前10月營收年增8.8%",
+      "預估P/E 19倍"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "資安系統整合"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-04",
+    "close_price": 65.5,
+    "est_eps_2026": 3.4,
+    "est_pe": 19.3
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "資安系統整合代表股，前三季EPS 2.4元、估2026 EPS 3.4元(P/E 19倍)",
+      "close_price": 65.5,
+      "est_eps": 3.4,
+      "est_pe": 19.3,
+      "content": "凌群(2453)12/4收盤65.50元(今年漲幅30%)，前10月累計營收年增8.8%，前三季EPS 2.40元；萬寶估2026年EPS 3.4元，本益比約19倍。",
+      "key_points": [
+        "前10月營收年增8.8%、今年股價漲30%",
+        "估2026 EPS 3.4元(P/E 19倍)"
+      ]
+    }
+  ]
+}

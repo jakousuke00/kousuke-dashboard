@@ -1,0 +1,44 @@
+{
+  "stock_id": "7714",
+  "stock_name": "創泓科技",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "資安代理通路",
+      "PQC後量子密碼資安應用"
+    ],
+    "theme_tags": [
+      "12/4漲停收173元",
+      "量子電腦PQC資安應用股",
+      "前10月營收年增27.1%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "資安代理通路 / PQC資安應用"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-04",
+    "close_price": 173.0,
+    "est_eps_2026": 10.0,
+    "est_pe": 17.3
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "雙重受惠資安與PQC後量子密碼題材！12/4漲停收173元、P/E僅17倍，估EPS 10元",
+      "close_price": 173.0,
+      "est_eps": 10.0,
+      "est_pe": 17.3,
+      "content": "創泓科技(7714)同時列入資安代理通路與6檔量子電腦PQC資安應用概念股，12/4強勢收漲停173.00元(今年漲幅8%)。累計至10月營收年增27.1%，前三季EPS 6.98元；萬寶估2026年EPS 10元，本益比約17倍。",
+      "key_points": [
+        "12/4漲停收173元，兼具資安與PQC後量子密碼應用題材",
+        "前10月營收年增27.1%、估2026 EPS 10元(P/E 17倍)"
+      ]
+    }
+  ]
+}

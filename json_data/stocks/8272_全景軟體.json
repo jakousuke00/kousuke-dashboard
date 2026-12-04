@@ -1,0 +1,43 @@
+{
+  "stock_id": "8272",
+  "stock_name": "全景軟體",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "資安系統整合",
+      "零信任身分認證與電子簽章"
+    ],
+    "theme_tags": [
+      "12/4漲停收104元",
+      "估2026 EPS 4.4元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "資安系統整合"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-04",
+    "close_price": 104.0,
+    "est_eps_2026": 4.4,
+    "est_pe": 23.6
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "12/4漲停收104元！前三季EPS 2.36元、估2026 EPS 4.4元(P/E 24倍)",
+      "close_price": 104.0,
+      "est_eps": 4.4,
+      "est_pe": 23.6,
+      "content": "全景軟體(8272)12/4亮燈漲停收104.00元(今年漲幅36%)，前10月累計營收年增2.6%，前三季EPS 2.36元；萬寶估2026年EPS 4.4元，本益比約24倍。",
+      "key_points": [
+        "12/4漲停收104元",
+        "前三季EPS 2.36元、估2026 EPS 4.4元(P/E 24倍)"
+      ]
+    }
+  ]
+}

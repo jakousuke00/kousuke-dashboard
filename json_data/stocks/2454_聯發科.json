@@ -19,7 +19,8 @@
       "IC設計/ASIC",
       "手機SoC與AI ASIC",
       "AI ASIC(TPU)",
-      "手機SoC與AI ASIC/TPU晶片設計"
+      "手機SoC與AI ASIC/TPU晶片設計",
+      "矽光子CPO與光學引擎"
     ],
     "theme_tags": [
       "Google TPU v9",
@@ -55,9 +56,17 @@
       "最後一盤成交2,788張、三大法人大買80.38億元",
       "11月主動型ETF淨增持基金由11檔增至16檔",
       "12/1三大法人買超金額第1(+83.6億元)",
-      "主動型ETF獲5檔基金加碼(+321張)"
+      "主動型ETF獲5檔基金加碼(+321張)",
+      "攜手Ayar Labs完成台積電COUPE光學引擎設計定案",
+      "Meta傳租Google TPU合作夥伴聯發科下單量可期",
+      "0056成分股定期審核刪除"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-今晚爆個股 / 今晚HOT NEWS",
+        "category_mentioned": "IC設計/矽光子"
+      },
       {
         "date": "2026-12-01",
         "source": "萬寶晚報-頭版 / 籌碼排行",
@@ -101,12 +110,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-01",
-    "close_price": 3995.0,
+    "as_of_date": "2026-12-04",
+    "close_price": 3850.0,
     "est_eps_2026": 72.0,
-    "est_pe": 55.5
+    "est_pe": 53.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "攜Ayar Labs完成台積電COUPE光學引擎定案＋Meta傳百億美元租Google TPU受惠！估EPS 72元",
+      "close_price": 3850.0,
+      "est_eps": 72.0,
+      "est_pe": 53.5,
+      "content": "聯發科(2454)宣布與美國光互連廠Ayar Labs合作，共同開發多款基於台積電COUPE光子引擎平台的光學引擎並完成設計定案，涵蓋多世代OCI-MSA規格及單波長200Gbps，有助爭取更多次世代AI資料中心ASIC訂單。同時彭博報導Meta接近與Crux AI及Google Cloud敲定總值各達數百億美元的Google TPU算力租賃協議，業界看好Google TPU合作夥伴聯發科下單量可期。12/4收3,850元(-3.63%)，主動型ETF加碼90張(持有16,742張)，0056成分股定期審核將其刪除(12/18盤後生效)。萬寶估2026年EPS 72元(P/E 53倍)。",
+      "key_points": [
+        "攜手Ayar Labs完成台積電COUPE光學引擎設計定案，單波長200Gbps",
+        "Meta傳租Google TPU有望帶動下單動能，估2026 EPS 72元"
+      ]
+    },
     {
       "date": "2026-12-01",
       "source_file": "reports/12月份/萬寶晚報-12_01.pdf",

@@ -4,19 +4,44 @@
   "industry_profile": {
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
-      "軟體、AI Agent與資服"
+      "軟體、AI Agent與資服",
+      "資安系統整合",
+      "雲端服務"
     ],
     "theme_tags": [
       "AWS雲端",
       "日本合資",
-      "AI應用"
+      "AI應用",
+      "前10月營收年增5.2%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "資安系統整合"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2026-12-04",
+    "close_price": 69.4,
+    "est_eps_2026": 1.7,
+    "est_pe": 40.8
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "收69.40元，前三季EPS 0.78元、估2026 EPS 1.7元(P/E 41倍)",
+      "close_price": 69.4,
+      "est_eps": 1.7,
+      "est_pe": 40.8,
+      "content": "伊雲谷(6689)12/4收盤69.40元(今年漲幅17%)，前10月累計營收年增5.2%，前三季EPS 0.78元；萬寶估2026年EPS 1.7元(本益比約41倍)。",
+      "key_points": [
+        "前10月營收年增5.2%、今年漲幅17%",
+        "估2026 EPS 1.7元"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "今晚爆個股",

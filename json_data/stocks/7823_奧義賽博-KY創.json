@@ -1,0 +1,40 @@
+{
+  "stock_id": "7823",
+  "stock_name": "奧義賽博-KY創",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "資安系統整合",
+      "AI資安防禦平台"
+    ],
+    "theme_tags": [
+      "12/4漲停收80.8元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "資安系統整合"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-04",
+    "close_price": 80.8,
+    "est_eps_2026": -1.6
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "12/4漲停收80.8元！前10月營收年增5.4%，估2026 EPS -1.6元",
+      "close_price": 80.8,
+      "est_eps": -1.6,
+      "content": "奧義賽博-KY創(7823)12/4強鎖漲停收80.80元(今年漲幅-18%)，前10月累計營收年增5.4%，前三季EPS -1.35元，萬寶估2026年EPS -1.6元。",
+      "key_points": [
+        "12/4漲停收80.8元",
+        "前10月營收年增5.4%、估2026 EPS -1.6元"
+      ]
+    }
+  ]
+}

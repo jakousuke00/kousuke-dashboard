@@ -5,16 +5,43 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "企業應用軟體",
-      "Agentic AI與資安"
+      "Agentic AI與資安",
+      "資安系統整合",
+      "企業軟體與AI工具"
     ],
     "theme_tags": [
       "AI加值訂單占20%",
-      "導入Agentic AI與MCP"
+      "導入Agentic AI與MCP",
+      "資安概念股低本益比(P/E 15倍)"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "資安系統整合"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-12-04",
+    "close_price": 102.5,
+    "est_eps_2026": 7.0,
+    "est_pe": 14.6
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "資安概念表列最低本益比(P/E 15倍)！前三季EPS 4.86元，估2026 EPS 7.0元",
+      "close_price": 102.5,
+      "est_eps": 7.0,
+      "est_pe": 14.6,
+      "content": "叡揚(6752)12/4收盤102.50元(今年漲幅-11%)，前10月累計營收年增5.9%，前三季EPS 4.86元；萬寶估2026年EPS 7.0元，本益比約15倍具防禦評價優勢。",
+      "key_points": [
+        "前三季EPS 4.86元、前10月營收年增5.9%",
+        "估2026 EPS 7.0元(P/E 15倍)"
+      ]
+    },
     {
       "report_date": "2026-11-06",
       "source_section": "今晚爆個股",

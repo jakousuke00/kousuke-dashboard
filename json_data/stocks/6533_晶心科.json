@@ -7,7 +7,9 @@
       "IC設計",
       "RISC-V IP",
       "RISC-V處理器IP",
-      "RISC-V矽智財(IP)"
+      "RISC-V矽智財(IP)",
+      "PQC後量子密碼IP",
+      "RISC-V處理器矽智財"
     ],
     "theme_tags": [
       "RISC-V",
@@ -15,9 +17,16 @@
       "美股聯動",
       "ASIC漲停",
       "前三季AI應用占營收53%",
-      "Q4拚恢復獲利"
+      "Q4拚恢復獲利",
+      "PQC後量子密碼IP受惠股",
+      "前10月營收年增30%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-04",
+        "source": "萬寶晚報-頭版 / 精選圖表",
+        "category_mentioned": "量子電腦題材-PQC IP"
+      },
       {
         "date": "2026-11-19",
         "source": "萬寶晚報-今晚爆個股",
@@ -31,11 +40,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-19",
-    "close_price": 213,
+    "as_of_date": "2026-12-04",
+    "close_price": 248.5,
     "est_eps_2026": -6.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-04",
+      "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
+      "title": "PQC後量子密碼IP受惠焦點！前10月營收年增30%，12/4收248.5元",
+      "close_price": 248.5,
+      "est_eps": -6.0,
+      "content": "具PQC後量子密碼IP相關題材的晶心科(6533)受資金留意，12/4收248.50元(今年漲幅4%)，前10月累計營收年增30%；前三季EPS -5.20元，萬寶估2026年EPS -6.0元。",
+      "key_points": [
+        "PQC後量子密碼IP概念股，前10月營收年增30%",
+        "12/4收248.5元，估2026 EPS -6元"
+      ]
+    },
     {
       "date": "2026-11-19",
       "source_file": "reports/11月份/萬寶晚報-11_19.pdf",
