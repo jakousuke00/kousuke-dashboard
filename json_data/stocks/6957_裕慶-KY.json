@@ -4,13 +4,20 @@
   "industry_profile": {
     "main_industry": "傳產製造、營建航運與利基消費",
     "sub_industries": [
-      "商用展示架與智能床機構件"
+      "商用展示架與智能床機構件",
+      "商用展示架與智慧電動床機構件"
     ],
     "theme_tags": [
       "北美Lowe's與CVS展店",
-      "前8月營收創同期高"
+      "前8月營收創同期高",
+      "12/7盤中反彈6.5%翻紅收444元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-07",
+        "source": "萬寶晚報-精選圖表(20檔逆勢股)",
+        "category_mentioned": "盤中低檔反彈股"
+      },
       {
         "date": "2026-10-02",
         "source": "萬寶晚報-10_02",
@@ -19,12 +26,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-02",
-    "close_price": 380.0,
-    "est_eps_2026": 10.0,
-    "est_pe": 38.0
+    "as_of_date": "2026-12-07",
+    "close_price": 444.0,
+    "est_eps_2026": 6.2,
+    "est_pe": 71.6
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-07",
+      "source_file": "reports/12月份/萬寶晚報-12_07.pdf",
+      "title": "12/7盤中反彈6.5%翻紅(+0.11%)收444元，前三季EPS 4.69元、估EPS 6.2元",
+      "close_price": 444.0,
+      "est_eps": 6.2,
+      "est_pe": 71.6,
+      "content": "裕慶-KY(6957)12/7盤中反彈6.5%逆勢翻紅收漲0.11%報444.00元。前三季EPS 4.69元，萬寶估2026年EPS 6.2元。",
+      "key_points": [
+        "12/7盤中反彈6.5%翻紅收444元",
+        "前三季EPS 4.69元、估2026 EPS 6.2元"
+      ]
+    },
     {
       "date": "2026-10-02",
       "source_file": "萬寶晚報-10_02.pdf",

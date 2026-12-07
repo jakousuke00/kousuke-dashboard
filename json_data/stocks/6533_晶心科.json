@@ -9,7 +9,8 @@
       "RISC-V處理器IP",
       "RISC-V矽智財(IP)",
       "PQC後量子密碼IP",
-      "RISC-V處理器矽智財"
+      "RISC-V處理器矽智財",
+      "PQC後量子密碼安全處理器"
     ],
     "theme_tags": [
       "RISC-V",
@@ -19,9 +20,16 @@
       "前三季AI應用占營收53%",
       "Q4拚恢復獲利",
       "PQC後量子密碼IP受惠股",
-      "前10月營收年增30%"
+      "前10月營收年增30%",
+      "透過AndeSentry框架搶攻PQC後量子密碼處理器商機",
+      "攜振生半導體推NIST PQC晶片、曾與力旺/熵碼導入安全處理器"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-07",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "PQC IP/RISC-V"
+      },
       {
         "date": "2026-12-04",
         "source": "萬寶晚報-頭版 / 精選圖表",
@@ -40,11 +48,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-07",
     "close_price": 248.5,
     "est_eps_2026": -6.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-07",
+      "source_file": "reports/12月份/萬寶晚報-12_07.pdf",
+      "title": "集結RISC-V夥伴搶PQC後量子密碼處理器商機！攜振生推全球首款RISC-V NIST PQC晶片",
+      "est_eps": -6.0,
+      "content": "晶心科(6533)透過AndeSentry框架集結RISC-V夥伴搶攻後量子密碼(PQC)處理器商機，先前與振生半導體合作由晶心科提供N25F處理器核心、振生提供PUF與安全矽智財，打造全球首款RISC-V基礎且採用NIST後量子密碼演算法的晶片；並曾攜手熵碼科技將力旺與熵碼開發的安全處理器導入RISC-V平台，可望掌握新一波PQC授權商機。",
+      "key_points": [
+        "透過AndeSentry框架與振生/力旺/熵碼合作推RISC-V PQC安全晶片",
+        "搶攻NIST後量子密碼授權商機，累計營收年增29.99%"
+      ]
+    },
     {
       "date": "2026-12-04",
       "source_file": "reports/12月份/萬寶晚報-12_04.pdf",

@@ -1,0 +1,39 @@
+{
+  "stock_id": "6865",
+  "stock_name": "偉康科技",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "數位金融與FIDO零信任資安"
+    ],
+    "theme_tags": [
+      "12/7開盤跳空漲停收37.5元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-07",
+        "source": "萬寶晚報-精選圖表(20檔逆勢股)",
+        "category_mentioned": "強勢漲停資安股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-07",
+    "close_price": 37.5,
+    "est_eps_2026": -2.5
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-07",
+      "source_file": "reports/12月份/萬寶晚報-12_07.pdf",
+      "title": "大盤暴跌逾2千點逆勢跳空漲停(+9.97%)收37.5元！資安題材強勢領軍",
+      "close_price": 37.5,
+      "est_eps": -2.5,
+      "content": "偉康科技(6865)12/7在台股重挫逾兩千點下開盤即跳空鎖漲停(+9.97%)收37.50元，與力旺、普鴻並列開盤跳空漲停強勢指標。前三季EPS -2.02元，萬寶估2026年EPS -2.5元。",
+      "key_points": [
+        "12/7大盤暴跌下開盤跳空漲停(+9.97%)收37.5元",
+        "前三季EPS -2.02元"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "stock_id": "2543",
+  "stock_name": "皇昌",
+  "industry_profile": {
+    "main_industry": "房地產/營造",
+    "sub_industries": [
+      "營造/公共工程",
+      "海事工程"
+    ],
+    "theme_tags": [
+      "10月營收年增33.3%",
+      "預估P/E 8.1倍"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-07",
+        "source": "萬寶產業報告-房地產/營造",
+        "category_mentioned": "營造/公共工程"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-07",
+    "close_price": 25.1,
+    "est_eps_2026": 3.1,
+    "est_pe": 8.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-07",
+      "source_file": "reports/12月份/萬寶產業報告-1207(萬寶晚報贈品).pdf",
+      "title": "10月營收年增33.3%，收25.10元估2026 EPS 3.1元(P/E 8.1倍)",
+      "close_price": 25.1,
+      "est_eps": 3.1,
+      "est_pe": 8.1,
+      "content": "皇昌(2543)12/7收盤25.10元(近5日-2.33%)，10月營收年增33.3%，近5日外資小買38張。萬寶研究部預估2026年EPS 3.1元，預估本益比8.1倍。",
+      "key_points": [
+        "10月營收年增33.3%",
+        "估2026 EPS 3.1元(P/E 8.1倍)"
+      ]
+    }
+  ]
+}

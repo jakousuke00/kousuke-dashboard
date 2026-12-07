@@ -6,17 +6,44 @@
     "sub_industries": [
       "光學鏡頭",
       "CPO光學元件",
-      "機器人鏡頭"
+      "機器人鏡頭",
+      "車載光學鏡頭與機器人視覺"
     ],
     "theme_tags": [
       "Q3獲利同期新高",
       "CPO稜鏡送樣",
-      "人形機器人鏡頭"
+      "人形機器人鏡頭",
+      "預估P/E 13.7倍表列最低",
+      "外資5日買超287張"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-06",
+        "source": "萬寶產業報告-汽車零組件",
+        "category_mentioned": "汽車零組件相關"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-12-06",
+    "close_price": 121.0,
+    "est_eps_2026": 8.8,
+    "est_pe": 13.7
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-12-06",
+      "source_file": "reports/12月份/萬寶產業報告-1206(萬寶晚報贈品).pdf",
+      "title": "預估P/E 13.7倍表列最低！近5日漲8.52%收121.0元，估2026 EPS 8.8元",
+      "close_price": 121.0,
+      "est_eps": 8.8,
+      "est_pe": 13.7,
+      "content": "亞光(3019)12/4收盤121.00元，近5日上漲8.52%，10月營收年增2.7%，近5日外資買超287張。萬寶研究部預估2026年EPS 8.8元，預估本益比13.7倍為汽車零組件表列最低。",
+      "key_points": [
+        "預估本益比13.7倍表列最低",
+        "近5日漲8.52%收121.0元、估2026 EPS 8.8元"
+      ]
+    },
     {
       "report_date": "2026-11-05",
       "source_section": "今晚爆個股",

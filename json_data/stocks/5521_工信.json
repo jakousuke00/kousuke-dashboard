@@ -1,0 +1,42 @@
+{
+  "stock_id": "5521",
+  "stock_name": "工信",
+  "industry_profile": {
+    "main_industry": "房地產/營造",
+    "sub_industries": [
+      "營造/公共工程"
+    ],
+    "theme_tags": [
+      "近5日逆勢上漲2.63%",
+      "10月營收年增28.2%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-07",
+        "source": "萬寶產業報告-房地產/營造",
+        "category_mentioned": "營造/公共工程"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-07",
+    "close_price": 11.7,
+    "est_eps_2026": 1.0,
+    "est_pe": 11.7
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-07",
+      "source_file": "reports/12月份/萬寶產業報告-1207(萬寶晚報贈品).pdf",
+      "title": "公共工程股逆風上揚！近5日漲2.63%收11.70元、10月營收年增28.2%，估EPS 1.0元",
+      "close_price": 11.7,
+      "est_eps": 1.0,
+      "est_pe": 11.7,
+      "content": "工信(5521)12/7收盤11.70元，近5日逆勢上漲2.63%，10月營收年增28.2%，近5日外資買超703張。萬寶研究部預估2026年EPS 1.0元，預估本益比11.7倍。",
+      "key_points": [
+        "近5日漲2.63%、外資買超703張",
+        "10月營收年增28.2%，估EPS 1.0元(P/E 11.7倍)"
+      ]
+    }
+  ]
+}

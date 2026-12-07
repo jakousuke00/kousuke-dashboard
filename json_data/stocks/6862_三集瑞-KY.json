@@ -6,16 +6,24 @@
     "sub_industries": [
       "AI伺服器與車用高階電感",
       "被動元件",
-      "電感"
+      "電感",
+      "AI伺服器HVDC電感與Molding TLVR"
     ],
     "theme_tags": [
       "9月營收創今年新高",
       "Q3季增32.4%",
       "TLVR與800V HVDC電感量產",
       "新掛牌",
-      "AI伺服器電感"
+      "AI伺服器電感",
+      "11月營收2.22億(+24.03%)",
+      "HVDC產品帶動出貨且Molding TLVR導入品牌大廠量產"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-07",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "AI電感元件"
+      },
       {
         "date": "2026-10-06",
         "source": "萬寶晚報-10_06",
@@ -29,12 +37,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-06",
+    "as_of_date": "2026-12-07",
     "close_price": 140.0,
-    "est_eps_2026": 5.0,
-    "est_pe": 28.0
+    "est_eps_2026": 5.4,
+    "est_pe": 19.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-07",
+      "source_file": "reports/12月份/萬寶晚報-12_07.pdf",
+      "title": "11月營收2.22億(+24.03%)！HVDC出貨升溫、Molding TLVR導入大廠量產，估EPS 5.4元",
+      "est_eps": 5.4,
+      "est_pe": 19.0,
+      "content": "三集瑞-KY(6862)11月營收2.22億元(年增24.03%)，前11月營收19.38億元年減幅持續收斂。Q3末起出貨動能由高壓直流供電(HVDC)產品帶動，受惠AI伺服器電源朝高電壓與高功率密度演進；Molding TLVR已導入品牌大廠並進入量產，明年將控管低ASP產品以優化組合。萬寶估2026年EPS 5.4元(P/E 19倍)。",
+      "key_points": [
+        "11月營收2.22億(+24.03%)，Q3末起由HVDC產品帶動出貨",
+        "Molding TLVR已導入大廠並進入量產，估2026 EPS 5.4元"
+      ]
+    },
     {
       "date": "2026-10-06",
       "source_file": "萬寶晚報-10_06.pdf",

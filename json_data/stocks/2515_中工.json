@@ -9,9 +9,15 @@
     "theme_tags": [
       "公共工程",
       "都更開發",
-      "低股價淨值比"
+      "低股價淨值比",
+      "近5日抗跌收平盤9.71元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-07",
+        "source": "萬寶產業報告-房地產/營造",
+        "category_mentioned": "營造/公共工程"
+      },
       {
         "date": "2026-11-01",
         "source": "reports/11月份/萬寶產業報告-1101(萬寶晚報贈品).pdf",
@@ -20,12 +26,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-01",
-    "close_price": 11.35,
-    "est_eps_2026": 0.6,
-    "est_pe": 18.9
+    "as_of_date": "2026-12-07",
+    "close_price": 9.71,
+    "est_eps_2026": 0.3,
+    "est_pe": 32.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-07",
+      "source_file": "reports/12月份/萬寶產業報告-1207(萬寶晚報贈品).pdf",
+      "title": "近5日持平收9.71元，10月營收年減4.0%、估2026 EPS 0.3元",
+      "close_price": 9.71,
+      "est_eps": 0.3,
+      "est_pe": 32.4,
+      "content": "中工(2515)12/7收盤9.71元(近5日持平)，10月營收年減4.0%，近5日外資小賣372張。萬寶研究部預估2026年EPS 0.3元(P/E 32.4倍)。",
+      "key_points": [
+        "近5日收平盤9.71元抗跌",
+        "估2026 EPS 0.3元"
+      ]
+    },
     {
       "date": "2026-11-01",
       "source_file": "reports/11月份/萬寶產業報告-1101(萬寶晚報贈品).pdf",
