@@ -1,0 +1,43 @@
+{
+  "stock_id": "5258",
+  "stock_name": "虹堡",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "IPC工業電腦",
+      "智慧零售POS系統"
+    ],
+    "theme_tags": [
+      "智慧零售POS系統",
+      "累計營收年增12.8%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-精選圖表(15檔強勢IPC)",
+        "category_mentioned": "智慧零售POS系統"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-08",
+    "close_price": 43.1,
+    "est_eps_2026": 3.0,
+    "est_pe": 14.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "智慧零售POS代表股收43.1元，前三季EPS 1.86元、估2026 EPS 3.0元(P/E 14倍)",
+      "close_price": 43.1,
+      "est_eps": 3.0,
+      "est_pe": 14.0,
+      "content": "虹堡(5258)入選12/8強勢IPC族群(智慧零售POS系統)，12/8收43.10元，前10月累計營收年增12.8%，前三季EPS 1.86元，萬寶估2026年EPS 3.0元(P/E 14倍)。",
+      "key_points": [
+        "前10月累計營收年增12.8%、前三季EPS 1.86元",
+        "估2026 EPS 3.0元(P/E 14倍)"
+      ]
+    }
+  ]
+}

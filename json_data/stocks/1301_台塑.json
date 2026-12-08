@@ -1,0 +1,35 @@
+{
+  "stock_id": "1301",
+  "stock_name": "台塑",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "石化原料"
+    ],
+    "theme_tags": [
+      "11月營收149.75億元月減年增"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "石化"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-08"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "11月營收149.75億元呈月減年增，受國際油價11月大跌近20%與下游買氣趨緩影響",
+      "content": "台塑(1301)11月營收149.75億元，呈月減年增，主要反映國際油價11月大跌近20%使下游買氣趨緩；台塑四寶前11月合計營收1.56兆元(年增25.8%)。",
+      "key_points": [
+        "11月營收149.75億元呈月減年增",
+        "台塑四寶11月合計1,585.78億(+55.2%)"
+      ]
+    }
+  ]
+}

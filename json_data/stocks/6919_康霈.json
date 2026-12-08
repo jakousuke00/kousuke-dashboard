@@ -1,0 +1,36 @@
+{
+  "stock_id": "6919",
+  "stock_name": "康霈*",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "醫美局部減脂新藥"
+    ],
+    "theme_tags": [
+      "CBL-514第二項樞紐三期試驗完成首位受試者給藥",
+      "12/8再度漲停"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-頭版",
+        "category_mentioned": "生技新藥"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-08"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "局部減脂新藥CBL-514第二項三期試驗啟動給藥！12/8再度亮燈漲停領軍生技大漲",
+      "content": "康霈*(6919)局部減脂新藥CBL-514第二項樞紐三期臨床試驗完成首位受試者給藥，股價短線震盪劇烈(12/4漲停、12/7重挫9.1%、12/8再度亮燈漲停)，帶動12/8上市生技類股大漲5%居各類股之冠。",
+      "key_points": [
+        "CBL-514第二項樞紐三期試驗完成首位受試者給藥",
+        "12/8強勢漲停帶動生技類股大漲5%居類股之冠"
+      ]
+    }
+  ]
+}

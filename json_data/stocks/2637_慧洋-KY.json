@@ -16,9 +16,15 @@
       "10月營收年增31.2%",
       "11月營收21.7億元(+30.16%/營益率47%)",
       "前11月每股稅前賺11.49元",
-      "採購2艘8.2萬噸Panamax散裝船"
+      "採購2艘8.2萬噸Panamax散裝船",
+      "萬寶2026預估EPS上調至12元(↑)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "預估EPS上調"
+      },
       {
         "date": "2026-12-03",
         "source": "萬寶晚報-今晚爆個股",
@@ -42,12 +48,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-03",
+    "as_of_date": "2026-12-08",
     "close_price": 83.5,
-    "est_eps_2026": 11.0,
+    "est_eps_2026": 12.0,
     "est_pe": 8.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "萬寶投顧上調2026年預估EPS至12.0元",
+      "est_eps": 12.0,
+      "content": "慧洋-KY(2637)列入12/8萬寶投顧2026年預估EPS上調名單，最新預估2026年EPS上修至12.0元。",
+      "key_points": [
+        "12/8萬寶投顧上調2026年預估EPS至12.0元"
+      ]
+    },
     {
       "date": "2026-12-03",
       "source_file": "reports/12月份/萬寶晚報-12_03.pdf",

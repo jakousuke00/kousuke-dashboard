@@ -4,18 +4,37 @@
   "industry_profile": {
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
-      "光通訊連接器"
+      "光通訊連接器",
+      "類比IC與光纖電纜"
     ],
     "theme_tags": [
       "併購建毅",
-      "資料中心"
+      "資料中心",
+      "萬寶2026預估EPS下調至13.5元(↓)"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "預估EPS下調"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-09"
+    "as_of_date": "2026-12-08",
+    "est_eps_2026": 13.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "萬寶投顧下調2026年預估EPS至13.5元",
+      "est_eps": 13.5,
+      "content": "沛亨(6291)列入12/8萬寶投顧2026年預估EPS下調名單，最新預估2026年EPS調整為13.5元。",
+      "key_points": [
+        "12/8萬寶投顧下調2026年預估EPS至13.5元"
+      ]
+    },
     {
       "date": "2026-11-09",
       "source": "今晚爆個股",

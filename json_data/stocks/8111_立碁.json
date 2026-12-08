@@ -4,19 +4,44 @@
   "industry_profile": {
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
-      "光通訊與網通電信"
+      "光通訊與網通電信",
+      "矽光子CPO光模組",
+      "LED封裝"
     ],
     "theme_tags": [
       "1.6T LPO",
       "矽光子",
-      "光收發模組"
+      "光收發模組",
+      "1.6T DR8收發光引擎原型突破23dBm",
+      "明年推單通道26dBm",
+      "光模組明年H2貢獻營收"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "矽光子/CPO"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2026-12-08",
+    "est_eps_2026": 0.6,
+    "est_pe": 103.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "1.6T DR8矽光子發光引擎突破23dBm！高速光模組明年下半年貢獻營收、目標2027年起邁向百億",
+      "est_eps": 0.6,
+      "est_pe": 103.0,
+      "content": "立碁(8111)法說會鎖定矽光子、智慧影像及能源工程三大方向，目標2027年起朝年營收百億元邁進，高速光通訊光模組明年下半年貢獻營收。攜手千才科技及荷蘭PHIX開發1.6T DR8收發光引擎原型功率突破23dBm，明年朝單通道26dBm推進。11月營收7,415萬元(年增2.67%)，前三季EPS 0.49元(+880%)，萬寶估2026年EPS 0.6元(P/E 103倍)。",
+      "key_points": [
+        "1.6T DR8矽光子原型突破23dBm，高速光模組明年H2貢獻營收",
+        "前三季EPS 0.49元(+880%)，估2026 EPS 0.6元(P/E 103倍)"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "今晚爆個股",

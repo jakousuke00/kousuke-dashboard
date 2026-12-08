@@ -4,18 +4,37 @@
   "industry_profile": {
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
-      "生技新藥與醫材"
+      "生技新藥與醫材",
+      "愛滋病單株抗體新藥"
     ],
     "theme_tags": [
       "HIV新藥",
-      "國際期刊"
+      "國際期刊",
+      "潤泰集團低價生技輪動接棒",
+      "12/8大漲7.8%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-頭版",
+        "category_mentioned": "生技新藥"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2026-12-08"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "接棒潤泰集團浩鼎！12/8強彈大漲7.8%，低價生技獲主力法人介入",
+      "content": "潤泰集團旗下浩鼎(4174)於12/7逆勢漲停後，同集團中裕(4147)於12/8接棒大漲7.8%，顯示資金輪動至低價生技股並獲主力與法人介入。",
+      "key_points": [
+        "接棒同集團浩鼎漲勢，12/8大漲7.8%",
+        "低價生技股獲主力及法人資金輪動點火"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "今晚爆個股",

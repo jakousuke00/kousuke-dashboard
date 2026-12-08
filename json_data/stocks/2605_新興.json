@@ -6,7 +6,8 @@
     "sub_industries": [
       "散裝航運",
       "航空與貨櫃散裝航運",
-      "超大型油輪VLCC"
+      "超大型油輪VLCC",
+      "散裝航運與油輪"
     ],
     "theme_tags": [
       "散裝航運",
@@ -15,9 +16,15 @@
       "營收創高",
       "10月營收年增91.7%",
       "預估本益比4.8倍",
-      "2026估EPS上調至6元"
+      "2026估EPS上調至6元",
+      "萬寶2026預估EPS上調至6.6元(↑)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "預估EPS上調"
+      },
       {
         "date": "2026-11-25",
         "source": "萬寶晚報-2026年預估表",
@@ -36,12 +43,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-25",
+    "as_of_date": "2026-12-08",
     "close_price": 28.7,
-    "est_eps_2026": 6.0,
+    "est_eps_2026": 6.6,
     "est_pe": 6.6
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "萬寶投顧上調2026年預估EPS至6.6元",
+      "est_eps": 6.6,
+      "content": "新興(2605)列入12/8萬寶投顧2026年預估EPS上調名單，最新預估2026年EPS上修至6.6元。",
+      "key_points": [
+        "12/8萬寶投顧上調2026年預估EPS至6.6元"
+      ]
+    },
     {
       "date": "2026-11-25",
       "source_file": "reports/11月份/萬寶晚報-11_25.pdf",

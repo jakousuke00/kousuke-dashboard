@@ -7,7 +7,9 @@
       "工業電腦與Edge AI",
       "工業邊緣電腦",
       "AI BOX",
-      "IPC伺服器"
+      "IPC伺服器",
+      "IPC工業電腦",
+      "邊緣AI與工廠自動化"
     ],
     "theme_tags": [
       "美系雲端遊戲串流",
@@ -16,9 +18,16 @@
       "萬寶估2026 EPS 10元",
       "Q3創新高",
       "AI BOX放量",
-      "攻上漲停"
+      "攻上漲停",
+      "前10月累計營收年增87.5%居IPC之首",
+      "P/E 11倍"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-精選圖表(15檔強勢IPC)",
+        "category_mentioned": "邊緣AI與工廠自動化"
+      },
       {
         "date": "2026-09-23",
         "source": "reports/10月份/萬寶晚報0923-測試版.pdf",
@@ -27,9 +36,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-04"
+    "as_of_date": "2026-12-08",
+    "close_price": 111.5,
+    "est_eps_2026": 10.0,
+    "est_pe": 11.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "累計營收年增87.5%居強勢IPC之首！收111.5元、前三季EPS 7.13元，估EPS 10元(P/E 11倍)",
+      "close_price": 111.5,
+      "est_eps": 10.0,
+      "est_pe": 11.0,
+      "content": "東擎科技(7710)12/8收111.50元，前10月累計營收年增高達87.5%居15檔強勢IPC之冠，前三季EPS 7.13元，萬寶估2026年EPS 10.0元(P/E 11倍)。",
+      "key_points": [
+        "前10月累計營收年增87.5%高居IPC族群第1",
+        "前三季EPS 7.13元，估2026 EPS 10.0元(P/E 11倍)"
+      ]
+    },
     {
       "date": "2026-11-04",
       "source_file": "萬寶晚報-11_04.pdf",

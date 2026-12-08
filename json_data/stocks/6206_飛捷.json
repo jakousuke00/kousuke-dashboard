@@ -5,15 +5,24 @@
     "main_industry": "工業電腦",
     "sub_industries": [
       "POS系統/支付整合",
-      "IPC-POS機系統與餐飲零售自動化"
+      "IPC-POS機系統與餐飲零售自動化",
+      "IPC工業電腦",
+      "智慧零售POS系統"
     ],
     "theme_tags": [
       "獲利創高",
       "支付整合",
       "10月營收年增48.8%",
-      "2026估EPS 11.0元、本益比10.1倍"
+      "2026估EPS 11.0元、本益比10.1倍",
+      "累計營收年增31.6%",
+      "P/E 11倍"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-精選圖表(15檔強勢IPC)",
+        "category_mentioned": "智慧零售POS系統"
+      },
       {
         "date": "2026-11-28",
         "source": "萬寶產業報告-IPC工業電腦",
@@ -22,12 +31,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-28",
-    "close_price": 111.0,
+    "as_of_date": "2026-12-08",
+    "close_price": 116.5,
     "est_eps_2026": 11.0,
-    "est_pe": 10.1
+    "est_pe": 11.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "累計營收年增31.6%、前三季EPS 8.65元！12/8收116.5元估EPS 11元(P/E 11倍)",
+      "close_price": 116.5,
+      "est_eps": 11.0,
+      "est_pe": 11.0,
+      "content": "飛捷(6206)入選12/8強勢IPC族群(智慧零售POS系統)，12/8收116.50元，前10月累計營收年增31.6%，前三季EPS 8.65元，萬寶估2026年EPS 11.0元(P/E 11倍)。",
+      "key_points": [
+        "前10月累計營收年增31.6%、前三季EPS 8.65元",
+        "估2026 EPS 11.0元(P/E 11倍)"
+      ]
+    },
     {
       "date": "2026-11-28",
       "source_file": "reports/11月份/萬寶產業報告-1128(萬寶晚報贈品).pdf",

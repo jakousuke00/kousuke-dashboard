@@ -9,7 +9,8 @@
       "個人AI終端",
       "元宇宙平台",
       "個人AI陪伴裝置",
-      "XR頭戴顯示器"
+      "XR頭戴顯示器",
+      "AI智慧眼鏡與VR/醫療AI"
     ],
     "theme_tags": [
       "VIVE EAGLE",
@@ -21,9 +22,16 @@
       "新品預購",
       "首款個人AI裝置VIVEE 12/3在台上市(優惠價2,990元)",
       "電信三雄同步開賣",
-      "智慧手機產品將淡出市場"
+      "智慧手機產品將淡出市場",
+      "旗下DeepQ攜手國防醫學大學開發智慧醫療平台",
+      "VIVEE於12/3開賣"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "AI眼鏡與醫療AI"
+      },
       {
         "date": "2026-12-02",
         "source": "萬寶晚報-今晚爆個股",
@@ -37,11 +45,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-02",
+    "as_of_date": "2026-12-08",
     "close_price": 33.45,
     "est_eps_2026": -0.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "DeepQ攜國防醫大研發VIVE Eagle智慧醫療平台！VIVEE 12/3開賣，前11月營收年減4.54%",
+      "est_eps": -0.7,
+      "content": "宏達電(2498)11月營收2.27億元(年減23.81%)，前11月24.9億元(年減4.54%)。旗下醫療AI團隊DeepQ與國防醫學大學簽MOU整合VIVE Eagle AI智慧眼鏡與AI自動評分系統；隨身AI夥伴VIVEE已於12/3在台開賣並結合三大電信通路。萬寶估2026年EPS -0.7元。",
+      "key_points": [
+        "DeepQ與國防醫大簽署智慧醫療平台MOU，VIVEE 12/3在台開賣",
+        "11月營收2.27億(-23.81%)，估2026 EPS -0.7元"
+      ]
+    },
     {
       "date": "2026-12-02",
       "source_file": "reports/12月份/萬寶晚報-12_02.pdf",

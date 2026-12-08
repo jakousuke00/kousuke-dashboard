@@ -20,7 +20,8 @@
       "NAND Flash控制IC與模組",
       "NAND Flash控制IC與SSD模組",
       "NB/PC-記憶體",
-      "NAND Flash控制IC與企業級SSD"
+      "NAND Flash控制IC與企業級SSD",
+      "NAND Flash控制晶片與企業級SSD"
     ],
     "theme_tags": [
       "NAND Flash缺貨漲價",
@@ -63,9 +64,17 @@
       "預估本益比僅3.9倍",
       "Q3單季EPS 138.16元/毛利率59.7%",
       "10月AI營收占比衝六成",
-      "獲納入00878成分股生效"
+      "獲納入00878成分股生效",
+      "11月營收302.16億(+330%)創同期高",
+      "企業級SSD供不應求",
+      "估2026 EPS 450元(P/E僅4倍)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-08",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "NAND/記憶體控制IC"
+      },
       {
         "date": "2026-12-02",
         "source": "萬寶晚報-今晚爆個股 / 包打聽快報",
@@ -124,14 +133,27 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-02",
-    "close_price": 1770.0,
+    "as_of_date": "2026-12-08",
+    "close_price": 1660.0,
     "est_eps_2026": 450.0,
     "est_pe": 4.0,
     "ia_rating": "A+",
     "ia_score": 6.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-08",
+      "source_file": "reports/12月份/萬寶晚報-12_08.pdf",
+      "title": "11月營收302.16億(+330%)！企業級SSD供不應求/PCIe Gen6接棒，估EPS 450元(P/E 4倍)",
+      "close_price": 1660.0,
+      "est_eps": 450.0,
+      "est_pe": 4.0,
+      "content": "群聯(8299)12/8收1,660.00元(-5.14%，量3,540張)，11月營收302.16億元(年增330%)創同期新高，前11月2,566.77億元(年增301%)。執行長潘健成指出雖高價壓抑零售SSD與PC/手機，但明年AI與伺服器需求強勁、企業級SSD供不應求，將趁機提升庫存；PCIe Gen 6企業級控制晶片X3、地端AI與太空專用SSD為後續動能。萬寶估2026年EPS 450元(P/E 4倍)。",
+      "key_points": [
+        "11月營收302.16億(+330%)、前11月2,566.77億(+301%)",
+        "企業級SSD供不應求，PCIe Gen6 X3/地端AI/太空SSD接棒，估EPS 450元(P/E 4倍)"
+      ]
+    },
     {
       "date": "2026-12-02",
       "source_file": "reports/12月份/萬寶晚報-12_02.pdf",
