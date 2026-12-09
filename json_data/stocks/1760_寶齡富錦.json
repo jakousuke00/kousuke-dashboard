@@ -1,0 +1,42 @@
+{
+  "stock_id": "1760",
+  "stock_name": "寶齡富錦",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "腎臟病新藥拿百磷與防疫快篩"
+    ],
+    "theme_tags": [
+      "防疫族群資金點火",
+      "12/9上漲6.4%收48.95元",
+      "估EPS 1.7元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-強勢生技族群表",
+        "category_mentioned": "生技製藥"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-09",
+    "close_price": 48.95,
+    "est_eps_2026": 1.7,
+    "est_pe": 28.8
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "防疫族群資金點火！12/9上漲6.4%收48.95元，估EPS 1.7元",
+      "close_price": 48.95,
+      "est_eps": 1.7,
+      "est_pe": 28.8,
+      "content": "寶齡富錦(1760)受防疫族群資金點火帶動，12/9上漲6.4%收48.95元。前三季EPS 1.36元，萬寶表列2026年預估EPS 1.7元。",
+      "key_points": [
+        "防疫族群獲資金點火，12/9上漲6.4%收48.95元"
+      ]
+    }
+  ]
+}

@@ -4,13 +4,20 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "晶圓測試"
+      "晶圓測試",
+      "晶圓與車用/AI測試廠"
     ],
     "theme_tags": [
       "Q3 EPS 3.1元創高",
-      "前三季超越去年全年"
+      "前三季超越去年全年",
+      "11月營收19.2億連2個月創高(年增55.9%)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-11月營收連續創新高榜",
+        "category_mentioned": "晶圓測試"
+      },
       {
         "date": "2026-10-27",
         "source": "萬寶晚報-10_27",
@@ -19,12 +26,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-27",
-    "close_price": 248.0,
+    "as_of_date": "2026-12-09",
+    "close_price": 153.0,
     "est_eps_2026": 10.0,
     "est_pe": 25
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "11月營收19.2億連續2個月創高(+55.9%)，收153元",
+      "close_price": 153.0,
+      "content": "欣銓(3264)11月營收19.2億元(月增3.7%、年增55.9%)，連續2個月創高，前11月累計176.3億元，12/9收153元。",
+      "key_points": [
+        "11月營收19.2億連2月創高，年增55.9%"
+      ]
+    },
     {
       "date": "2026-10-27",
       "source_file": "萬寶晚報-10_27.pdf",

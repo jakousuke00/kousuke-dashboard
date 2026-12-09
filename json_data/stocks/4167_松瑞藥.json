@@ -1,0 +1,43 @@
+{
+  "stock_id": "4167",
+  "stock_name": "松瑞藥",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "抗生素原料藥與製劑"
+    ],
+    "theme_tags": [
+      "營收連二月高成長",
+      "12/9上漲6.9%收17.8元",
+      "估EPS 2元(P/E 8.9倍)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-強勢生技族群表",
+        "category_mentioned": "生技製藥"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-09",
+    "close_price": 17.8,
+    "est_eps_2026": 2.0,
+    "est_pe": 8.9
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "營收連二月高成長！12/9大漲6.9%收17.8元、前三季已賺2.3元",
+      "close_price": 17.8,
+      "est_eps": 2.0,
+      "est_pe": 8.9,
+      "content": "松瑞藥(4167)因營收連續兩個月高成長，12/9上漲6.9%收17.8元。前三季EPS達2.3元，萬寶表列2026年預估EPS 2元(P/E約8.9倍)。",
+      "key_points": [
+        "營收連兩月高成長，12/9漲6.9%收17.8元",
+        "前三季EPS 2.3元，估2026 EPS 2元"
+      ]
+    }
+  ]
+}

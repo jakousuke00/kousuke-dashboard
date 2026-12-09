@@ -1,0 +1,42 @@
+{
+  "stock_id": "4746",
+  "stock_name": "台耀",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "原料藥與ADC CDMO"
+    ],
+    "theme_tags": [
+      "營收連增+CDMO題材",
+      "12/9上漲2.1%收42.35元",
+      "估EPS 3.1元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-強勢生技族群表 / ETF Watch",
+        "category_mentioned": "生技原料藥/CDMO"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-09",
+    "close_price": 42.35,
+    "est_eps_2026": 3.1,
+    "est_pe": 13.7
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "營收連增＋CDMO題材！12/9上漲2.1%收42.35元，估EPS 3.1元",
+      "close_price": 42.35,
+      "est_eps": 3.1,
+      "est_pe": 13.7,
+      "content": "台耀(4746)具備營收連增與CDMO題材，12/9上漲2.1%收42.35元(另主動型ETF小幅減碼156張)。前三季EPS 2.08元，萬寶表列2026年預估EPS 3.1元(P/E約13.7倍)。",
+      "key_points": [
+        "營收連增加上CDMO業務推動，12/9漲2.1%收42.35元"
+      ]
+    }
+  ]
+}

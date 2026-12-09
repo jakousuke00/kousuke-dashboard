@@ -1,0 +1,40 @@
+{
+  "stock_id": "8054",
+  "stock_name": "安國",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "Arm架構伺服器CPU與ASIC設計服務"
+    ],
+    "theme_tags": [
+      "3奈米Arm伺服器CPU明年下半年送樣、2028量產",
+      "歐洲與法國SiPearl簽約",
+      "佈局中東日韓主權運算",
+      "估EPS -0.1元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "ASIC/CPU IP"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-09",
+    "est_eps_2026": -0.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "3奈米Arm伺服器CPU明年下半年送樣、2028量產！攜手SiPearl搶主權運算商機，營收年增123.73%",
+      "est_eps": -0.1,
+      "content": "安國(8054)布局3奈米Arm架構伺服器CPU預計2027年下半年送樣、2028年下半年量產並於2029-2030年放量，以CPU結合小晶片與ASIC設計服務拓展歐美客戶及中東日韓主權運算商機，歐洲已與法國SiPearl簽約。量產前以ASIC專案為主要營收來源，Q3營收15.43億元(年增75%)、稅後純益1,006萬元(EPS 0.09元)，累計營收年增123.73%。萬寶估2026年EPS -0.1元。",
+      "key_points": [
+        "3奈米Arm伺服器CPU預估2027H2送樣、2028H2量產，已簽約法國SiPearl",
+        "累計營收年增123.73%、Q3單季轉盈EPS 0.09元，估2026 EPS -0.1元"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "stock_id": "6588",
+  "stock_name": "東典光電",
+  "industry_profile": {
+    "main_industry": "網通/電信與光通訊",
+    "sub_industries": [
+      "光通訊濾光片"
+    ],
+    "theme_tags": [
+      "蘋果CPO題材帶動12/8漲停"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "光通訊"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-09"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "蘋果布局矽光子與CPO受惠鏈，前日亮燈漲停展現光通訊熱度",
+      "content": "東典光電(6588)隨蘋果布局矽光子與CPO及資料中心自研晶片計畫題材發酵，12/8與聯亞、穩懋同步收漲停。",
+      "key_points": [
+        "蘋果矽光子與CPO受惠概念股，12/8收漲停"
+      ]
+    }
+  ]
+}

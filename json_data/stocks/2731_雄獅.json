@@ -5,7 +5,8 @@
     "main_industry": "觀光餐飲與航運旅遊",
     "sub_industries": [
       "觀光",
-      "旅遊服務"
+      "旅遊服務",
+      "旅遊觀光"
     ],
     "theme_tags": [
       "旅行社龍頭",
@@ -13,9 +14,15 @@
       "低本益比",
       "春節買氣",
       "賞楓滑雪",
-      "萬寶2026預估EPS下調至13元(↓)"
+      "萬寶2026預估EPS下調至13元(↓)",
+      "萬寶2026預估EPS下調至13元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "觀光旅遊"
+      },
       {
         "date": "2026-12-08",
         "source": "萬寶晚報-精選圖表",
@@ -29,12 +36,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-08",
+    "as_of_date": "2026-12-09",
     "close_price": 142.5,
     "est_eps_2026": 13.0,
     "est_pe": 10.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "萬寶投顧微幅下調2026年預估EPS至13元",
+      "est_eps": 13.0,
+      "content": "萬寶投顧精選圖表將雄獅(2731) 2026年預估EPS調整為13元（標註下調箭頭）。",
+      "key_points": [
+        "萬寶投顧調整2026年預估EPS至13元(下調)"
+      ]
+    },
     {
       "date": "2026-12-08",
       "source_file": "reports/12月份/萬寶晚報-12_08.pdf",

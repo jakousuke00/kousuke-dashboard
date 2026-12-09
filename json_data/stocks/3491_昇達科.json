@@ -35,9 +35,15 @@
       "SpaceX太空夢漲多拉回12/4早盤跌停",
       "12/8強勢漲停",
       "三大法人買超上櫃金額第6(+3.35億)",
-      "主動型ETF加碼第11"
+      "主動型ETF加碼第11",
+      "萬寶2026預估EPS下調至15.5元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "低軌衛星"
+      },
       {
         "date": "2026-12-08",
         "source": "萬寶晚報-頭版 / 今晚HOT NEWS",
@@ -81,12 +87,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-08",
+    "as_of_date": "2026-12-09",
     "close_price": 1795.0,
-    "est_eps_2026": 18.5,
+    "est_eps_2026": 15.5,
     "est_pe": 97.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "萬寶投顧微幅下調2026年預估EPS至15.5元",
+      "est_eps": 15.5,
+      "content": "萬寶投顧精選圖表將昇達科(3491) 2026年預估EPS調整為15.5元（標註下調箭頭）。",
+      "key_points": [
+        "萬寶投顧調整2026年預估EPS至15.5元(下調)"
+      ]
+    },
     {
       "date": "2026-12-08",
       "source_file": "reports/12月份/萬寶晚報-12_08.pdf",

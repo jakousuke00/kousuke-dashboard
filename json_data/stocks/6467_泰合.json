@@ -1,0 +1,39 @@
+{
+  "stock_id": "6467",
+  "stock_name": "泰合",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "新藥開發與授權金"
+    ],
+    "theme_tags": [
+      "12/9漲停收216元(+9.9%)",
+      "授權金獲利預期"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-09",
+        "source": "萬寶晚報-華山論劍 / 強勢生技表",
+        "category_mentioned": "生技新藥"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-09",
+    "close_price": 216.0,
+    "est_eps_2026": -4.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-09",
+      "source_file": "reports/12月份/萬寶晚報-12_09.pdf",
+      "title": "授權金獲利預期發酵！12/9亮燈漲停收216元(+9.9%)，估EPS -4元",
+      "close_price": 216.0,
+      "est_eps": -4.0,
+      "content": "泰合(6467)受惠授權金獲利預期與生技避險買盤點火，12/9大漲9.9%漲停收216元。前三季EPS -2.98元，萬寶表列2026年預估EPS -4元。",
+      "key_points": [
+        "具授權金獲利預期題材，12/9大漲9.9%鎖漲停收216元"
+      ]
+    }
+  ]
+}
