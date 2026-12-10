@@ -1,0 +1,42 @@
+{
+  "stock_id": "6570",
+  "stock_name": "維田",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "機器人概念股(機器視覺)",
+      "工業電腦與自動化設備"
+    ],
+    "theme_tags": [
+      "機器人視覺",
+      "前三季EPS 2.51元/累計營收+27.7%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-32檔機器人概念股",
+        "category_mentioned": "機器視覺"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-10",
+    "close_price": 44.85,
+    "est_eps_2026": 1.6,
+    "est_pe": 28.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "前三季EPS 2.51元、累計營收年增27.7%，12/10收44.85元",
+      "close_price": 44.85,
+      "est_eps": 1.6,
+      "est_pe": 28.0,
+      "content": "維田(6570)12/10收44.85元，前三季EPS 2.51元、累計營收年增27.7%，萬寶估2026年EPS 1.6元(P/E 28倍)。",
+      "key_points": [
+        "前三季EPS 2.51元、累計營收+27.7%，收44.85元"
+      ]
+    }
+  ]
+}

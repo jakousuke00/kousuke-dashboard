@@ -5,14 +5,23 @@
     "main_industry": "文創/遊戲",
     "sub_industries": [
       "數位點數與遊戲通路",
-      "遊戲點數通路與金融科技"
+      "遊戲點數通路與金融科技",
+      "遊戲點數通路與數位金融支付"
     ],
     "theme_tags": [
       "Q4消費旺季",
       "前三季EPS 7.22元逼近去年全年",
-      "MyCard通路龍頭"
+      "MyCard通路龍頭",
+      "11月營收5.32億/前11月63.63億穩健",
+      "藍新科技攜應援科技推AI導購交易平台BuyTalk Agent",
+      "估2026 EPS 9.6元(P/E 10倍)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-個股聚焦",
+        "category_mentioned": "數位遊戲與金融科技"
+      },
       {
         "date": "2026-11-19",
         "source": "萬寶晚報-今晚爆個股 / 文化創意產業報告",
@@ -21,11 +30,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-19",
+    "as_of_date": "2026-12-10",
     "close_price": 95.2,
-    "est_eps_2026": 9.6
+    "est_eps_2026": 9.6,
+    "est_pe": 10.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "藍新攜應援科技打造AI導購平台BuyTalk Agent！前11月營收63.6億、P/E 10倍",
+      "est_eps": 9.6,
+      "est_pe": 10.0,
+      "content": "智冠(5478)11月營收5.32億元(月減3%)、前11月63.63億元營運維持穩定。MyCard推年末狂歡祭、中華網龍12月推大型資料片；子公司藍新科技攜手應援科技打造AI導購交易平台「BuyTalk Agent」，首波聚焦旅遊業布局代理式商務市場。萬寶估2026 EPS 9.6元(P/E 10倍)。",
+      "key_points": [
+        "前11月營收63.63億穩健，MyCard與中華網龍展開年底冬季活動",
+        "藍新科技攜應援科技推AI導購平台BuyTalk Agent，估EPS 9.6元(P/E 10倍)"
+      ]
+    },
     {
       "date": "2026-11-19",
       "source_file": "reports/11月份/萬寶晚報-11_19.pdf",

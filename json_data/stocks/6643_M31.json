@@ -5,19 +5,38 @@
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
       "矽智財IP",
-      "矽智財(IP)"
+      "矽智財(IP)",
+      "2奈米高速傳輸介面IP"
     ],
     "theme_tags": [
       "2奈米授權案",
       "權利金創高",
-      "ASIC漲停"
+      "ASIC漲停",
+      "列入日本Rapidus 2奈米CORE生態系首批13家IP夥伴",
+      "北美2奈米最快明年Q1認列權利金"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "矽智財"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13"
+    "as_of_date": "2026-12-10"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "列入日本Rapidus 2奈米CORE首批13家IP夥伴！北美2奈米專案最快明年Q1認列權利金",
+      "content": "日本Rapidus擴大2奈米CORE生態系，M31(6643)與乾瞻、安謀、益華、新思並列首批13家IP夥伴，有望於客戶規劃2奈米晶片之初爭取授權。M31 11月營收1.32億元(年減15.25%)，前11月16.24億元(年增5.85%)，北美客戶2奈米專案最快明年第一季認列權利金。",
+      "key_points": [
+        "與乾瞻並列日本Rapidus 2奈米CORE首批13家IP夥伴",
+        "前11月營收16.24億(+5.85%)，北美2奈米專案最快明年Q1認列權利金"
+      ]
+    },
     {
       "date": "2026-11-13",
       "content": "黃仁勳卸任輝達CEO後市場資金轉進非輝達與ASIC族群，M31於11/13盤中強攻漲停。",

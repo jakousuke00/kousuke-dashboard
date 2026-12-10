@@ -1,0 +1,44 @@
+{
+  "stock_id": "6565",
+  "stock_name": "物聯智慧",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "AIoT雲端平台與智慧安防軟體(興櫃)",
+      "Physical AI視覺應用"
+    ],
+    "theme_tags": [
+      "引進印度安防龍頭AIL策略股東",
+      "私募1,200萬股每股38.31元(持股30.66%)",
+      "12/10暴漲46.7%收21.9元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-阿樂情報站",
+        "category_mentioned": "興櫃AIoT安防軟體"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-10",
+    "close_price": 21.9,
+    "est_eps_2026": 1.5,
+    "est_pe": 14.6
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "引進印度安防龍頭AIL為策略股東！私募每股38.31元持股30.66%，12/10暴漲46.7%收21.9元",
+      "close_price": 21.9,
+      "est_eps": 1.5,
+      "est_pe": 14.6,
+      "content": "物聯智慧(6565)董事會通過引進印度上市安防科技集團Aditya Infotech Limited(AIL，旗下CP PLUS為印度領先影像監控品牌)為策略股東，預計私募發行普通股1,200萬股、每股38.31元，完成後AIL將持股30.66%。雙方將整合AIL硬體製造/印度通路與TUTK P2P核心連線、Kalay雲端平台(服務逾1.7億台裝置)及VMS平台，共攻AI on Demand、VLM多模態Physical AI與美日印非紅安防供應鏈。12/10股價大漲6.97元(+46.7%)收21.9元(盤中最高26.25元)、量能暴增至1,463張(+10,568.2%)，圖表顯示115年估EPS 1.50元。",
+      "key_points": [
+        "印度安防龍頭AIL擬以每股38.31元認購私募1,200萬股，持股30.66%成策略股東",
+        "結合AIL硬體與TUTK Kalay雲端搶攻Physical AI，12/10股價狂飆46.7%收21.9元"
+      ]
+    }
+  ]
+}

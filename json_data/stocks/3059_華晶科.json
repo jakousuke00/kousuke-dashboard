@@ -5,14 +5,23 @@
     "main_industry": "智能辨識概念股",
     "sub_industries": [
       "人臉辨識概念股",
-      "AI視覺晶片與光學"
+      "AI視覺晶片與光學",
+      "機器人概念股(機器視覺)",
+      "3D感測與AI視覺晶片"
     ],
     "theme_tags": [
       "智能辨識",
       "AI視覺",
-      "外資買超冠"
+      "外資買超冠",
+      "機器人視覺",
+      "前三季EPS 1.05元/累計營收+9.7%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-32檔機器人概念股",
+        "category_mentioned": "機器視覺"
+      },
       {
         "date": "2026-11-13",
         "source": "reports/11月份/萬寶產業報告-1113(萬寶晚報贈品).pdf",
@@ -21,12 +30,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13",
-    "close_price": 37.0,
+    "as_of_date": "2026-12-10",
+    "close_price": 34.55,
     "est_eps_2026": 1.2,
-    "est_pe": 30.8
+    "est_pe": 29.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "前三季EPS 1.05元、累計營收年增9.7%，12/10收34.55元",
+      "close_price": 34.55,
+      "est_eps": 1.2,
+      "est_pe": 29.0,
+      "content": "華晶科(3059)12/10收34.55元，前三季EPS 1.05元、累計營收年增9.7%，萬寶估2026年EPS 1.2元(P/E 29倍)。",
+      "key_points": [
+        "前三季EPS 1.05元、累計營收+9.7%，收34.55元"
+      ]
+    },
     {
       "date": "2026-11-13",
       "source_file": "reports/11月份/萬寶產業報告-1113(萬寶晚報贈品).pdf",

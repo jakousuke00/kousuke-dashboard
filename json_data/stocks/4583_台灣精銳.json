@@ -1,0 +1,43 @@
+{
+  "stock_id": "4583",
+  "stock_name": "台灣精銳",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "機器人概念股(減速機)",
+      "行星減速機龍頭"
+    ],
+    "theme_tags": [
+      "機器人減速機",
+      "前三季EPS 10.32元/累計營收+17.6%",
+      "估2026 EPS 12.5元(P/E 33倍)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-32檔機器人概念股",
+        "category_mentioned": "減速機"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-10",
+    "close_price": 411.0,
+    "est_eps_2026": 12.5,
+    "est_pe": 33.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "前三季EPS 10.32元、累計營收年增17.6%，收411元(估EPS 12.5元)",
+      "close_price": 411.0,
+      "est_eps": 12.5,
+      "est_pe": 33.0,
+      "content": "台灣精銳(4583)12/10收411元，前三季EPS 10.32元、累計營收年增17.6%，萬寶估2026年EPS 12.5元(P/E 33倍)。",
+      "key_points": [
+        "行星減速機大廠，前三季EPS 10.32元、累計營收+17.6%，收411元"
+      ]
+    }
+  ]
+}

@@ -6,7 +6,8 @@
     "sub_industries": [
       "車用與AI伺服器PCB",
       "AI伺服器PCB",
-      "PCB與CCL載板"
+      "PCB與CCL載板",
+      "低價AI/車用PCB"
     ],
     "theme_tags": [
       "AI伺服器與ASIC PCB",
@@ -15,9 +16,16 @@
       "高階多層板",
       "泰國廠",
       "PCB",
-      "EPS上修"
+      "EPS上修",
+      "12/10漲停板",
+      "PCB低價股反彈領漲"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "PCB/MB產業"
+      },
       {
         "date": "2026-10-07",
         "source": "萬寶晚報-10_07",
@@ -26,9 +34,18 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-10"
+    "as_of_date": "2026-12-10"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "12/10攻上漲停板！攜手楠梓電引領低價PCB族群反攻",
+      "content": "定穎投控(3715)12/10與楠梓電同步攻上漲停板，受惠PCB低價族群跌深反彈買盤進駐。",
+      "key_points": [
+        "12/10漲停，與楠梓電領漲PCB族群"
+      ]
+    },
     {
       "date": "2026-11-10",
       "source": "萬寶投顧精選圖表",

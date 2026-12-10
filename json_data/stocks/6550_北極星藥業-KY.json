@@ -1,0 +1,35 @@
+{
+  "stock_id": "6550",
+  "stock_name": "北極星藥業-KY",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "生技化工",
+      "抗癌新藥"
+    ],
+    "theme_tags": [
+      "12/10漲停"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "生技化工"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-10"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "12/10強鎖漲停！隨浩鼎、易威共同點亮生技新藥族群",
+      "content": "北極星藥業-KY(6550)12/10攻上漲停，與浩鼎、易威聯袂走高延續生技輪動氣勢。",
+      "key_points": [
+        "12/10漲停，隨生技新藥族群接棒走強"
+      ]
+    }
+  ]
+}

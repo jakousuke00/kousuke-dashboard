@@ -1,0 +1,42 @@
+{
+  "stock_id": "2359",
+  "stock_name": "所羅門",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "機器人概念股(機器視覺)",
+      "AI 3D視覺與輝達機器人夥伴"
+    ],
+    "theme_tags": [
+      "12/10漲停收100元整數關卡",
+      "前三季EPS 4.9元/估2026 EPS 3元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-華山論劍 / 32檔機器人概念股",
+        "category_mentioned": "機器視覺"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-10",
+    "close_price": 100.0,
+    "est_eps_2026": 3.0,
+    "est_pe": 33.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "12/10攻上漲停收100元！前三季EPS 4.9元、累計營收+7.9%，領軍機器人視覺股",
+      "close_price": 100.0,
+      "est_eps": 3.0,
+      "est_pe": 33.0,
+      "content": "所羅門(2359)12/10帶頭攻上漲停板收100元，前三季EPS 4.9元、累計營收年增7.9%，萬寶表列2026年估EPS 3元(P/E 33倍)。",
+      "key_points": [
+        "12/10強鎖漲停收100元，前三季EPS 4.9元、累計營收+7.9%"
+      ]
+    }
+  ]
+}

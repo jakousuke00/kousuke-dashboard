@@ -1,0 +1,43 @@
+{
+  "stock_id": "2250",
+  "stock_name": "IKKA-KY",
+  "industry_profile": {
+    "main_industry": "汽車與車用零組件",
+    "sub_industries": [
+      "機器人概念股(減速機)",
+      "精密塑膠齒輪模組"
+    ],
+    "theme_tags": [
+      "攜手能率創新與巴川控股攻散熱材料",
+      "估2026 EPS 4元(P/E 11倍)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶晚報-32檔機器人概念股 / 個股報導",
+        "category_mentioned": "減速機"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-10",
+    "close_price": 43.05,
+    "est_eps_2026": 4.0,
+    "est_pe": 11.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶晚報-12_10.pdf",
+      "title": "聯手能率創新/巴川攻液冷材料！本益比11倍收43.05元，估2026 EPS 4元",
+      "close_price": 43.05,
+      "est_eps": 4.0,
+      "est_pe": 11.0,
+      "content": "IKKA-KY(2250)名列減速機概念股，並將結合母公司能率創新與日本巴川控股合作切入AI液冷散熱與高功能材料。前三季EPS 1.19元、累計營收年減3.8%，12/10收43.05元，萬寶估2026年EPS 4元(P/E 11倍)。",
+      "key_points": [
+        "配合能率創新與日本巴川控股合攻AI伺服器散熱與高功能材料",
+        "12/10收43.05元，估2026 EPS 4元(P/E 11倍)"
+      ]
+    }
+  ]
+}

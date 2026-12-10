@@ -1,0 +1,43 @@
+{
+  "stock_id": "6961",
+  "stock_name": "旅天下",
+  "industry_profile": {
+    "main_industry": "觀光餐飲與航運旅遊",
+    "sub_industries": [
+      "中型旅行社",
+      "觀光旅遊"
+    ],
+    "theme_tags": [
+      "11月營收年增21.0%",
+      "估2026 EPS 3.1元(P/E 12.6倍)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-10",
+        "source": "萬寶產業報告-觀光旅遊",
+        "category_mentioned": "中型旅行社"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-10",
+    "close_price": 39.2,
+    "est_eps_2026": 3.1,
+    "est_pe": 12.6
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-10",
+      "source_file": "reports/12月份/萬寶產業報告-1210(萬寶晚報贈品).pdf",
+      "title": "11月營收年增21.0%表現穩健！收39.20元、估2026 EPS 3.1元(P/E 12.6倍)",
+      "close_price": 39.2,
+      "est_eps": 3.1,
+      "est_pe": 12.6,
+      "content": "旅天下(6961)12/10收39.20元，近5日小跌1.01%，11月營收年增21.0%，外資近5日小買4張。萬寶預估2026年EPS 3.1元，預估本益比12.6倍。",
+      "key_points": [
+        "11月營收年增21.0%，外資近5日小買4張",
+        "收39.20元，估2026 EPS 3.1元(P/E 12.6倍)"
+      ]
+    }
+  ]
+}

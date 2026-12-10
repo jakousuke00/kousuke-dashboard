@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T19:23:03+08:00",
+  "last_updated": "2026-12-11T00:24:33+08:00",
   "processed_files": {
     "reports/10月份/萬寶產業報告-1022(萬寶晚報贈品).pdf": {
       "processed_at": "2026-11-16T00:08:00+08:00",
@@ -576,6 +576,18 @@
       "report_type": "萬寶晚報",
       "main_topic": "外資再賣，指數震盪，小股點放撐盤面！健鼎/智邦/浩鼎/美時漲停，主動ETF搶買智邦創意、00406A清倉載板",
       "extracted_stocks_count": 85
+    },
+    "reports/12月份/萬寶產業報告-1210(萬寶晚報贈品).pdf": {
+      "report_date": "2026-12-10",
+      "report_type": "萬寶產業報告",
+      "main_topic": "觀光旅遊產業報告：大盤回檔中逆勢收紅，近5日上漲2.1%",
+      "extracted_stocks_count": 10
+    },
+    "reports/12月份/萬寶晚報-12_10.pdf": {
+      "report_date": "2026-12-10",
+      "report_type": "萬寶晚報",
+      "main_topic": "老黃年薪$1，輝達交10-Q強彈！亞股回魂低量漲、56檔漲停(機器人/生技/玻纖布/封測)，00985A大買通路股",
+      "extracted_stocks_count": 88
     }
   }
 }
