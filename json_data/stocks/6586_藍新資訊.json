@@ -5,14 +5,23 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "系統整合",
-      "雲端與資安"
+      "雲端與資安",
+      "ADC抗體藥物複合體與醣科學CDMO",
+      "興櫃生技"
     ],
     "theme_tags": [
       "新股掛牌",
       "掛牌首日",
-      "承銷價68元"
+      "承銷價68元",
+      "攜手日本富士軟片旗下FUJIFILM Toyama Chemical",
+      "CHOptimax Bioconjugate定點偶聯平台搶攻ADC"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃生技ADC"
+      },
       {
         "date": "2026-10-28",
         "source": "萬寶晚報-10_28",
@@ -21,9 +30,19 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-28"
+    "as_of_date": "2026-12-11"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶晚報-12_11.pdf",
+      "title": "攜手日本富士軟片旗下廠，搶攻全球ADC抗體藥物複合體開發製造商機！",
+      "content": "興櫃醣基(6586)與日本富士軟片集團旗下FUJIFILM Toyama Chemical簽署合作協議，結合自主研發之定點偶聯技術平台CHOptimax Bioconjugate與日方製程開發及量產能力，搶攻全球ADC開發製造商機。該平台利用抗體Fc區域高度保守N297醣鏈作為偶聯位置以精準控制藥物抗體比(DAR)，雙方提供可行性評估、製程開發至GMP製造整合服務。",
+      "key_points": [
+        "與富士軟片旗下FUJIFILM Toyama Chemical合作搶攻ADC CDMO商機",
+        "結合CHOptimax定點偶聯平台精準控制DAR與日方GMP量產能力"
+      ]
+    },
     {
       "date": "2026-10-28",
       "source_file": "萬寶晚報-10_28.pdf",

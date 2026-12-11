@@ -5,14 +5,24 @@
     "main_industry": "電腦周邊",
     "sub_industries": [
       "AI水冷散熱",
-      "CDU冷卻系統"
+      "CDU冷卻系統",
+      "AI資料中心液冷與供配電",
+      "興櫃AI基建"
     ],
     "theme_tags": [
       "廣運集團",
       "興櫃登錄",
-      "CDU水冷分配"
+      "CDU水冷分配",
+      "攜手日本Fantasista搶進仙台200MW AI資料中心",
+      "一期50MW唯一台廠採自有2.5MW CDU",
+      "仙台案總投資逾4,000億日圓"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃AI資料中心"
+      },
       {
         "date": "2026-10-29",
         "source": "萬寶晚報-10_29",
@@ -21,9 +31,19 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-29"
+    "as_of_date": "2026-12-11"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶晚報-12_11.pdf",
+      "title": "攜手日本Fantasista搶進仙台200MW AI資料中心！唯一台廠、一期優先採用自有2.5MW CDU",
+      "content": "興櫃金運(5235)與日本Fantasista簽署業務合作意向書，共同推進日本宮城縣仙台市AI資料中心開發，整體規劃受電容量約200MW，以第一期約50MW為初期合作重點，金運為唯一台灣廠商。第一期預計優先採用自有2.5MW冷卻液分配單元(CDU)並參與液冷與供配電系統規劃；仙台案總投資超過4,000億日圓，實際供應數量與營收貢獻仍待正式合約。",
+      "key_points": [
+        "攜手日本Fantasista開發仙台200MW AI資料中心(一期50MW)，唯一台廠",
+        "一期優先採用自有2.5MW CDU並參與液冷與供配電規劃，總投資逾4,000億日圓"
+      ]
+    },
     {
       "date": "2026-10-29",
       "source_file": "萬寶晚報-10_29.pdf",

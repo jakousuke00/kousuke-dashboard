@@ -8,7 +8,9 @@
       "Agentic AI與資安",
       "資安系統整合",
       "企業軟體與AI工具",
-      "企業AI平台與資安軟體"
+      "企業AI平台與資安軟體",
+      "資安需求",
+      "企業軟體與資安"
     ],
     "theme_tags": [
       "AI加值訂單占20%",
@@ -16,9 +18,16 @@
       "資安概念股低本益比(P/E 15倍)",
       "11月營收1.96億(+8.21% MoM)",
       "發表C.ai AI 3.0 Agentic AI平台與MCP協定串接",
-      "引進Mend.io與ColorTokens資安"
+      "引進Mend.io與ColorTokens資安",
+      "五大防禦性抗跌族群-資安需求",
+      "前三季EPS 4.86元/估2026 EPS 7.0元(P/E 16倍)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶晚報-18檔五大防禦性抗跌族群股",
+        "category_mentioned": "資安需求"
+      },
       {
         "date": "2026-12-08",
         "source": "萬寶晚報-今晚爆個股",
@@ -32,12 +41,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-08",
-    "close_price": 102.5,
+    "as_of_date": "2026-12-11",
+    "close_price": 115.0,
     "est_eps_2026": 7.0,
-    "est_pe": 14.0
+    "est_pe": 16.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶晚報-12_11.pdf",
+      "title": "資安防禦股！前三季EPS 4.86元、累計營收年增5%，收115元(P/E 16倍)",
+      "close_price": 115.0,
+      "est_eps": 7.0,
+      "est_pe": 16.0,
+      "content": "叡揚(6752)入選18檔防禦抗跌資安族群，12/11收115元，前三季EPS 4.86元、前11月累計營收年增5%，萬寶估2026 EPS 7.0元(P/E 16倍)。",
+      "key_points": [
+        "前三季EPS 4.86元、累計營收+5%，估2026 EPS 7.0元(P/E 16倍)"
+      ]
+    },
     {
       "date": "2026-12-08",
       "source_file": "reports/12月份/萬寶晚報-12_08.pdf",

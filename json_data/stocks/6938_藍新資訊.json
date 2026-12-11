@@ -1,0 +1,44 @@
+{
+  "stock_id": "6938",
+  "stock_name": "藍新資訊",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "資安需求",
+      "資安與雲端基礎設施"
+    ],
+    "theme_tags": [
+      "12/11逆勢漲停收98.2元突破98元壓力",
+      "前11月累計營收年增31.8%",
+      "前三季EPS 4.55元(P/E 16倍)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶晚報-華山論劍 / 18檔五大防禦性抗跌族群股",
+        "category_mentioned": "資安需求"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-11",
+    "close_price": 98.2,
+    "est_eps_2026": 6.2,
+    "est_pe": 16.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶晚報-12_11.pdf",
+      "title": "大盤暴跌逆勢鎖漲停突破98元壓力收98.2元！前11月營收年增31.8%(P/E 16倍)",
+      "close_price": 98.2,
+      "est_eps": 6.2,
+      "est_pe": 16.0,
+      "content": "藍新資訊(6938)12/11逆勢鎖上漲停板突破98元壓力區收98.2元。基本面成長亮眼，前11月累計營收年增31.8%、前三季EPS 4.55元，萬寶估2026 EPS 6.2元(P/E 16倍)。",
+      "key_points": [
+        "12/11逆勢漲停突破98元壓力收98.2元，前11月累計營收年增31.8%",
+        "前三季EPS 4.55元、估2026 EPS 6.2元(P/E 16倍)"
+      ]
+    }
+  ]
+}

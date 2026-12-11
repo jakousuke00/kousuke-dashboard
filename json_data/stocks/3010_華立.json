@@ -4,21 +4,47 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "先進封裝設備與材料"
+      "先進封裝設備與材料",
+      "資訊/IC通路",
+      "IC與電子零組件通路"
     ],
     "theme_tags": [
       "先進製程材料",
       "高階CCL",
       "ABF載板",
       "乾膜",
-      "低軌衛星"
+      "低軌衛星",
+      "11月營收年增12.2%",
+      "估2026 EPS 13.0元(P/E 8.0倍)"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶產業報告-資訊/IC通路",
+        "category_mentioned": "IC與電子零組件通路"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2026-12-11",
+    "close_price": 104.0,
+    "est_eps_2026": 13.0,
+    "est_pe": 8.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶產業報告-1211(萬寶晚報贈品).pdf",
+      "title": "11月營收年增12.2%、收104.00元，估2026 EPS 13.0元(P/E 8.0倍)",
+      "close_price": 104.0,
+      "est_eps": 13.0,
+      "est_pe": 8.0,
+      "content": "華立(3010)12/11收104.00元，近5日下跌6.73%，11月營收年增12.2%，近5日外資賣超826張。萬寶預估2026年EPS 13.0元，預估本益比8.0倍。",
+      "key_points": [
+        "11月營收年增12.2%，近5日跌6.73%收104元",
+        "估2026 EPS 13.0元，預估本益比8.0倍"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "今晚爆個股",

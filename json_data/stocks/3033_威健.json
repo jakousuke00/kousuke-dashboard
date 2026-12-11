@@ -1,0 +1,44 @@
+{
+  "stock_id": "3033",
+  "stock_name": "威健",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "資訊/IC通路",
+      "IC與電子零組件通路"
+    ],
+    "theme_tags": [
+      "11月營收年增29.7%",
+      "外資近5日賣超1,705張",
+      "預估本益比4.7倍"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶產業報告-資訊/IC通路",
+        "category_mentioned": "IC與電子零組件通路"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-11",
+    "close_price": 33.5,
+    "est_eps_2026": 7.2,
+    "est_pe": 4.7
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶產業報告-1211(萬寶晚報贈品).pdf",
+      "title": "11月營收年增29.7%、收33.50元，估2026 EPS 7.2元(P/E 4.7倍)",
+      "close_price": 33.5,
+      "est_eps": 7.2,
+      "est_pe": 4.7,
+      "content": "威健(3033)12/11收33.50元，近5日下跌5.90%，11月營收年增29.7%，近5日外資賣超1,705張。萬寶預估2026年EPS 7.2元，預估本益比4.7倍。",
+      "key_points": [
+        "11月營收年增29.7%，外資近5日賣超1,705張",
+        "估2026 EPS 7.2元，預估本益比4.7倍"
+      ]
+    }
+  ]
+}

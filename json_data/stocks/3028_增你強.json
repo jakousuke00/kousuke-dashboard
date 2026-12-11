@@ -5,16 +5,45 @@
     "main_industry": "電子通路",
     "sub_industries": [
       "IC通路",
-      "功率半導體與記憶體代理"
+      "功率半導體與記憶體代理",
+      "資訊/IC通路",
+      "IC與電子零組件通路"
     ],
     "theme_tags": [
       "前三季獲利創上市新高",
-      "AI伺服器電源元件"
+      "AI伺服器電源元件",
+      "AI伺服器電源/記憶體帶動11月營收逆勢月增",
+      "11月營收年增33.0%",
+      "估2026 EPS 9.6元(P/E 5.3倍)"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶產業報告-資訊/IC通路",
+        "category_mentioned": "IC與電子零組件通路"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-12-11",
+    "close_price": 50.6,
+    "est_eps_2026": 9.6,
+    "est_pe": 5.3
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶產業報告-1211(萬寶晚報贈品).pdf",
+      "title": "產品組合分散！受惠AI伺服器電源帶動11月逆勢月增、年增33.0%(P/E 5.3倍)",
+      "close_price": 50.6,
+      "est_eps": 9.6,
+      "est_pe": 5.3,
+      "content": "增你強(3028)產品組合較分散，成長來自AI伺服器電源、記憶體及其他半導體零組件，帶動11月營收逆勢月增、年增33.0%。12/11收50.60元、近5日下跌8.17%(外資賣超341張)，萬寶預估2026年EPS 9.6元(P/E 5.3倍)。",
+      "key_points": [
+        "AI伺服器電源與多元半導體帶動11月營收逆勢月增、年增33.0%",
+        "收50.60元，估2026 EPS 9.6元(P/E 5.3倍)"
+      ]
+    },
     {
       "report_date": "2026-11-05",
       "source_section": "今晚爆個股",

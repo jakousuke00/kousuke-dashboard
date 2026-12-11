@@ -5,13 +5,22 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "資安系統整合",
-      "零信任身分認證與電子簽章"
+      "零信任身分認證與電子簽章",
+      "資安需求",
+      "零信任認證與後量子密碼PQC"
     ],
     "theme_tags": [
       "12/4漲停收104元",
-      "估2026 EPS 4.4元"
+      "估2026 EPS 4.4元",
+      "五大防禦性抗跌族群-資安需求",
+      "前三季EPS 2.36元/估2026 EPS 4.4元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-11",
+        "source": "萬寶晚報-18檔五大防禦性抗跌族群股",
+        "category_mentioned": "資安需求"
+      },
       {
         "date": "2026-12-04",
         "source": "萬寶晚報-精選圖表",
@@ -20,12 +29,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-04",
-    "close_price": 104.0,
+    "as_of_date": "2026-12-11",
+    "close_price": 125.5,
     "est_eps_2026": 4.4,
-    "est_pe": 23.6
+    "est_pe": 29.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-11",
+      "source_file": "reports/12月份/萬寶晚報-12_11.pdf",
+      "title": "資安防禦股！前三季EPS 2.36元、累計營收+1.9%，收125.5元(P/E 29倍)",
+      "close_price": 125.5,
+      "est_eps": 4.4,
+      "est_pe": 29.0,
+      "content": "全景軟體(8272)入選18檔防禦抗跌資安族群，12/11收125.5元，前三季EPS 2.36元、前11月累計營收年增1.9%，萬寶估2026 EPS 4.4元(P/E 29倍)。",
+      "key_points": [
+        "入選資安防禦族群，前三季EPS 2.36元、估2026 EPS 4.4元(P/E 29倍)"
+      ]
+    },
     {
       "date": "2026-12-04",
       "source_file": "reports/12月份/萬寶晚報-12_04.pdf",
