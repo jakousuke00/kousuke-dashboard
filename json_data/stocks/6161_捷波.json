@@ -1,0 +1,41 @@
+{
+  "stock_id": "6161",
+  "stock_name": "捷波",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "IPC工業電腦與智慧零售"
+    ],
+    "theme_tags": [
+      "接單出貨比達1.2",
+      "受惠Intel CPU停產最後採購訂單",
+      "前三季EPS 3.68元(淨利+86.8%)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-14",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "工業電腦"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-14",
+    "est_eps_2026": 4.8,
+    "est_pe": 10.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-14",
+      "source_file": "reports/12月份/萬寶晚報-12_14.pdf",
+      "title": "接單出貨比1.2！受惠Intel CPU停產最後採購與智慧零售，前三季EPS 3.68元",
+      "est_eps": 4.8,
+      "est_pe": 10.0,
+      "content": "捷波(6161)前11月營收14.52億元(+10.37%)，接單出貨比達1.2(接單高出出貨約兩成)；受惠英特爾部分CPU停產帶動最後採購及產品換代，加上美國智慧自助服務機、歐洲智慧購物車等AI智慧零售專案導入，明年營運續看成長，前三季稅後淨利年增86.8%、EPS 3.68元。萬寶估2026 EPS 4.8元(P/E 10倍)。",
+      "key_points": [
+        "B/B達1.2，Intel CPU停產最後採購與美歐AI智慧零售專案導入",
+        "前三季淨利年增86.8%、EPS 3.68元，估2026 EPS 4.8元(P/E 10倍)"
+      ]
+    }
+  ]
+}

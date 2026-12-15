@@ -5,14 +5,24 @@
     "main_industry": "智能辨識概念股",
     "sub_industries": [
       "人臉辨識概念股",
-      "邊緣AI電腦"
+      "邊緣AI電腦",
+      "Edge AI地端設備",
+      "工業電腦與準系統"
     ],
     "theme_tags": [
       "智能辨識",
       "人臉辨識",
-      "邊緣AI"
+      "邊緣AI",
+      "Q3本業轉盈(毛利率47%/營益率5.86%)",
+      "搶日本與台灣Edge AI專案及非紅轉單",
+      "前11月+11.2%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "Edge AI與準系統"
+      },
       {
         "date": "2026-11-13",
         "source": "reports/11月份/萬寶產業報告-1113(萬寶晚報贈品).pdf",
@@ -21,12 +31,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13",
+    "as_of_date": "2026-12-15",
     "close_price": 14.3,
     "est_eps_2026": 0.1,
-    "est_pe": 143.0
+    "est_pe": 131.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "Q3本業轉盈(毛利率47%)！受惠日台Edge AI地端部署與非紅轉單",
+      "est_eps": 0.1,
+      "est_pe": 131.0,
+      "content": "輔信(2405)受惠日本及台灣Edge AI地端部署客製化專案，Q3本業由虧轉盈(毛利率47%、營益率5.86%)，明年拚延續雙位數成長並爭取非紅供應鏈轉單；前11月營收17.83億(+11.2%)、前三季EPS 0.07元優於過去三年。萬寶估2026 EPS 0.1元(P/E 131倍)。",
+      "key_points": [
+        "Q3本業轉盈(毛利率47%)，日台Edge AI地端需求帶動明年拚雙位數成長"
+      ]
+    },
     {
       "date": "2026-11-13",
       "source_file": "reports/11月份/萬寶產業報告-1113(萬寶晚報贈品).pdf",

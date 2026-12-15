@@ -1,0 +1,35 @@
+{
+  "stock_id": "8033",
+  "stock_name": "雷虎",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "無人機軍工"
+    ],
+    "theme_tags": [
+      "無人機龍頭12/15強攻漲停",
+      "國防部322億無人機採購案受惠"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "軍工無人機"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-15"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "國防部322億標案激勵無人機起飛！龍頭雷虎12/15強鎖漲停",
+      "content": "雷虎(8033)受惠國防部公告322億元無人機採購標案激勵，身為國內無人機龍頭於12/15大盤重挫中逆勢強攻漲停。",
+      "key_points": [
+        "國防部322億無人機採購案激勵，12/15逆勢攻上漲停"
+      ]
+    }
+  ]
+}

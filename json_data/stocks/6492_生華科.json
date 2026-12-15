@@ -1,0 +1,39 @@
+{
+  "stock_id": "6492",
+  "stock_name": "生華科",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "新藥研發(抗癌與ADC聯合療法)"
+    ],
+    "theme_tags": [
+      "CX-5461聯合Enhertu 1b期臨床完成首位給藥",
+      "鎖定HER2實體腫瘤與乳癌"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "抗癌新藥"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-15",
+    "est_eps_2026": -3.5
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "CX-5461聯合ADC藥Enhertu 1b期臨床完成首位患者給藥！獲美NCI支持",
+      "est_eps": -3.5,
+      "est_pe": null,
+      "content": "生華科(6492)核心抗癌新藥CX-5461與ADC藥物Enhertu聯合治療之1b期臨床完成首位患者給藥，由美國國家癌症研究所(NCI)支持於美多中心展開，鎖定HER2表現實體腫瘤與乳癌(含低表達族群)，並同步推進與PD-1抑制劑聯合臨床朝組合治療平台發展。萬寶估2026 EPS -3.5元。",
+      "key_points": [
+        "CX-5461聯合Enhertu 1b期臨床完成首位給藥(美NCI支持)",
+        "推進與PD-1聯合臨床，估2026 EPS -3.5元"
+      ]
+    }
+  ]
+}

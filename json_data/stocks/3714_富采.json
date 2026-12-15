@@ -6,16 +6,42 @@
     "sub_industries": [
       "車用LED",
       "Micro LED",
-      "AI光通訊光源"
+      "AI光通訊光源",
+      "Micro LED光互連",
+      "光電半導體"
     ],
     "theme_tags": [
       "業外挹注前三季轉盈",
-      "聚焦AI光通訊與車用"
+      "聚焦AI光通訊與車用",
+      "攜美商Avicena推LightBundle光互連進軍AI Scale-up/in",
+      "11月營收年增15%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-14",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "光電與AI光互連"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-12-14",
+    "est_eps_2026": 3.2,
+    "est_pe": 22.0
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-12-14",
+      "source_file": "reports/12月份/萬寶晚報-12_14.pdf",
+      "title": "攜美商Avicena攻Micro LED光互連！搶AI Scale-up/in低功耗連結，估P/E 22倍",
+      "est_eps": 3.2,
+      "est_pe": 22.0,
+      "content": "富采(3714)宣布與美國Micro LED光互連技術廠Avicena達成戰略合作，由富采擔任產品供應商導入LightBundle光互連方案，鎖定次世代AI系統Scale-up及Scale-in高頻寬低功耗連接需求。11月營收19.46億(月減1.47%/年增15%)、前11月221.8億(+8.93%)。萬寶估2026 EPS 3.2元(P/E 22倍)。",
+      "key_points": [
+        "攜美商Avicena導入LightBundle Micro LED光互連切AI基礎設施",
+        "11月營收19.46億年增15%、前11月+8.93%，估2026 EPS 3.2元"
+      ]
+    },
     {
       "report_date": "2026-11-06",
       "source_section": "今晚爆個股",

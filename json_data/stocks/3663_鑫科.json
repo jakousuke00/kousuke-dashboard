@@ -1,0 +1,41 @@
+{
+  "stock_id": "3663",
+  "stock_name": "鑫科",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "FOPLP金屬載板",
+      "晶振金靶與載板"
+    ],
+    "theme_tags": [
+      "FOPLP金屬載板本季小量出貨明年H2放量",
+      "晶圓級封裝載板送國際大廠驗證"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-14",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "先進封裝材料"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-14",
+    "est_eps_2026": 0.5,
+    "est_pe": 79.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-14",
+      "source_file": "reports/12月份/萬寶晚報-12_14.pdf",
+      "title": "FOPLP金屬載板本季小量出貨、明年H2放量！前11月營收年增31%",
+      "est_eps": 0.5,
+      "est_pe": 79.0,
+      "content": "鑫科(3663)法說會表示面板級扇出型封裝(FOPLP)金屬載板本季已小量出貨，明年Q2量產效應浮現、H2顯著放量；新一代改質鋼板月底送客戶上機測試並啟動擴產，晶圓級封裝載板已送國際封裝大廠驗證瞄準2027年放量。11月營收4.88億(-5.6%)、前11月67.47億(+31%)。萬寶估2026 EPS 0.5元(P/E 79倍)。",
+      "key_points": [
+        "FOPLP金屬載板本季小量出貨、明年H2放量，改質鋼板啟動擴產",
+        "前11月營收67.47億年增31%，晶圓級封裝載板送國際廠驗證"
+      ]
+    }
+  ]
+}

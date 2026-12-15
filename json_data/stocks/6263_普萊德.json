@@ -5,14 +5,22 @@
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
       "工業級網通設備",
-      "PoE網路交換器"
+      "PoE網路交換器",
+      "PQC後量子密碼",
+      "網通設備/加密硬體"
     ],
     "theme_tags": [
       "Q3毛利率48.4%創歷史新高",
       "前三季EPS 6.9元",
-      "工業網通占比逾五成"
+      "工業網通占比逾五成",
+      "前11月累計營收+9.7%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-14檔PQC後量子密碼概念股",
+        "category_mentioned": "網通設備/加密硬體"
+      },
       {
         "date": "2026-11-17",
         "source": "萬寶晚報-今晚爆個股",
@@ -21,11 +29,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-17",
+    "as_of_date": "2026-12-15",
     "est_eps_2026": 9.2,
-    "est_pe": 16
+    "est_pe": 18.0,
+    "close_price": 168.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "入列PQC網通設備/加密硬體！前三季EPS 6.9元、收168元(P/E 18倍)",
+      "close_price": 168.0,
+      "est_eps": 9.2,
+      "est_pe": 18.0,
+      "content": "普萊德(6263)入列PQC概念「網通設備/加密硬體」類，前三季EPS 6.9元、前11月累計營收年增9.7%，收168元，萬寶估2026 EPS 9.2元(P/E 18倍)。",
+      "key_points": [
+        "前三季EPS 6.9元、累計+9.7%，估2026 EPS 9.2元(P/E 18倍)"
+      ]
+    },
     {
       "date": "2026-11-17",
       "source_file": "reports/11月份/萬寶晚報-11_17.pdf",

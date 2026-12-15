@@ -1,0 +1,43 @@
+{
+  "stock_id": "6534",
+  "stock_name": "正瀚-創",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "農糧肥飼料",
+      "農藥與植物保護"
+    ],
+    "theme_tags": [
+      "11月營收年增11.7%",
+      "估2026 EPS 5.4元(P/E 14.3倍)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-12",
+        "source": "萬寶產業報告-農糧肥飼料",
+        "category_mentioned": "農藥與植物保護"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-12",
+    "close_price": 77.0,
+    "est_eps_2026": 5.4,
+    "est_pe": 14.3
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-12",
+      "source_file": "reports/12月份/萬寶產業報告-1212(萬寶晚報贈品).pdf",
+      "title": "11月營收年增11.7%、收77.00元，估2026 EPS 5.4元(P/E 14.3倍)",
+      "close_price": 77.0,
+      "est_eps": 5.4,
+      "est_pe": 14.3,
+      "content": "正瀚-創(6534)12/11收77.00元，近5日下跌2.65%，11月營收年增11.7%，外資近5日賣超29張。萬寶預估2026年EPS 5.4元，預估本益比14.3倍。",
+      "key_points": [
+        "11月營收年增11.7%，近5日跌2.65%收77.00元",
+        "估2026 EPS 5.4元(P/E 14.3倍)"
+      ]
+    }
+  ]
+}

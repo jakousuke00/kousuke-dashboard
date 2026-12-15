@@ -10,7 +10,9 @@
       "RISC-V矽智財(IP)",
       "PQC後量子密碼IP",
       "RISC-V處理器矽智財",
-      "PQC後量子密碼安全處理器"
+      "PQC後量子密碼安全處理器",
+      "PQC後量子密碼",
+      "IP/晶片設計"
     ],
     "theme_tags": [
       "RISC-V",
@@ -22,9 +24,16 @@
       "PQC後量子密碼IP受惠股",
       "前10月營收年增30%",
       "透過AndeSentry框架搶攻PQC後量子密碼處理器商機",
-      "攜振生半導體推NIST PQC晶片、曾與力旺/熵碼導入安全處理器"
+      "攜振生半導體推NIST PQC晶片、曾與力旺/熵碼導入安全處理器",
+      "前11月累計營收年增32.6%",
+      "RISC-V與PQC晶片布局"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-14檔PQC後量子密碼概念股",
+        "category_mentioned": "IP/晶片設計"
+      },
       {
         "date": "2026-12-07",
         "source": "萬寶晚報-今晚爆個股",
@@ -48,11 +57,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-07",
-    "close_price": 248.5,
+    "as_of_date": "2026-12-15",
+    "close_price": 194.5,
     "est_eps_2026": -6.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "入列PQC概念「IP/晶片設計」！前11月營收年增32.6%、收194.5元",
+      "close_price": 194.5,
+      "est_eps": -6.0,
+      "est_pe": null,
+      "content": "晶心科(6533)入列14檔PQC後量子密碼概念股「IP/晶片設計」類，前三季EPS -5.2元、前11月累計營收年增32.6%，12/15收194.5元，萬寶估2026 EPS -6元。",
+      "key_points": [
+        "前11月累計營收年增32.6%，收194.5元"
+      ]
+    },
     {
       "date": "2026-12-07",
       "source_file": "reports/12月份/萬寶晚報-12_07.pdf",

@@ -8,7 +8,9 @@
       "伺服器BMC晶片",
       "車用MCU",
       "電池管理BMS",
-      "微控制器(MCU)與資安晶片(TPM)"
+      "微控制器(MCU)與資安晶片(TPM)",
+      "PQC後量子密碼",
+      "伺服器/控制晶片(BMC/TPM)"
     ],
     "theme_tags": [
       "新一代BMC量產",
@@ -17,9 +19,16 @@
       "萬寶下修EPS",
       "BMC量產時程",
       "虧損壓力",
-      "大摩點名後量子密碼(PQC)資安受惠股"
+      "大摩點名後量子密碼(PQC)資安受惠股",
+      "前11月累計營收年增6.2%",
+      "BMC與安全晶片概念"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-14檔PQC後量子密碼概念股",
+        "category_mentioned": "伺服器/控制晶片"
+      },
       {
         "date": "2026-12-09",
         "source": "萬寶晚報-包打聽快報",
@@ -33,11 +42,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-09",
-    "close_price": 119.0,
-    "est_eps_2026": -2.4
+    "as_of_date": "2026-12-15",
+    "close_price": 92.6,
+    "est_eps_2026": -3.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "入列PQC概念「伺服器/控制晶片」，前11月營收+6.2%、收92.6元",
+      "close_price": 92.6,
+      "est_eps": -3.0,
+      "est_pe": null,
+      "content": "新唐(4919)入列14檔PQC後量子密碼概念股「伺服器/控制晶片」類，前三季EPS -1.85元、前11月累計營收年增6.2%，收92.6元，萬寶估2026 EPS -3元。",
+      "key_points": [
+        "前11月累計營收年增6.2%，收92.6元"
+      ]
+    },
     {
       "date": "2026-12-09",
       "source_file": "reports/12月份/萬寶晚報-12_09.pdf",

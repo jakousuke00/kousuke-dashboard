@@ -1,0 +1,44 @@
+{
+  "stock_id": "1709",
+  "stock_name": "和益",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "生技化工",
+      "化工"
+    ],
+    "theme_tags": [
+      "11月營收年增70.6%",
+      "外資近5日買超1,135張",
+      "估P/E僅8.3倍"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶產業報告-生技化工",
+        "category_mentioned": "化工"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-15",
+    "close_price": 33.35,
+    "est_eps_2026": 4.0,
+    "est_pe": 8.3
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶產業報告-1215(萬寶晚報贈品).pdf",
+      "title": "11月營收年增70.6%且外資買超1,135張，估P/E僅8.3倍",
+      "close_price": 33.35,
+      "est_eps": 4.0,
+      "est_pe": 8.3,
+      "content": "和益(1709)12/15收33.35元，受化工族群走弱影響近5日下跌14.49%，但基本面11月營收年增70.6%、近5日獲外資買超1,135張。萬寶預估2026年EPS 4.0元(P/E 8.3倍)。",
+      "key_points": [
+        "11月營收年增70.6%、外資近5日買超1,135張",
+        "估2026 EPS 4.0元，預估本益比僅8.3倍"
+      ]
+    }
+  ]
+}

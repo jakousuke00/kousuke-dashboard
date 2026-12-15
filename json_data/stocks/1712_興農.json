@@ -1,0 +1,43 @@
+{
+  "stock_id": "1712",
+  "stock_name": "興農",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "農糧肥飼料",
+      "農藥與植物保護"
+    ],
+    "theme_tags": [
+      "近5日微跌0.13%抗跌",
+      "11月營收年增0.2%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-12",
+        "source": "萬寶產業報告-農糧肥飼料",
+        "category_mentioned": "農藥與植物保護"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-12",
+    "close_price": 39.55,
+    "est_eps_2026": 2.5,
+    "est_pe": 15.8
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-12",
+      "source_file": "reports/12月份/萬寶產業報告-1212(萬寶晚報贈品).pdf",
+      "title": "近5日抗跌僅微跌0.13%收39.55元，估2026 EPS 2.5元(P/E 15.8倍)",
+      "close_price": 39.55,
+      "est_eps": 2.5,
+      "est_pe": 15.8,
+      "content": "興農(1712)12/11收39.55元，近5日僅微跌0.13%抗跌於大盤(-10.1%)，11月營收年增0.2%，近5日外資買超34張。萬寶預估2026年EPS 2.5元(P/E 15.8倍)。",
+      "key_points": [
+        "近5日微跌0.13%相對抗跌，外資小買34張",
+        "估2026 EPS 2.5元(P/E 15.8倍)"
+      ]
+    }
+  ]
+}

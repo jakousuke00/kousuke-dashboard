@@ -1,0 +1,38 @@
+{
+  "stock_id": "7913",
+  "stock_name": "通寶半導體",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "PQC後量子密碼晶片",
+      "ASIC設計服務"
+    ],
+    "theme_tags": [
+      "興櫃搶先爆：PQC晶片獲國際大廠導入(NIST驗證)",
+      "QB77採台積電先進製程",
+      "本月中下旬申請創新板"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃IC設計/PQC"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-15"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "興櫃PQC新星！晶片過NIST驗證獲國際大廠導入(台積電製程)，本月申請創新板",
+      "content": "通寶半導體(7913)旗下後量子密碼(PQC)晶片獲多家國際大廠導入，演算法已過美國NIST驗證；旗艦QB77採台積電先進製程、入門款QB2預計明年Q2定案，兩系列明年陸續量產；另開發耗材防偽晶片並跨足機器人、無人載具飛控，預計本月中下旬申請創新板上市。",
+      "key_points": [
+        "PQC晶片過美NIST驗證並獲國際大廠導入，旗艦QB77採台積電先進製程",
+        "預計本月中下旬向證交所申請創新板上市"
+      ]
+    }
+  ]
+}

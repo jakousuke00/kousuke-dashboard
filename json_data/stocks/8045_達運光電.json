@@ -4,19 +4,43 @@
   "industry_profile": {
     "main_industry": "汽車與車用零組件",
     "sub_industries": [
-      "軍工航太、汽車與複材"
+      "軍工航太、汽車與複材",
+      "AIoT智慧安防與無人機",
+      "寬頻通訊設備"
     ],
     "theme_tags": [
       "國防科技",
       "無人機通訊",
-      "智慧安防"
+      "智慧安防",
+      "攜美商Markforged參展越南防務展",
+      "11月營收1.57億(+225.74%)",
+      "前11月+43.73%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-15",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "無人機與智慧安防"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2026-12-15",
+    "est_eps_2026": 0.6,
+    "est_pe": 73.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-15",
+      "source_file": "reports/12月份/萬寶晚報-12_15.pdf",
+      "title": "攜Markforged參展越南防務展搶東南亞國防後勤！11月營收飆增225.74%",
+      "est_eps": 0.6,
+      "est_pe": 73.0,
+      "content": "達運光電(8045)由射頻寬頻延伸至AIoT智慧安防及無人機應用，攜美商Markforged在台共建先進製造中心並取得越南總代理，參展越南國際防務展搶東南亞國防後勤商機。新業務認列帶動11月營收1.57億元(月增41.03%/年增225.74%)、前11月年增43.73%。萬寶估2026 EPS 0.6元(P/E 73倍)。",
+      "key_points": [
+        "攜美商Markforged攻東南亞國防後勤與無人機，11月營收年增225.74%"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "今晚爆個股",

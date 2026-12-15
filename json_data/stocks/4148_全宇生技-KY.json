@@ -1,0 +1,43 @@
+{
+  "stock_id": "4148",
+  "stock_name": "全宇生技-KY",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "農糧肥飼料",
+      "其他農糧與生技肥料"
+    ],
+    "theme_tags": [
+      "今年累計營收年增18.1%表列最高",
+      "估2026 EPS 3.1元(P/E 10.6倍)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-12",
+        "source": "萬寶產業報告-農糧肥飼料",
+        "category_mentioned": "農糧肥飼料"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-12",
+    "close_price": 32.85,
+    "est_eps_2026": 3.1,
+    "est_pe": 10.6
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-12",
+      "source_file": "reports/12月份/萬寶產業報告-1212(萬寶晚報贈品).pdf",
+      "title": "今年累計營收年增18.1%居表列之冠！收32.85元、估P/E 10.6倍",
+      "close_price": 32.85,
+      "est_eps": 3.1,
+      "est_pe": 10.6,
+      "content": "全宇生技-KY(4148)今年累計營收年增18.1%為表列農糧股最高(11月單月年增0.7%)；12/11收32.85元、近5日跌4.51%，外資近5日買超36張。萬寶預估2026年EPS 3.1元(P/E 10.6倍)。",
+      "key_points": [
+        "今年累計營收年增18.1%為表列最高，外資近5日買超36張",
+        "估2026 EPS 3.1元(P/E 10.6倍)"
+      ]
+    }
+  ]
+}
