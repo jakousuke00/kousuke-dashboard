@@ -1,0 +1,41 @@
+{
+  "stock_id": "3485",
+  "stock_name": "敘豐",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "機構件與工業自動化"
+    ],
+    "theme_tags": [
+      "12/16開低V轉漲停收154元(振幅17.5%)",
+      "前三季EPS 4.71元/累計+25%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-16",
+        "source": "萬寶晚報-16檔股價開低V轉攻上漲停股",
+        "category_mentioned": "開低V轉漲停股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-16",
+    "close_price": 154.0,
+    "est_eps_2026": 6.4,
+    "est_pe": 24.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-16",
+      "source_file": "reports/12月份/萬寶晚報-12_16.pdf",
+      "title": "開低V轉漲停收154元(振幅17.5%)，前三季EPS 4.71元、估EPS 6.4元",
+      "close_price": 154.0,
+      "est_eps": 6.4,
+      "est_pe": 24.1,
+      "content": "敘豐(3485)12/16開低V轉漲停收154元(振幅17.5%)；前三季EPS 4.71元、前11月累計營收年增25%，萬寶估2026 EPS 6.4元。",
+      "key_points": [
+        "12/16 V轉漲停收154元，前三季EPS 4.71元、累計+25%"
+      ]
+    }
+  ]
+}

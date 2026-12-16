@@ -1,0 +1,44 @@
+{
+  "stock_id": "6423",
+  "stock_name": "億而得",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "IC設計",
+      "IP智慧財產"
+    ],
+    "theme_tags": [
+      "近5日飆漲30.66%居IC設計之冠",
+      "11月營收年增100.2%",
+      "MTP嵌入式非揮發性記憶體IP"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-16",
+        "source": "萬寶產業報告-IC設計",
+        "category_mentioned": "IP智慧財產"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-16",
+    "close_price": 101.0,
+    "est_eps_2026": 2.1,
+    "est_pe": 48.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-16",
+      "source_file": "reports/12月份/萬寶產業報告-1216(萬寶晚報贈品).pdf",
+      "title": "近5日飆漲30.66%居IC設計表列第1！11月營收年增100.2%收101元",
+      "close_price": 101.0,
+      "est_eps": 2.1,
+      "est_pe": 48.1,
+      "content": "億而得(6423)12/16收101.00元，近5日大漲30.66%高居IC設計表列13檔之首；11月營收年增100.2%，近5日外資微賣69張。萬寶預估2026年EPS 2.1元(P/E 48.1倍)。",
+      "key_points": [
+        "近5日上漲30.66%表列第1，收101.00元",
+        "11月營收年增100.2%，估2026 EPS 2.1元(P/E 48.1倍)"
+      ]
+    }
+  ]
+}

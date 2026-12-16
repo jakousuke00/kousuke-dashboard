@@ -26,9 +26,15 @@
       "透過AndeSentry框架搶攻PQC後量子密碼處理器商機",
       "攜振生半導體推NIST PQC晶片、曾與力旺/熵碼導入安全處理器",
       "前11月累計營收年增32.6%",
-      "RISC-V與PQC晶片布局"
+      "RISC-V與PQC晶片布局",
+      "12/16強鎖漲停(6檔IP漲停之一)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-16",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "IP矽智財"
+      },
       {
         "date": "2026-12-15",
         "source": "萬寶晚報-14檔PQC後量子密碼概念股",
@@ -57,11 +63,20 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-15",
+    "as_of_date": "2026-12-16",
     "close_price": 194.5,
     "est_eps_2026": -6.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-16",
+      "source_file": "reports/12月份/萬寶晚報-12_16.pdf",
+      "title": "6檔IP漲停成員！12/16破底翻行情齊攻漲停",
+      "content": "晶心科(6533)於12/16台股破底翻大漲764點中，與創意、世芯-KY、智原、巨有科技、M31並列6檔漲停IP股。",
+      "key_points": [
+        "12/16與創意/世芯/智原/巨有/M31並列6檔漲停IP股"
+      ]
+    },
     {
       "date": "2026-12-15",
       "source_file": "reports/12月份/萬寶晚報-12_15.pdf",

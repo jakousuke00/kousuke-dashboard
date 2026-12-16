@@ -1,0 +1,43 @@
+{
+  "stock_id": "4915",
+  "stock_name": "致伸",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "Edge AI聲學與穿戴",
+      "多感測系統整合"
+    ],
+    "theme_tags": [
+      "與美律換股1:1.35(持有美律13.49%)",
+      "攜手布局Edge AI聲學與穿戴"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-16",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "Edge AI與聲學"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-16",
+    "close_price": 41.95,
+    "est_eps_2026": 4.0,
+    "est_pe": 10.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-16",
+      "source_file": "reports/12月份/萬寶晚報-12_16.pdf",
+      "title": "與美律換股結盟(持股13.49%)攻Edge AI聲學！漲3.58%收41.95元(P/E 10倍)",
+      "close_price": 41.95,
+      "est_eps": 4.0,
+      "est_pe": 10.0,
+      "content": "致伸(4915)12/16漲3.58%收41.95元(量8,030張)。與美律決議股份交換策略結盟(每1股美律換發1.35股致伸)，完成後致伸持有美律約13.49%、美律持致伸約10%(基準日暫定2027/1/29)，結合旗下迪芬尼揚聲器與美律微型聲學搶攻Edge AI人機互動與穿戴市場。萬寶估2026 EPS 4元(P/E 10倍)。",
+      "key_points": [
+        "以每1股美律換1.35股致伸結盟，完成後持有美律約13.49%",
+        "結合迪芬尼與美律搶Edge AI聲學與穿戴，估2026 EPS 4元(P/E 10倍)"
+      ]
+    }
+  ]
+}
