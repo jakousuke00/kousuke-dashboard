@@ -4,12 +4,20 @@
   "industry_profile": {
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
-      "數位金融與FIDO零信任資安"
+      "數位金融與FIDO零信任資安",
+      "加密技術與身份認證(PUF)"
     ],
     "theme_tags": [
-      "12/7開盤跳空漲停收37.5元"
+      "12/7開盤跳空漲停收37.5元",
+      "12月漲68%",
+      "FIDO零信任身份認證"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-17",
+        "source": "萬寶晚報-資安概念股表",
+        "category_mentioned": "加密技術與身份認證(PUF)"
+      },
       {
         "date": "2026-12-07",
         "source": "萬寶晚報-精選圖表(20檔逆勢股)",
@@ -18,11 +26,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-07",
-    "close_price": 37.5,
+    "as_of_date": "2026-12-17",
+    "close_price": 47.4,
     "est_eps_2026": -2.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-17",
+      "source_file": "reports/12月份/萬寶晚報-12_17.pdf",
+      "title": "12月漲68%收47.4元！入列加密與身份認證(PUF)分類",
+      "close_price": 47.4,
+      "est_eps": -2.5,
+      "est_pe": null,
+      "content": "偉康科技(6865)入列「加密技術與身份認證(PUF)」分類，12/17收47.4元、12月漲幅68%，萬寶估2026 EPS -2.5元。",
+      "key_points": [
+        "12月漲68%收47.4元，入列PUF與身份認證類"
+      ]
+    },
     {
       "date": "2026-12-07",
       "source_file": "reports/12月份/萬寶晚報-12_07.pdf",

@@ -18,9 +18,16 @@
       "10月營收年增38.2%",
       "2026估EPS 14.0元、本益比10.3倍",
       "前三季EPS 10.56元",
-      "P/E 11倍"
+      "P/E 11倍",
+      "12/18大漲10.5元收169元",
+      "12月漲17%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-18檔IPC工業電腦與機器人表",
+        "category_mentioned": "IPC工業電腦"
+      },
       {
         "date": "2026-12-08",
         "source": "萬寶晚報-精選圖表(15檔強勢IPC)",
@@ -39,12 +46,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-08",
+    "as_of_date": "2026-12-18",
     "est_eps_2026": 14.0,
-    "est_pe": 11.0,
-    "close_price": 158.5
+    "est_pe": 12.1,
+    "close_price": 169.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "IPC工業電腦接棒輪動！12/18大漲10.5元收169元(估EPS 14元)",
+      "close_price": 169.0,
+      "est_eps": 14.0,
+      "est_pe": 12.1,
+      "content": "振樺電(8114)12/18大漲10.5元收169元(12月漲幅17%)，萬寶估2026 EPS 14元。",
+      "key_points": [
+        "12/18大漲10.5元收169元，估2026 EPS 14元"
+      ]
+    },
     {
       "date": "2026-12-08",
       "source_file": "reports/12月份/萬寶晚報-12_08.pdf",

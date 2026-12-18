@@ -4,12 +4,22 @@
   "industry_profile": {
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
-      "光通訊元件"
+      "光通訊元件",
+      "CPO/NPO雷射光源",
+      "CW Laser代工"
     ],
     "theme_tags": [
-      "12/9股價拉回"
+      "12/9股價拉回",
+      "規劃投入11億元擴產自動化布局CPO/NPO",
+      "70mW/100mW已量產、400mW預計2027量產",
+      "11月營收+146.48%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "CPO光通訊"
+      },
       {
         "date": "2026-12-09",
         "source": "萬寶晚報-華山論劍",
@@ -18,9 +28,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-09"
+    "as_of_date": "2026-12-18",
+    "close_price": 125.0,
+    "est_eps_2026": 0.1,
+    "est_pe": 1250.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "砸11億擴產布局NPO/CPO雷射光源！CW Laser成倍成長、明年看虧轉盈",
+      "close_price": 125.0,
+      "est_eps": 0.1,
+      "est_pe": 1250.0,
+      "content": "光環(3234)12/18收125元(-0.40%、量4,526張)。法說會表示規劃投入11億元擴產並自動化，布局NPO/CPO所需雷射光源，CW Laser需求成倍成長(70mW/100mW已量產、400mW預計2027年量產)，明年晶圓代工規模及占比皆高於今年。11月營收1.40億(+146.48%)、前11月9.78億(+57.34%)、Q3毛利率30%單季轉盈(EPS 0.32元)，對全年轉虧為盈正向看待。",
+      "key_points": [
+        "投入11億擴產布局CPO/NPO雷射光源，400mW明年量產",
+        "11月營收年增146.48%、Q3轉盈毛利率30%"
+      ]
+    },
     {
       "date": "2026-12-09",
       "source_file": "reports/12月份/萬寶晚報-12_09.pdf",

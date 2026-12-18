@@ -1,0 +1,41 @@
+{
+  "stock_id": "6568",
+  "stock_name": "宏觀",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "LPO/NPO光通訊IC研發",
+      "車用與智慧家庭SoC"
+    ],
+    "theme_tags": [
+      "投入AI資料中心LPO/NPO光通訊研發",
+      "智慧家庭SoC明年貢獻/車用2027顯著成長",
+      "前三季EPS 3.57元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "IC設計與光通訊"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-18",
+    "est_eps_2026": 4.7,
+    "est_pe": 20.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "切入AI資料中心LPO/NPO光通訊研發！前三季EPS 3.57元(+50.4%)",
+      "est_eps": 4.7,
+      "est_pe": 20.0,
+      "content": "宏觀(6568)法說會表示前三季營收9.68億(+15.7%)、純益年增50.4%、EPS 3.57元；2027年看好與日商合作之車用IC出貨顯著成長，智慧家庭SoC已獲認證明年貢獻營收，並瞄準AI資料中心投入LPO、NPO光通訊研發。萬寶估2026 EPS 4.7元(P/E 20倍)。",
+      "key_points": [
+        "前三季EPS 3.57元(純益+50.4%)，切入AI資料中心LPO/NPO光通訊研發"
+      ]
+    }
+  ]
+}

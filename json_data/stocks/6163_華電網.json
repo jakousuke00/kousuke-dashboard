@@ -1,0 +1,42 @@
+{
+  "stock_id": "6163",
+  "stock_name": "華電網",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "PQC後量子資安系統整合",
+      "主權AI算力基建"
+    ],
+    "theme_tags": [
+      "前11月營收69.43億(+47.95%)創歷史新高",
+      "PQC資安明年Q1導入數家金融機構"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "PQC資安與系統整合"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-18",
+    "close_price": 40.7,
+    "est_eps_2026": 1.5,
+    "est_pe": 27.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "前11月營收69.43億創高！PQC資安明年Q1導入數家金融業",
+      "close_price": 40.7,
+      "est_eps": 1.5,
+      "est_pe": 27.0,
+      "content": "華電網(6163)12/18跌3.78%收40.7元(量9,399張)。法說會指前11月營收69.43億(+47.95%)創歷史新高，主權AI基建系統整合與PQC產品線完整；子公司開啟資安PQC服務本季已在區域教學醫院及國外政府概念驗證，明年Q1導入數家金融機構，明年動能來自交通/公部門標案、主權AI及智慧建築。萬寶估2026 EPS 1.5元(P/E 27倍)。",
+      "key_points": [
+        "前11月營收69.43億(+47.95%)創高，PQC明年Q1導入數家金融機構"
+      ]
+    }
+  ]
+}

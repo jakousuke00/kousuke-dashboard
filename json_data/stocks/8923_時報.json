@@ -1,0 +1,42 @@
+{
+  "stock_id": "8923",
+  "stock_name": "時報",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "大眾傳媒業",
+      "出版與媒體"
+    ],
+    "theme_tags": [
+      "11月營收年減10.5%(累計+2.8%)",
+      "估2026 EPS 0.7元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶產業報告-大眾傳媒業",
+        "category_mentioned": "大眾傳媒業"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-18",
+    "close_price": 17.75,
+    "est_eps_2026": 0.7,
+    "est_pe": 25.4
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶產業報告-1218(萬寶晚報贈品).pdf",
+      "title": "11月營收年減10.5%(累計+2.8%)，收17.75元估P/E 25.4倍",
+      "close_price": 17.75,
+      "est_eps": 0.7,
+      "est_pe": 25.4,
+      "content": "時報(8923)12/18收17.75元，近5日下跌1.39%，11月營收年減10.5%(今年累計年增2.8%)。萬寶估2026 EPS 0.7元(P/E 25.4倍)。",
+      "key_points": [
+        "11月營收年減10.5%/累計+2.8%，收17.75元"
+      ]
+    }
+  ]
+}

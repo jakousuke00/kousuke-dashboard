@@ -1,0 +1,41 @@
+{
+  "stock_id": "6547",
+  "stock_name": "高端疫苗",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "口服疫苗授權(諾羅病毒)"
+    ],
+    "theme_tags": [
+      "取得美Vaxart口服諾羅疫苗亞洲15市場獨家權",
+      "直切二期B臨床省逾半研發時程"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-17",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "疫苗授權"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-17",
+    "close_price": 38.45,
+    "est_eps_2026": 0.1,
+    "est_pe": 385.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-17",
+      "source_file": "reports/12月份/萬寶晚報-12_17.pdf",
+      "title": "引進美Vaxart口服諾羅疫苗亞洲15市場權利！力拚明年Q4台啟動二期B臨床",
+      "close_price": 38.45,
+      "est_eps": 0.1,
+      "est_pe": 385.0,
+      "content": "高端疫苗(6547)12/17收38.45元(+0.39%、量1,081張)。取得美國Vaxart口服諾羅病毒疫苗在亞洲15個市場獨家開發及商業化權利(子公司斥資200萬美元認購Vaxart新股代簽約金，另含最高約1億美元潛在付款及銷售權利金)，直接切入二期B臨床省逾半研發時程，力拚明年Q4在台啟動試驗。萬寶估2026 EPS 0.1元(P/E 385倍)。",
+      "key_points": [
+        "取得美Vaxart口服諾羅疫苗亞洲15國獨家權，直切二期B明年Q4在台啟動"
+      ]
+    }
+  ]
+}

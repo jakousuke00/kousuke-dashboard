@@ -4,19 +4,38 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "先進封裝設備與材料"
+      "先進封裝設備與材料",
+      "CPO光耦合對位平台設備",
+      "工業機器人(YAMAHA合資)"
     ],
     "theme_tags": [
       "興櫃",
       "CPO光耦合",
-      "人形機器人"
+      "人形機器人",
+      "興櫃搶先爆：H1 EPS 7.49元超去年全年3.13元",
+      "CPO設備明年Q2放量、同季申請上櫃"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃CPO設備與機器人"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-10"
+    "as_of_date": "2026-12-18"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "H1大賺7.49元超去年全年！CPO光耦合設備明年Q2放量並送件申請上櫃",
+      "content": "東佑達(7942)H1 EPS 7.49元遠超去年全年3.13元，前11月營收27.81億(+49.6%)全年拚破30億、法人估今年EPS有望衝15元。與日本駿河精機結盟搶攻CPO設備(光耦合對位平台已獲多家設備大廠訂單，明年Q2放量且CPO占比拚一成)，並與YAMAHA合資承接工業機器人，預定明年Q2申請上櫃。",
+      "key_points": [
+        "H1 EPS 7.49元(今年估衝15元)，CPO光耦合設備明年Q2放量並申請上櫃"
+      ]
+    },
     {
       "date": "2026-11-10",
       "source": "興櫃搶先爆",

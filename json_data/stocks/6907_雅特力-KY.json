@@ -1,0 +1,42 @@
+{
+  "stock_id": "6907",
+  "stock_name": "雅特力-KY",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "32位元MCU",
+      "機器人關節MCU與靈巧手"
+    ],
+    "theme_tags": [
+      "智原轉投資32位元MCU",
+      "人形機器人關節MCU明年出貨拚破百萬顆",
+      "今年兩度漲價Q4營收年增逾7成"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-17",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "機器人MCU"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-17",
+    "est_eps_2026": 9.0,
+    "est_pe": 12.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-17",
+      "source_file": "reports/12月份/萬寶晚報-12_17.pdf",
+      "title": "智原轉投資機器人關節MCU明年出貨拚破百萬顆！今年兩度漲價、P/E 12倍",
+      "est_eps": 9.0,
+      "est_pe": 12.0,
+      "content": "雅特力-KY(6907)為智原轉投資之32位元MCU廠，關節電機MCU Q3起批次出貨大型方案商，法人估明年人形機器人關節MCU出貨可望破百萬顆、靈巧手多家試產；今年4月與7月兩度漲價，全年出貨估倍增、Q4營收年增逾7成，加入Arm實體AI生態系、28奈米M7/M55明年H2投片。萬寶估2026 EPS 9元(P/E 12倍)。",
+      "key_points": [
+        "明年人形機器人關節MCU出貨拚破百萬顆，今年兩度漲價Q4營收年增逾7成",
+        "加入Arm實體AI生態系，28奈米M7/M55預計明年H2投片"
+      ]
+    }
+  ]
+}

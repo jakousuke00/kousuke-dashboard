@@ -1,0 +1,39 @@
+{
+  "stock_id": "3713",
+  "stock_name": "新晶投控",
+  "industry_profile": {
+    "main_industry": "綠能基建、重電與特殊材料",
+    "sub_industries": [
+      "太陽能電廠與綠電轉供"
+    ],
+    "theme_tags": [
+      "綠電轉供逾100MW(2027目標103.9MW/明年底拚140MW以上)",
+      "前三季EPS 0.08元轉盈(營收+136%)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "綠電轉供"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-18",
+    "est_eps_2026": 0.2,
+    "est_pe": 70.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "綠電轉供逾100MW、明年底拚140MW以上！前三季轉盈(營收+136%)",
+      "est_eps": 0.2,
+      "est_pe": 70.0,
+      "content": "新晶投控(3713)法說會指綠電業務擴大帶動營運轉盈，前三季營收5.2億(+136%)、EPS 0.08元(綠電占8成：自有電廠41%/轉供39%)；自有電廠44MW每年增至少5MW，已轉供逾100MW，明年底整體規模拚140MW以上，客戶多為半導體等大型用電戶。萬寶估2026 EPS 0.2元(P/E 70倍)。",
+      "key_points": [
+        "前三季營收+136%轉盈，已轉供逾100MW、明年底拚140MW以上"
+      ]
+    }
+  ]
+}

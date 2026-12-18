@@ -1,0 +1,40 @@
+{
+  "stock_id": "4442",
+  "stock_name": "竣邦-KY",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "機能性織染布料"
+    ],
+    "theme_tags": [
+      "越南織染2廠明年Q4投產",
+      "洽談Columbia/Montbell/5.11 Tactical與Nobull",
+      "前11月營收20.43億(+39.2%)創同期高"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-17",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "機能紡織"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-17",
+    "est_eps_2026": 6.2,
+    "est_pe": 8.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-17",
+      "source_file": "reports/12月份/萬寶晚報-12_17.pdf",
+      "title": "越南織染2廠明年Q4投產並提前洽談Columbia等國際大單！前11月營收創同期高",
+      "est_eps": 6.2,
+      "est_pe": 8.0,
+      "content": "竣邦-KY(4442)越南織染2廠預計明年3月建置完成、Q4正式投產，已提前與Columbia、Montbell、5.11 Tactical及Nobull等國際品牌洽談訂單；前11月營收20.43億元(+39.2%)創歷年同期新高。萬寶估2026 EPS 6.2元(P/E 8倍)。",
+      "key_points": [
+        "越南織染2廠明年Q4投產並提前洽Columbia等品牌，前11月營收+39.2%創高"
+      ]
+    }
+  ]
+}

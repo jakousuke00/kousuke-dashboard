@@ -5,16 +5,24 @@
     "main_industry": "汽車與車用零組件",
     "sub_industries": [
       "食品成衣、內需與金融產險",
-      "廚衛電器與整體家居"
+      "廚衛電器與整體家居",
+      "AI Kitchen智能廚衛與全屋居家"
     ],
     "theme_tags": [
       "AI家電",
       "廚衛電龍頭",
       "11月營收8.88億(+11.8%)",
       "AI智能產品銷量年增71%",
-      "廚房建案單價年增54%"
+      "廚房建案單價年增54%",
+      "AI Kitchen銷售占比達雙位數",
+      "整合整體廚房與全屋裝修"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "居家通路"
+      },
       {
         "date": "2026-12-08",
         "source": "萬寶晚報-今晚爆個股",
@@ -23,11 +31,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-08",
+    "as_of_date": "2026-12-18",
     "est_eps_2026": 6.3,
     "est_pe": 12.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "AI Kitchen占比達雙位數！由廚衛跨足全屋居家生活解決方案(P/E 12倍)",
+      "est_eps": 6.3,
+      "est_pe": 12.0,
+      "content": "櫻花(9911)法說會聚焦通路升級、AI Kitchen雙市場擴張及建案組織調整，AI Kitchen銷售占比已達雙位數並運用700萬用戶數據提升換購滲透率，優化全台3,500家通路整合整體廚房與全屋裝修。萬寶估2026 EPS 6.3元(P/E 12倍)。",
+      "key_points": [
+        "AI Kitchen占比達雙位數並延伸全屋居家解決方案，估2026 EPS 6.3元(P/E 12倍)"
+      ]
+    },
     {
       "date": "2026-12-08",
       "source_file": "reports/12月份/萬寶晚報-12_08.pdf",

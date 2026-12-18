@@ -4,13 +4,21 @@
   "industry_profile": {
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
-      "機器人概念股(工業機器人)"
+      "機器人概念股(工業機器人)",
+      "機器人"
     ],
     "theme_tags": [
       "12/10漲停收28.15元",
-      "工業機器人概念"
+      "工業機器人概念",
+      "12/18漲停收30.3元",
+      "12月漲30%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-18檔IPC工業電腦與機器人表",
+        "category_mentioned": "機器人"
+      },
       {
         "date": "2026-12-10",
         "source": "萬寶晚報-32檔機器人概念股",
@@ -19,11 +27,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-10",
-    "close_price": 28.15,
-    "est_eps_2026": -1.0
+    "as_of_date": "2026-12-18",
+    "close_price": 30.3,
+    "est_eps_2026": -0.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "機器人全面漲停！12/18強鎖漲停收30.3元(12月漲30%)",
+      "close_price": 30.3,
+      "est_eps": -0.5,
+      "est_pe": null,
+      "content": "穎漢(4562)12/18隨機器人族群強鎖漲停收30.3元(12月漲30%)，萬寶估2026 EPS -0.5元。",
+      "key_points": [
+        "12/18攻上漲停收30.3元(12月漲30%)"
+      ]
+    },
     {
       "date": "2026-12-10",
       "source_file": "reports/12月份/萬寶晚報-12_10.pdf",

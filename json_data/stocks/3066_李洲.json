@@ -1,0 +1,40 @@
+{
+  "stock_id": "3066",
+  "stock_name": "李洲",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "光電顯示器",
+      "綠色永續(舊衣回收)與生技"
+    ],
+    "theme_tags": [
+      "前三季業外收入5.64億帶動EPS 5.67元",
+      "轉投資沛德永續35.5%切入舊衣回收"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-17",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "光電與循環永續"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-17",
+    "est_eps_2026": 6.0,
+    "est_pe": 3.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-17",
+      "source_file": "reports/12月份/萬寶晚報-12_17.pdf",
+      "title": "前三季業外進帳帶動EPS 5.67元！2027年光電升級搭綠色與生技雙引擎",
+      "est_eps": 6.0,
+      "est_pe": 3.0,
+      "content": "李洲(3066)法說會指2027年以核心光電升級搭配綠色永續與生技雙引擎，淡出低毛利標準品力拚本業雙升；前三季業外收入約5.64億元帶動EPS 5.67元(去年同期虧1.62元)，Q3轉投資沛德永續持股約35.5%切入舊衣回收。萬寶估2026 EPS 6元(P/E 3倍)。",
+      "key_points": [
+        "前三季EPS 5.67元，2027光電升級搭配綠色永續與生技雙引擎"
+      ]
+    }
+  ]
+}

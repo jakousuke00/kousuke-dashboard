@@ -1,0 +1,39 @@
+{
+  "stock_id": "6120",
+  "stock_name": "達運",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "車用智慧座艙切換式防窺背光模組"
+    ],
+    "theme_tags": [
+      "攜工研院完成12.3吋車用切換式防窺背光模組",
+      "進軍智慧座艙市場"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "車用顯示與光電"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-18",
+    "est_eps_2026": 1.3,
+    "est_pe": 7.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶晚報-12_18.pdf",
+      "title": "攜工研院完成車用切換式防窺背光模組！攻智慧座艙市場(P/E僅7倍)",
+      "est_eps": 1.3,
+      "est_pe": 7.0,
+      "content": "達運(6120)與工研院電光所完成12.3吋車用切換式防窺背光模組開發(同側斜視呈現兩種畫面模式，主攻副駕娛樂顯示器)，進軍智慧座艙市場。萬寶估2026 EPS 1.3元(P/E 7倍)。",
+      "key_points": [
+        "攜工研院完成車用切換式防窺背光模組進軍智慧座艙，估P/E僅7倍"
+      ]
+    }
+  ]
+}

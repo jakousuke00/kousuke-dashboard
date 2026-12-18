@@ -1,0 +1,41 @@
+{
+  "stock_id": "9928",
+  "stock_name": "中視",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "大眾傳媒業",
+      "電視廣播"
+    ],
+    "theme_tags": [
+      "貼近52週低點10.65元",
+      "股價淨值比僅0.37倍"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶產業報告-大眾傳媒業",
+        "category_mentioned": "大眾傳媒業"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-18",
+    "close_price": 11.3,
+    "est_eps_2026": -2.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶產業報告-1218(萬寶晚報贈品).pdf",
+      "title": "12/18反彈4.2%收11.30元仍近52週低點，PBR 0.37倍、估EPS -2.0元",
+      "close_price": 11.3,
+      "est_eps": -2.0,
+      "est_pe": null,
+      "content": "中視(9928)12/18上漲4.2%收11.30元(接近52週低點10.65元)，惟近5日仍跌7.38%、近20日跌26.6%、今年跌40.5%；11月營收年減2.1%(累計+5.7%)，PBR僅0.37倍，萬寶估2026 EPS -2.0元。",
+      "key_points": [
+        "今年跌40.5%收11.30元貼近52週低點，PBR 0.37倍、仍處虧損"
+      ]
+    }
+  ]
+}

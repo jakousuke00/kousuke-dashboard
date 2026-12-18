@@ -1,0 +1,37 @@
+{
+  "stock_id": "6886",
+  "stock_name": "遠東生技",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "微藻精準保健與後生元",
+      "生醫磁珠CDMO與外泌體原料"
+    ],
+    "theme_tags": [
+      "企業錢哨站：12/15法說揭從微米走向奈米精準醫療",
+      "已建立生醫磁珠CDMO量產能力",
+      "明年升級6款精準保健2.0"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-17",
+        "source": "萬寶晚報-企業錢哨站",
+        "category_mentioned": "微藻生醫與CDMO"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-17"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-17",
+      "source_file": "reports/12月份/萬寶晚報-12_17.pdf",
+      "title": "12/15法說微米轉向奈米精準醫療！生醫磁珠搶IVD CDMO、內銷占比翻倍至34.5%",
+      "content": "遠東生技(6886)擁有屏東高樹近60座藻池並串聯屏東農科廠，H1營收2.21億(+17.7%)、EPS升至0.9元；新任總經理闕俊瑋推動「鋅級藍藻錠/鐵粉綠藻錠」使前10月內銷占比由16.9%大增至34.5%，明年將推6款精準保健2.0及CV-66後生元；生醫材料已建立磁珠微球量產能力搶IVD廠與CDMO商機，並以Narogen供應微藻外囊泡護膚原料。",
+      "key_points": [
+        "前10月內銷占比翻倍至34.5%，建立生醫磁珠量產力搶IVD與CDMO商機"
+      ]
+    }
+  ]
+}

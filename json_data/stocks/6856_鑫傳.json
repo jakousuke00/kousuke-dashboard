@@ -1,0 +1,42 @@
+{
+  "stock_id": "6856",
+  "stock_name": "鑫傳",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "大眾傳媒業",
+      "影音與電子媒體"
+    ],
+    "theme_tags": [
+      "殖利率7.32%",
+      "近20日上漲9.0%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-18",
+        "source": "萬寶產業報告-大眾傳媒業",
+        "category_mentioned": "大眾傳媒業"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-18",
+    "close_price": 42.4,
+    "est_eps_2026": 2.7,
+    "est_pe": 15.7
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-18",
+      "source_file": "reports/12月份/萬寶產業報告-1218(萬寶晚報贈品).pdf",
+      "title": "12/18漲3.4%收42.4元！殖利率7.32%、近20日漲9.0%(估P/E 15.7倍)",
+      "close_price": 42.4,
+      "est_eps": 2.7,
+      "est_pe": 15.7,
+      "content": "鑫傳(6856)12/18上漲3.4%收42.40元，近5日漲0.59%、近20日漲9.0%(今年仍跌7.9%)；11月營收年減5.9%、累計年減2.0%，近四季P/E 13.5倍、殖利率7.32%，萬寶估2026 EPS 2.7元(P/E 15.7倍)。",
+      "key_points": [
+        "近20日漲9.0%、殖利率7.32%，估2026 EPS 2.7元(P/E 15.7倍)"
+      ]
+    }
+  ]
+}
