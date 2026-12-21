@@ -5,13 +5,21 @@
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
       "InP磷化銦高功率連續波雷射晶片",
-      "CoC封裝"
+      "CoC封裝",
+      "QKD量子金鑰",
+      "雷射光源"
     ],
     "theme_tags": [
       "興櫃搶先爆：完成100/150/200mW三款高功率雷射晶片具備量產條件",
-      "砸5.5億建中壢新廠(CoC產線)"
+      "砸5.5億建中壢新廠(CoC產線)",
+      "QKD雷射光源受惠"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "QKD量子金鑰"
+      },
       {
         "date": "2026-12-07",
         "source": "萬寶晚報-興櫃搶先爆",
@@ -20,9 +28,18 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-07"
+    "as_of_date": "2026-12-21"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "QKD量子金鑰商機起，點名雷射光源受惠股",
+      "content": "威世波(7930)隨歐美投入QKD量子金鑰分發，被點名為台廠雷射光源潛在受惠廠商之一。",
+      "key_points": [
+        "點名QKD雷射光源潛在受惠股"
+      ]
+    },
     {
       "date": "2026-12-07",
       "source_file": "reports/12月份/萬寶晚報-12_07.pdf",

@@ -1,0 +1,41 @@
+{
+  "stock_id": "2390",
+  "stock_name": "云辰",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "安全監控"
+    ],
+    "theme_tags": [
+      "11月營收年增30.8%",
+      "外資5日買超147張"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶產業報告-安全監控",
+        "category_mentioned": "安全監控"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "close_price": 8.92,
+    "est_eps_2026": 0.6,
+    "est_pe": 14.9
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶產業報告-1221(萬寶晚報贈品).pdf",
+      "title": "11月營收年增30.8%、外資5日買147張，估EPS 0.6元",
+      "close_price": 8.92,
+      "est_eps": 0.6,
+      "est_pe": 14.9,
+      "content": "云辰(2390)12/21收8.92元、近5日漲7.21%，11月營收年增30.8%，近5日外資買超147張。萬寶估2026 EPS 0.6元(P/E 14.9倍)。",
+      "key_points": [
+        "11月營收年增30.8%，近5日外資買超147張"
+      ]
+    }
+  ]
+}

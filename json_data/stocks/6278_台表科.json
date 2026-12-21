@@ -6,19 +6,45 @@
     "sub_industries": [
       "SMT表面黏著",
       "光通訊模組代工",
-      "伺服器控制板"
+      "伺服器控制板",
+      "SMT打件",
+      "DRAM模組"
     ],
     "theme_tags": [
       "1.6T光模組提前試產",
       "Q3獲利16季新高",
-      "DDR5放量"
+      "DDR5放量",
+      "Q4 DRAM模組占比拚升至2成",
+      "前三季EPS 8.31元/前11月+9.69%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "SMT與DRAM模組"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-03"
+    "as_of_date": "2026-12-21",
+    "close_price": 170.0,
+    "est_eps_2026": 12.0,
+    "est_pe": 14.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "Q4 DRAM模組占比拚2成！合肥/印度/桃園新廠接力明年續成長",
+      "close_price": 170.0,
+      "est_eps": 12.0,
+      "est_pe": 14.0,
+      "content": "台表科(6278)法說會表示受惠DRAM模組放量及光通訊、資料中心、機器人新業務挹注，Q4 DRAM模組營收占比望升至2成、毛利率走揚；前三季EPS 8.31元，前11月營收501.83億(+9.69%)。合肥廠明年3月全面貢獻、印度廠Q1投產、桃園新廠Q3投產。12/21收170元，估EPS 12元(P/E 14倍)。",
+      "key_points": [
+        "Q4 DRAM模組占比拚升至2成，前三季EPS 8.31元",
+        "明年合肥/印度/桃園新廠接力投產"
+      ]
+    },
     {
       "date": "2026-11-03",
       "source_file": "萬寶晚報-11_03.pdf",

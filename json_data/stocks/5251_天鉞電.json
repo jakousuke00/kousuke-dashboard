@@ -1,0 +1,40 @@
+{
+  "stock_id": "5251",
+  "stock_name": "天鉞電",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "安全監控"
+    ],
+    "theme_tags": [
+      "11月營收年增6.1%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶產業報告-安全監控",
+        "category_mentioned": "安全監控"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "close_price": 19.25,
+    "est_eps_2026": 0.4,
+    "est_pe": 48.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶產業報告-1221(萬寶晚報贈品).pdf",
+      "title": "11月營收年增6.1%，收19.25元估P/E 48.1倍",
+      "close_price": 19.25,
+      "est_eps": 0.4,
+      "est_pe": 48.1,
+      "content": "天鉞電(5251)12/21收19.25元、近5日漲4.90%，11月營收年增6.1%，近5日外資賣超48張。萬寶估2026 EPS 0.4元(P/E 48.1倍)。",
+      "key_points": [
+        "11月營收年增6.1%，估EPS 0.4元(P/E 48.1倍)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "stock_id": "6716",
+  "stock_name": "應廣",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "MCU微控制器",
+      "充電型MCU"
+    ],
+    "theme_tags": [
+      "前三季EPS 6.94元已超去年全年",
+      "充電型MCU全年破6,000萬顆增3倍"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "IC設計與MCU"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "est_eps_2026": 8.8,
+    "est_pe": 7.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "充電型MCU出貨暴增3倍！前三季EPS 6.94元超去年、明年毛利率守40%",
+      "est_eps": 8.8,
+      "est_pe": 7.0,
+      "content": "應廣(6716)今年營收創新高、前三季EPS 6.94元超越去年全年；充電型MCU全年出貨估破6,000萬顆(約去年3倍)。已與晶圓代工廠達成產能協議，明年毛利率目標維持40%以上並以六大方向帶動成長。萬寶估2026 EPS 8.8元(P/E 7倍)。",
+      "key_points": [
+        "充電型MCU出貨年增3倍，前三季EPS 6.94元超去年全年",
+        "明年毛利率目標維持40%以上，估EPS 8.8元(P/E僅7倍)"
+      ]
+    }
+  ]
+}

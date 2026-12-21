@@ -5,13 +5,22 @@
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
       "AI伺服器",
-      "高速交換器與網通"
+      "高速交換器與網通",
+      "網通設備與終端",
+      "PQC強勢網通股"
     ],
     "theme_tags": [
       "Q3營收年增28.1%",
-      "鎖定地端AI伺服器"
+      "鎖定地端AI伺服器",
+      "12/21漲停收119元",
+      "12月大漲27%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-13檔強勢網通股彙整",
+        "category_mentioned": "網通設備與終端"
+      },
       {
         "date": "2026-11-23",
         "source": "萬寶晚報-今晚爆個股",
@@ -20,11 +29,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-23",
-    "close_price": 83.2,
-    "est_eps_2026": 2.6
+    "as_of_date": "2026-12-21",
+    "close_price": 119.0,
+    "est_eps_2026": 2.6,
+    "est_pe": 45.8
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "12/21攻上漲停收119元(12月狂漲27%)！累計營收年增5.4%",
+      "close_price": 119.0,
+      "est_eps": 2.6,
+      "est_pe": 45.8,
+      "content": "神準(3558)12/21亮燈漲停收119元(12月漲27%)，前11月累計營收年增5.4%，萬寶估2026 EPS 2.6元。",
+      "key_points": [
+        "12/21漲停收119元(12月+27%)，累計營收+5.4%"
+      ]
+    },
     {
       "date": "2026-11-23",
       "source_file": "reports/11月份/萬寶晚報-11_23.pdf",

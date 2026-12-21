@@ -4,19 +4,37 @@
   "industry_profile": {
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
-      "光通訊與網通電信"
+      "光通訊與網通電信",
+      "QKD量子金鑰",
+      "高階濾光片"
     ],
     "theme_tags": [
       "光通訊濾鏡",
       "AI資料中心",
-      "擴產"
+      "擴產",
+      "QKD高階濾光片受惠"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "QKD量子金鑰"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2026-12-21"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "QKD帶動高階濾光片需求，統新有望掌握商機",
+      "content": "歐美投入QKD量子金鑰分發推升單光子偵測器及高階濾光片需求，濾光片廠統新(6426)與東典光電有望受惠。",
+      "key_points": [
+        "QKD推升高階濾光片需求，點名受惠"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "今晚爆個股",

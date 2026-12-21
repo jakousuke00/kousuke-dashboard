@@ -4,12 +4,21 @@
   "industry_profile": {
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
-      "寬頻網通與衛星降頻器"
+      "寬頻網通與衛星降頻器",
+      "網通設備與終端",
+      "PQC強勢網通股"
     ],
     "theme_tags": [
-      "12/7反彈11.3%翻紅(+2.61%)收37.3元"
+      "12/7反彈11.3%翻紅(+2.61%)收37.3元",
+      "12/21漲停收34元",
+      "累計營收年增28.5%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-13檔強勢網通股彙整",
+        "category_mentioned": "網通設備與終端"
+      },
       {
         "date": "2026-12-07",
         "source": "萬寶晚報-精選圖表(20檔逆勢股)",
@@ -18,12 +27,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-07",
-    "close_price": 37.3,
+    "as_of_date": "2026-12-21",
+    "close_price": 34.0,
     "est_eps_2026": 0.4,
-    "est_pe": 93.3
+    "est_pe": 85.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "12/21漲停收34元！前11月累計營收年增28.5%",
+      "close_price": 34.0,
+      "est_eps": 0.4,
+      "est_pe": 85.0,
+      "content": "兆赫(2485)12/21漲停收34元(12月漲7%)，前11月累計營收年增28.5%，萬寶估2026 EPS 0.4元。",
+      "key_points": [
+        "12/21漲停收34元，累計營收年增28.5%"
+      ]
+    },
     {
       "date": "2026-12-07",
       "source_file": "reports/12月份/萬寶晚報-12_07.pdf",

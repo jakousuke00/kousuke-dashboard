@@ -1,0 +1,41 @@
+{
+  "stock_id": "8162",
+  "stock_name": "微矽電子-創",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "功率半導體測試",
+      "MOSFET/矽電容/GaN"
+    ],
+    "theme_tags": [
+      "明年資本支出增至4.7億",
+      "矽電容日系客戶已量產/Q1啟動二階擴產"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "半導體測試"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "est_eps_2026": 2.3,
+    "est_pe": 18.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "明年資本支出升至4.7億！矽電容日系量產Q1擴二階、鎖定CPO與GaN",
+      "est_eps": 2.3,
+      "est_pe": 18.0,
+      "content": "微矽電子-創(8162)受惠AI伺服器散熱與電源效率需求，資本支出由今年4.3億提高至明年4.7億元；前三季EPS 1.36元、產能利用率由68%升至79%(MOSFET前三季營收+29%)，矽電容日系客戶已量產並於明年Q1啟動二階擴產，鎖定光通訊/CPO與擴充GaN測試產能。萬寶估2026 EPS 2.3元(P/E 18倍)。",
+      "key_points": [
+        "明年資本支出升至4.7億，產能利用率達79%",
+        "矽電容Q1啟動二階擴產並鎖定光通訊/CPO與GaN"
+      ]
+    }
+  ]
+}

@@ -5,12 +5,19 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "工具機自動化設備機器人",
-      "食品飲料整廠自動化與AMR"
+      "食品飲料整廠自動化與AMR",
+      "電機電纜"
     ],
     "theme_tags": [
-      "機器人自動化漲停收30.9元"
+      "機器人自動化漲停收30.9元",
+      "11月營收年減69.8%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-20",
+        "source": "萬寶產業報告-電機電纜",
+        "category_mentioned": "電機電纜"
+      },
       {
         "date": "2026-12-02",
         "source": "萬寶晚報-四大類18檔強勢漲停族群",
@@ -19,11 +26,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-02",
-    "close_price": 30.9,
-    "est_eps_2026": 0.1
+    "as_of_date": "2026-12-20",
+    "close_price": 33.8,
+    "est_eps_2026": 0.1,
+    "est_pe": 338.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-20",
+      "source_file": "reports/12月份/萬寶產業報告-1220(萬寶晚報贈品).pdf",
+      "title": "近5日漲10.8%但11月營收年減69.8%，估EPS 0.1元",
+      "close_price": 33.8,
+      "est_eps": 0.1,
+      "est_pe": 338.0,
+      "content": "彬台(3379)12/18收33.80元、近5日漲10.82%；11月營收年減69.8%表列衰退最重，近5日外資買超29張。萬寶估2026 EPS 0.1元(P/E 338.0倍)。",
+      "key_points": [
+        "11月營收年減69.8%，萬寶估2026 EPS 0.1元"
+      ]
+    },
     {
       "date": "2026-12-02",
       "source_file": "reports/12月份/萬寶晚報-12_02.pdf",

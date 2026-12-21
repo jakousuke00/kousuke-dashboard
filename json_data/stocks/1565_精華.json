@@ -1,0 +1,41 @@
+{
+  "stock_id": "1565",
+  "stock_name": "精華",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "隱形眼鏡",
+      "矽水膠"
+    ],
+    "theme_tags": [
+      "未來1-2年為矽水膠關鍵期",
+      "前三季EPS 4.58元(營收-15%)"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "醫材與隱形眼鏡"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "est_eps_2026": 6.0,
+    "est_pe": 14.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "亞洲價格戰難反轉，強攻矽水膠與兒童近視管理！前三季EPS 4.58元",
+      "est_eps": 6.0,
+      "est_pe": 14.0,
+      "content": "精華(1565)法說會表示亞洲隱形眼鏡價格戰短期不易反轉，將加速自動化降本並布局高附加價值產品，未來1-2年為矽水膠關鍵期(亞洲普及率近4成望升至5成以上)；兒童近視管理產品已取台灣證照。前三季營收年減15%、EPS 4.58元，萬寶估2026 EPS 6元(P/E 14倍)。",
+      "key_points": [
+        "押注矽水膠與兒童近視管理，前三季EPS 4.58元",
+        "萬寶估2026 EPS 6元(P/E 14倍)"
+      ]
+    }
+  ]
+}

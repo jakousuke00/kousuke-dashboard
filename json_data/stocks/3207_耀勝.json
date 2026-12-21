@@ -1,0 +1,41 @@
+{
+  "stock_id": "3207",
+  "stock_name": "耀勝",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "其他組裝代工",
+      "SPS電源供應器"
+    ],
+    "theme_tags": [
+      "11月營收年減27.5%",
+      "仍處虧損估EPS -2.3元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-19",
+        "source": "萬寶產業報告-其他組裝代工",
+        "category_mentioned": "SPS電源供應器"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-19",
+    "close_price": 34.1,
+    "est_eps_2026": -2.3
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-19",
+      "source_file": "reports/12月份/萬寶產業報告-1219(萬寶晚報贈品).pdf",
+      "title": "11月營收年減27.5%，近5日反彈5.25%收34.1元",
+      "close_price": 34.1,
+      "est_eps": -2.3,
+      "est_pe": null,
+      "content": "耀勝(3207)12/18收34.10元、近5日漲5.25%；11月營收年減27.5%為表列衰退最多，近5日外資買超14張。萬寶估2026 EPS -2.3元。",
+      "key_points": [
+        "11月營收年減27.5%，萬寶估2026 EPS -2.3元"
+      ]
+    }
+  ]
+}

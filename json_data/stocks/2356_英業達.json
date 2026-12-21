@@ -6,16 +6,24 @@
     "sub_industries": [
       "AI伺服器",
       "NB代工",
-      "AI伺服器ODM"
+      "AI伺服器ODM",
+      "其他組裝代工",
+      "系統廠商"
     ],
     "theme_tags": [
       "10月營收同期新高",
       "輝達B300",
       "AMD Helios",
       "明年伺服器高雙位數成長",
-      "雲端大廠需求強勁"
+      "雲端大廠需求強勁",
+      "11月營收年增63.2%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-19",
+        "source": "萬寶產業報告-其他組裝代工",
+        "category_mentioned": "系統廠商"
+      },
       {
         "date": "2026-11-17",
         "source": "萬寶晚報-今晚產業新聞",
@@ -24,9 +32,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-17"
+    "as_of_date": "2026-12-19",
+    "close_price": 41.3,
+    "est_eps_2026": 3.3,
+    "est_pe": 12.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-19",
+      "source_file": "reports/12月份/萬寶產業報告-1219(萬寶晚報贈品).pdf",
+      "title": "11月營收年增63.2%，收41.3元估P/E 12.5倍",
+      "close_price": 41.3,
+      "est_eps": 3.3,
+      "est_pe": 12.5,
+      "content": "英業達(2356)12/18收41.30元、近5日漲3.38%；11月營收年增63.2%，近5日外資微買32張。萬寶估2026 EPS 3.3元(P/E 12.5倍)。",
+      "key_points": [
+        "11月營收年增63.2%，估EPS 3.3元(P/E 12.5倍)"
+      ]
+    },
     {
       "date": "2026-11-17",
       "source_file": "reports/11月份/萬寶晚報-11_17.pdf",

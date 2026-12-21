@@ -1,0 +1,41 @@
+{
+  "stock_id": "4720",
+  "stock_name": "德淵",
+  "industry_profile": {
+    "main_industry": "綠能基建、重電與特殊材料",
+    "sub_industries": [
+      "特用化學",
+      "AI伺服器UV硬化三防漆"
+    ],
+    "theme_tags": [
+      "AI用UV三防漆年增128%",
+      "越南新廠已落成明年H1拉升產能"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "特用化學與AI材料"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "est_eps_2026": 0.5,
+    "est_pe": 39.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "AI伺服器/BBU用UV三防漆年增128%！投入矽光子光達材料研發",
+      "est_eps": 0.5,
+      "est_pe": 39.0,
+      "content": "德淵(4720)應用於AI伺服器、UPS及BBU模組的特用UV硬化三防漆今年年增128%(EV相關+9%)，越南新廠已落成明年H1提升產能，並投入矽光子光達材料研發。前11月營收37.95億(+15.49%)、前三季EPS 0.33元，萬寶估2026 EPS 0.5元(P/E 39倍)。",
+      "key_points": [
+        "AI/UPS/BBU用UV三防漆年增128%，研發矽光子光達材料",
+        "前11月營收+15.49%，越南新廠明年H1拉升產能"
+      ]
+    }
+  ]
+}

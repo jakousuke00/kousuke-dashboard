@@ -5,15 +5,24 @@
     "main_industry": "綠能基建、重電與特殊材料",
     "sub_industries": [
       "重電與儲能",
-      "重電設備與GIS開關"
+      "重電設備與GIS開關",
+      "電機電纜",
+      "重電"
     ],
     "theme_tags": [
       "強韌電網",
       "AI資料中心",
       "營收創高",
-      "2026估EPS上調至9.6元"
+      "2026估EPS上調至9.6元",
+      "11月營收年增8.4%",
+      "估P/E 14.4倍"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-20",
+        "source": "萬寶產業報告-電機電纜",
+        "category_mentioned": "重電"
+      },
       {
         "date": "2026-11-18",
         "source": "萬寶晚報-精選圖表",
@@ -22,10 +31,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-18",
-    "est_eps_2026": 9.6
+    "as_of_date": "2026-12-20",
+    "est_eps_2026": 9.6,
+    "close_price": 138.5,
+    "est_pe": 14.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-20",
+      "source_file": "reports/12月份/萬寶產業報告-1220(萬寶晚報贈品).pdf",
+      "title": "11月營收年增8.4%、收138.5元估P/E 14.4倍",
+      "close_price": 138.5,
+      "est_eps": 9.6,
+      "est_pe": 14.4,
+      "content": "中興電(1513)12/18收138.50元、近5日漲2.97%；11月營收年增8.4%，近5日外資買超582張。萬寶估2026 EPS 9.6元(P/E 14.4倍)。",
+      "key_points": [
+        "11月營收年增8.4%，估EPS 9.6元(P/E 14.4倍)"
+      ]
+    },
     {
       "date": "2026-11-18",
       "source_file": "reports/11月份/萬寶晚報-11_18.pdf",

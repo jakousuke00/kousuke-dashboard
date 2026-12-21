@@ -1,0 +1,41 @@
+{
+  "stock_id": "6207",
+  "stock_name": "雷科",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "CoWoS與晶圓測試設備",
+      "FAU光纖陣列設備"
+    ],
+    "theme_tags": [
+      "毛利率40%自製設備占比由36%升至50-54%",
+      "切入FAU設備明年7-8月推出"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "先進封裝設備"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "est_eps_2026": 1.8,
+    "est_pe": 42.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "自製設備占比衝50-54%！明年保守估成長30%、7-8月推FAU設備",
+      "est_eps": 1.8,
+      "est_pe": 42.0,
+      "content": "雷科(6207)指TCV訂單看到2027 Q3，高毛利(約40%)自製設備占比將由今年36%升至50%-54%，明年H1訂單集中CoWoS與大尺寸晶圓測試設備，保守估明年成長30%；將切入光纖陣列單元(FAU)設備預計明年7-8月推出。前三季EPS 1.39元(+98.57%)，萬寶估2026 EPS 1.8元(P/E 42倍)。",
+      "key_points": [
+        "自製設備占比升至50-54%，保守估明年成長30%",
+        "前三季EPS 1.39元(+98.57%)，明年7-8月推FAU設備"
+      ]
+    }
+  ]
+}

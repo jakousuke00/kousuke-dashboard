@@ -1,0 +1,37 @@
+{
+  "stock_id": "7843",
+  "stock_name": "英柏得",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "工業級儲存與控制器",
+      "PCIe Gen5 SSD"
+    ],
+    "theme_tags": [
+      "12/18掛牌上市",
+      "前三季營收8.41億年增257.47%/毛利率58.52%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "儲存控制器"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶晚報-12_21.pdf",
+      "title": "12/18掛牌上市！自研控制器打入日本工控，前三季年增257.5%/毛利率58.5%",
+      "content": "英柏得(7843)18日掛牌上市，以自研控制器與客製韌體切入日本工業級儲存及自動化設備大廠供應鏈(涵蓋工控、邊緣運算、航太衛星與AI晶片測試)，布局工業級eMMC、PCIe Gen4/Gen5 SSD。前三季營收8.41億(+257.47%)、毛利率58.52%。",
+      "key_points": [
+        "12/18掛牌上市，自研控制器打入日本工控儲存鏈",
+        "前三季營收8.41億(+257.47%)、毛利率58.52%"
+      ]
+    }
+  ]
+}

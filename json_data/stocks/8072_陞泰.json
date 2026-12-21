@@ -1,0 +1,40 @@
+{
+  "stock_id": "8072",
+  "stock_name": "陞泰",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "安全監控"
+    ],
+    "theme_tags": [
+      "11月營收年減14.3%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-21",
+        "source": "萬寶產業報告-安全監控",
+        "category_mentioned": "安全監控"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-21",
+    "close_price": 22.75,
+    "est_eps_2026": 1.4,
+    "est_pe": 16.3
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-21",
+      "source_file": "reports/12月份/萬寶產業報告-1221(萬寶晚報贈品).pdf",
+      "title": "11月營收年減14.3%，收22.75元估P/E 16.3倍",
+      "close_price": 22.75,
+      "est_eps": 1.4,
+      "est_pe": 16.3,
+      "content": "陞泰(8072)12/21收22.75元、近5日漲1.79%，11月營收年減14.3%，近5日外資買超25張。萬寶估2026 EPS 1.4元(P/E 16.3倍)。",
+      "key_points": [
+        "11月營收年減14.3%，估EPS 1.4元(P/E 16.3倍)"
+      ]
+    }
+  ]
+}
