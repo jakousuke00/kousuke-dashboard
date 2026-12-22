@@ -1,0 +1,41 @@
+{
+  "stock_id": "6243",
+  "stock_name": "迅杰",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "IC設計",
+      "無人機電子"
+    ],
+    "theme_tags": [
+      "獲日本大廠無人機委託開發",
+      "2028 Q1拚交300架"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "無人機電子"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22",
+    "est_eps_2026": -2.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "奪日本大廠無人機開發案(後續萬台需求)！目標明年占營收逾1/3",
+      "close_price": null,
+      "est_eps": -2.1,
+      "est_pe": null,
+      "content": "迅杰(6243)取得日本大廠超輕量巡檢無人機委託開發案，目標2028 Q1出貨300架，後續具上萬台需求(合作3-5年)；電子調速器已完成研發，明年無人機及料件目標占營收逾1/3。嵌入式控制器打入輝達AI PC平台，Q3毛利率升至49%。估EPS -2.1元。",
+      "key_points": [
+        "日本大廠無人機案後續潛在萬台需求",
+        "打入輝達AI PC平台，Q3毛利率49%"
+      ]
+    }
+  ]
+}

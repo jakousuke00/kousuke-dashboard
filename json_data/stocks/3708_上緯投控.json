@@ -5,16 +5,41 @@
     "main_industry": "環保材料與複材",
     "sub_industries": [
       "可回收風電樹脂",
-      "航太複材与AI機器人"
+      "航太複材与AI機器人",
+      "複材與電子材料",
+      "無人機與機器人"
     ],
     "theme_tags": [
       "Q3營收年增285%",
-      "布局AI機器人與航太複材"
+      "布局AI機器人與航太複材",
+      "BMI樹脂首條產線明年量產",
+      "非紅四足機器人Q3出樣機"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "複材與電子材料"
+      }
+    ]
   },
-  "latest_metrics": {},
+  "latest_metrics": {
+    "as_of_date": "2026-12-22",
+    "est_eps_2026": -1.0
+  },
   "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "五大布局轉型！CCL上游BMI樹脂明年量產、累計營收+44.61%",
+      "close_price": null,
+      "est_eps": -1.0,
+      "est_pe": null,
+      "content": "上緯控股(3708)以高階電子材料、循環經濟、無人機/航太複材、AI機器人及併購五大方向轉型；CCL上游BMI樹脂首條產線一期明年量產，非紅四足機器人明年Q3推樣機，並力拚明年完成1項併購。前三季EPS -0.91元，累計營收+44.61%，估EPS -1元。",
+      "key_points": [
+        "BMI樹脂明年量產、非紅四足機器人明年Q3推樣機"
+      ]
+    },
     {
       "report_date": "2026-11-06",
       "source_section": "今晚爆個股",

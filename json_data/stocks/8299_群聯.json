@@ -23,7 +23,8 @@
       "NAND Flash控制IC與企業級SSD",
       "NAND Flash控制晶片與企業級SSD",
       "IC設計",
-      "PQC後量子密碼"
+      "PQC後量子密碼",
+      "PQC題材"
     ],
     "theme_tags": [
       "NAND Flash缺貨漲價",
@@ -76,9 +77,17 @@
       "P/E僅3.5倍",
       "PQC控制晶片已量產且國際大廠測試中",
       "將對外開放IP授權",
-      "E28/E37T獲NIST CAVP證書"
+      "E28/E37T獲NIST CAVP證書",
+      "PQC題材",
+      "累計營收年增301%",
+      "上櫃法人買超金額第2"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "PQC題材"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶晚報-今晚爆個股",
@@ -152,14 +161,27 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
-    "close_price": 1530.0,
+    "as_of_date": "2026-12-22",
+    "close_price": 1600.0,
     "est_eps_2026": 450.0,
-    "est_pe": 3.0,
+    "est_pe": 3.6,
     "ia_rating": "A+",
     "ia_score": 6.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "累計營收狂增301%！法人單日買超11.65億居上櫃第2，估2026 EPS 450元",
+      "close_price": 1600.0,
+      "est_eps": 450.0,
+      "est_pe": 3.6,
+      "content": "群聯(8299)12/22收1,600元(12月-8%)，三大法人買超728張(+11.65億元)居上櫃金額第2。前11月累計營收年增301%為精選20檔之冠；萬寶表列估2026/2027 EPS分別為450元/365元。",
+      "key_points": [
+        "前11月累計營收+301%，法人單日買11.65億",
+        "估2026/2027 EPS 450元/365元"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶晚報-12_21.pdf",

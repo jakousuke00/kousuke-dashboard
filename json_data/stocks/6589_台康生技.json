@@ -13,9 +13,16 @@
       "EG1206A拚歐美藥證",
       "萬寶估EPS -2元",
       "藥證送件",
-      "歐洲美國授權"
+      "歐洲美國授權",
+      "Sandoz提交EG12014美藥證申覆",
+      "累計營收+79.33%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "生物相似藥"
+      },
       {
         "date": "2026-11-02",
         "source": "萬寶晚報-11_02",
@@ -24,11 +31,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-09",
+    "as_of_date": "2026-12-22",
     "close_price": 78.2,
-    "est_eps_2026": -2.0
+    "est_eps_2026": -1.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "夥伴Sandoz向FDA提交乳癌相似藥EG12014申覆，累計營收+79.33%",
+      "close_price": null,
+      "est_eps": -1.5,
+      "est_pe": null,
+      "content": "台康生技(6589)公告授權夥伴Sandoz已於12/17向美國FDA提交乳癌生物相似藥EG12014藥證申覆審查，瞄準全球約69億美元市場商機。累計營收年增79.33%，估EPS -1.5元。",
+      "key_points": [
+        "Sandoz提交EG12014美國FDA申覆，瞄準69億美元市場"
+      ]
+    },
     {
       "date": "2026-11-09",
       "source": "今晚爆個股",

@@ -1,0 +1,39 @@
+{
+  "stock_id": "UNLISTED_華上生醫",
+  "stock_name": "華上生醫",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "生技新藥",
+      "新股掛牌"
+    ],
+    "theme_tags": [
+      "明年1月下旬轉上櫃暫定30元",
+      "剋必達銷售年增11倍"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "新股掛牌"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "明年1月下旬以30元暫定價轉上櫃！前11月剋必達銷售增11倍",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "華上生醫預計明年1月下旬暫定30元轉上櫃(12/23業績發表會)。抗癌新藥剋必達乳癌已納健保、周邊T細胞淋巴癌完成審查可望年底明年初核准，三適應症銷售高峰估3-4億。前11月銷售1,420萬(+11倍)，法人估明年營收增2-3倍。",
+      "key_points": [
+        "暫定30元轉上櫃，前11月剋必達銷售增11倍"
+      ]
+    }
+  ]
+}

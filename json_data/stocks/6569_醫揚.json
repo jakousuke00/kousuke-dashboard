@@ -1,0 +1,41 @@
+{
+  "stock_id": "6569",
+  "stock_name": "醫揚",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "醫療電子"
+    ],
+    "theme_tags": [
+      "生技醫療",
+      "前11月營收+8.3%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "生技醫療"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22",
+    "close_price": 78.9,
+    "est_eps_2026": 4.0,
+    "est_pe": 19.7
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "收78.9元(12月+10%)，估2026/2027 EPS 4/2.7元",
+      "close_price": 78.9,
+      "est_eps": 4.0,
+      "est_pe": 19.7,
+      "content": "醫揚(6569)列入精選20檔生技醫療股，12/22收78.9元(12月漲10%)，前11月累計營收+8.3%，估2026/2027 EPS 4元/2.7元。",
+      "key_points": [
+        "估2026/2027 EPS 4元/2.7元"
+      ]
+    }
+  ]
+}

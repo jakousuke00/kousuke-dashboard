@@ -1,0 +1,38 @@
+{
+  "stock_id": "2481",
+  "stock_name": "強茂",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "功率半導體"
+    ],
+    "theme_tags": [
+      "安世轉單效應",
+      "MOSFET長線目標"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "功率半導體"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "產品與安世重疊度達7成！力拚2030年MOSFET年營收5億美元",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "強茂(2481)受惠安世轉單效應，產品與安世重疊度達七成，並力拚2030年MOSFET年營收達5億美元。",
+      "key_points": [
+        "產品與安世重疊度7成，2030目標MOSFET年收5億美元"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "stock_id": "6432",
+  "stock_name": "今展科",
+  "industry_profile": {
+    "main_industry": "被動元件產業",
+    "sub_industries": [
+      "電感元件",
+      "感測器"
+    ],
+    "theme_tags": [
+      "AI伺服器高電流電感",
+      "TMR感測器搶磁軸鍵盤"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "電感元件"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22",
+    "est_eps_2026": 2.0,
+    "est_pe": 21.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "布局高階供電/半導體整合與TMR磁軸鍵盤，前三季EPS 1.66元",
+      "close_price": null,
+      "est_eps": 2.0,
+      "est_pe": 21.0,
+      "content": "今展科(6432)明年鎖定高階供電及半導體整合，評估伺服器高電流電感、多相供電雙繞組電感，並以TMR感測器攻磁軸鍵盤與高階滑鼠。前三季營收9.03億(+5.7%)、毛利率22%、EPS 1.66元。估EPS 2元(P/E 21倍)。",
+      "key_points": [
+        "評估AI伺服器電感，TMR感測器切入磁軸鍵盤",
+        "前三季EPS 1.66元，估全年EPS 2元"
+      ]
+    }
+  ]
+}

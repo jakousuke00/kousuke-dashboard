@@ -4,12 +4,21 @@
   "industry_profile": {
     "main_industry": "3C消費通路",
     "sub_industries": [
-      "3C零售通路個股"
-    ],
-    "theme_tags": [
+      "3C零售通路個股",
+      "3C消費通路",
       "3C零售通路"
     ],
+    "theme_tags": [
+      "3C零售通路",
+      "11月營收年減2.7%",
+      "今年股價漲3.4%"
+    ],
     "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶產業報告-3C消費通路",
+        "category_mentioned": "3C零售通路"
+      },
       {
         "date": "2026-10-24",
         "source": "萬寶產業報告-1024",
@@ -18,12 +27,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-24",
-    "close_price": 14.15,
-    "est_eps_2026": 1.3,
-    "est_pe": 10.9
+    "as_of_date": "2026-12-22",
+    "close_price": 13.65,
+    "est_eps_2026": 1.0,
+    "est_pe": 13.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶產業報告-1222(萬寶晚報贈品).pdf",
+      "title": "11月營收年減2.7%/月減1.8%，收13.65元估EPS 1.0元",
+      "close_price": 13.65,
+      "est_eps": 1.0,
+      "est_pe": 13.7,
+      "content": "順發(6154)12/22收13.65元，近5日漲3.41%(今年漲3.4%優於同業零售)；11月營收月減1.8%、年減2.7%，近5日外資微買2張。萬寶估2026 EPS 1.0元(P/E 13.7倍)。",
+      "key_points": [
+        "11月營收年減2.7%/月減1.8%，估EPS 1.0元(P/E 13.7倍)"
+      ]
+    },
     {
       "date": "2026-10-24",
       "source_file": "萬寶產業報告-1024(萬寶晚報贈品).pdf",

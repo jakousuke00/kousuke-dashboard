@@ -1,0 +1,39 @@
+{
+  "stock_id": "3184",
+  "stock_name": "微邦",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "醫療器材",
+      "呼吸治療"
+    ],
+    "theme_tags": [
+      "醫療事業占比升至48%",
+      "在宅醫療商機"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "呼吸治療"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "醫療營收占比近五成(48%)，緩釋型吸入噴霧器搶在宅急症商機",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "微邦(3184)緩釋型吸入噴霧器獲台灣精品獎及台/歐/澳/馬認證，醫療事業營收占比由2016年28%升至2025年48%，搶攻衛福部在宅急症照護及呼吸道旺季商機。",
+      "key_points": [
+        "醫療營收占比達48%，搶攻在宅醫療商機"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "stock_id": "UNLISTED_超秦",
+  "stock_name": "超秦",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "食品與民生消費",
+      "新股掛牌"
+    ],
+    "theme_tags": [
+      "12/22啟動上市競拍底價23.48元",
+      "明年1/8掛牌"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "新股掛牌"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "啟動上市競拍(底價23.48元/4,094張)，明年1/8掛牌",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "北台最大禽電宰場超秦12/22啟動上市前競價拍賣(4,094張、底價23.48元)，預計2027/1/8掛牌。去年營收39.90億(+11.14%)、EPS 4.02元；今年前三季31.07億、EPS 2.23元。",
+      "key_points": [
+        "底價23.48元競拍，2027/1/8掛牌",
+        "前三季EPS 2.23元"
+      ]
+    }
+  ]
+}

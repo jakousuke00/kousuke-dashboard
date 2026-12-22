@@ -1,0 +1,38 @@
+{
+  "stock_id": "5425",
+  "stock_name": "台半",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "功率半導體"
+    ],
+    "theme_tags": [
+      "安世轉單效應",
+      "車用二極體"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "功率半導體"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "安世轉單B/B約1.3！法人估明年業績成長10%至15%",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "安世半導體轉單效應發酵，加上英飛凌/意法轉攻AI釋出車用市場。台半(5425)訂單出貨比(B/B)約1.3，明年Q1客戶訂單續增溫，法人估明年業績成長10%-15%。",
+      "key_points": [
+        "訂單出貨比約1.3，估明年業績成長10%-15%"
+      ]
+    }
+  ]
+}

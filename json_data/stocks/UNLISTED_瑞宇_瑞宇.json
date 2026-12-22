@@ -1,0 +1,39 @@
+{
+  "stock_id": "UNLISTED_瑞宇",
+  "stock_name": "瑞宇",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "EDA驗證",
+      "新股掛牌"
+    ],
+    "theme_tags": [
+      "創新板掛牌",
+      "打入新思科技供應鏈"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "新股掛牌"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-22"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "打入新思科技供應鏈！Q3毛利率衝59.4%，明年獲利拚重返去年水準",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "擬登創新板之瑞宇揭露EDA大客戶為新思科技並跨入新專案，估EDA需求年增15-20%。前三季毛利率53.7%(Q3升至59.4%)，營收3.41億(-20.2%)受國防預算審議延宕影響，明年隨訂單回補拚獲利回升。",
+      "key_points": [
+        "大客戶為新思科技，Q3毛利率59.4%"
+      ]
+    }
+  ]
+}

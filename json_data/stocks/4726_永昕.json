@@ -4,14 +4,22 @@
   "industry_profile": {
     "main_industry": "生技醫療與保健",
     "sub_industries": [
-      "生物藥CDMO委託開發暨製造"
+      "生物藥CDMO委託開發暨製造",
+      "CDMO"
     ],
     "theme_tags": [
       "晟德王素琦出任新任董事長",
       "前10月營收逾8億元(年增53.5%)",
-      "日本合資Alfenax建廠"
+      "日本合資Alfenax建廠",
+      "生技醫療",
+      "前11月營收+51.5%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "生技醫療"
+      },
       {
         "date": "2026-11-26",
         "source": "萬寶晚報-阿樂情報站",
@@ -20,9 +28,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-26"
+    "as_of_date": "2026-12-22",
+    "close_price": 22.7,
+    "est_eps_2026": -1.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶晚報-12_22.pdf",
+      "title": "前11月累計營收+51.5%！收22.7元(12月+15%)",
+      "close_price": 22.7,
+      "est_eps": -1.5,
+      "est_pe": null,
+      "content": "永昕(4726)列入精選20檔生技醫療股，12/22收22.7元(12月漲15%)，前11月累計營收+51.5%，估2026/2027 EPS -1.5元/-0.4元。",
+      "key_points": [
+        "前11月累計營收+51.5%，虧損預期收斂"
+      ]
+    },
     {
       "date": "2026-11-26",
       "source_file": "reports/11月份/萬寶晚報-11_26.pdf",

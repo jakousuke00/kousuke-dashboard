@@ -4,13 +4,22 @@
   "industry_profile": {
     "main_industry": "3C消費通路",
     "sub_industries": [
-      "3C零售通路個股"
+      "3C零售通路個股",
+      "3C消費通路",
+      "3C零售通路"
     ],
     "theme_tags": [
       "3C家電零售",
-      "高殖利率"
+      "高殖利率",
+      "11月營收月增1.4%/年減2.8%",
+      "今年股價跌18%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-22",
+        "source": "萬寶產業報告-3C消費通路",
+        "category_mentioned": "3C零售通路"
+      },
       {
         "date": "2026-10-24",
         "source": "萬寶產業報告-1024",
@@ -19,12 +28,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-24",
-    "close_price": 50.5,
+    "as_of_date": "2026-12-22",
+    "close_price": 48.75,
     "est_eps_2026": 4.0,
-    "est_pe": 12.6
+    "est_pe": 12.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-22",
+      "source_file": "reports/12月份/萬寶產業報告-1222(萬寶晚報贈品).pdf",
+      "title": "11月營收月增1.4%/年減2.8%，收48.75元估EPS 4.0元",
+      "close_price": 48.75,
+      "est_eps": 4.0,
+      "est_pe": 12.2,
+      "content": "全國電(6281)12/22收48.75元，近5日漲1.46%(今年跌18.0%)；11月營收月增1.4%、年減2.8%，近5日外資微買17張。萬寶估2026 EPS 4.0元(P/E 12.2倍)。",
+      "key_points": [
+        "11月營收月增1.4%/年減2.8%，估EPS 4.0元(P/E 12.2倍)"
+      ]
+    },
     {
       "date": "2026-10-24",
       "source_file": "萬寶產業報告-1024(萬寶晚報贈品).pdf",
