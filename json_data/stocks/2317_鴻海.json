@@ -29,7 +29,8 @@
       "伺服器概念股",
       "AI伺服器整機櫃代工",
       "其他組裝代工",
-      "系統廠商"
+      "系統廠商",
+      "模組化AI工廠"
     ],
     "theme_tags": [
       "AI伺服器龍頭",
@@ -66,9 +67,16 @@
       "10月營收年增45.7%(月增12.7%)",
       "估EPS 19.2元(P/E 11.2倍)",
       "近5日法人買超34,660張表列第1",
-      "11月營收年增49.3%"
+      "11月營收年增49.3%",
+      "輝達Vera Rubin/DSX POD",
+      "休士頓廠率先製造"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-今晚HOT NEWS",
+        "category_mentioned": "輝達"
+      },
       {
         "date": "2026-12-19",
         "source": "萬寶產業報告-其他組裝代工",
@@ -127,12 +135,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-19",
+    "as_of_date": "2026-12-23",
     "close_price": 222.5,
     "est_eps_2026": 19.2,
     "est_pe": 11.6
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "輝達模組化AI工廠DSX POD望由鴻海休士頓廠率先製造",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "黃仁勳年終致員工信宣布Vera Rubin全面投產、首批CPO產品已出貨，2027年模組化AI工廠DSX POD可望由鴻海(2317)休士頓廠率先製造。12/23股價跌2.66%，主動ETF加碼+152張。",
+      "key_points": [
+        "DSX POD有望由休士頓廠率先製造",
+        "主動ETF加碼+152張"
+      ]
+    },
     {
       "date": "2026-12-19",
       "source_file": "reports/12月份/萬寶產業報告-1219(萬寶晚報贈品).pdf",

@@ -4,18 +4,41 @@
   "industry_profile": {
     "main_industry": "生技醫療與保健",
     "sub_industries": [
-      "新藥開發"
+      "新藥開發",
+      "生技醫療"
     ],
     "theme_tags": [
       "中風新藥",
-      "CAR-T"
+      "CAR-T",
+      "生技避風港",
+      "12月漲22%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "生技醫療"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-13"
+    "as_of_date": "2026-12-23",
+    "close_price": 85.9,
+    "est_eps_2026": -2.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "收85.9元(12月+22%)，列名生技避風港族群",
+      "close_price": 85.9,
+      "est_eps": -2.5,
+      "est_pe": null,
+      "content": "順藥(6535)12/23收85.9元(12月漲22%)，列名萬寶精選三大避風港生技醫療族群；估2026/2027 EPS -2.5元/-2.3元。",
+      "key_points": [
+        "12月漲22%，估2026/2027 EPS -2.5/-2.3元"
+      ]
+    },
     {
       "date": "2026-11-13",
       "content": "估EPS -2.5元。法說揭示2.0策略，集中資源推進中風新藥LT3001臨床，206探索性試驗已完成首位受試者入組，與上海醫藥合作之中國二/三期試驗啟動收案；同步布局CAR-T與CRISPR基因編輯。",

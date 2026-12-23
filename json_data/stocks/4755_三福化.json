@@ -5,16 +5,25 @@
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
       "精密化學品",
-      "CoWoS先進封裝化學品與光阻剝離劑"
+      "CoWoS先進封裝化學品與光阻剝離劑",
+      "半導體特化",
+      "CoWoS材料"
     ],
     "theme_tags": [
       "預估EPS上調",
       "CoWoS",
       "擴建善化廠明年H1完工搶CoWoS商機",
       "橋頭擴廠上限15億(2028 Q4投產)",
-      "前三季獲利翻倍"
+      "前三季獲利翻倍",
+      "CoWoS化學品明年估14.98億",
+      "橋科新廠2029量產"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-04",
         "source": "萬寶晚報-今晚爆個股",
@@ -23,11 +32,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-23",
     "est_eps_2026": 6.6,
-    "est_pe": 18.0
+    "est_pe": 16.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "CoWoS用化學品明年估增至14.98億，砸15億建橋科新廠",
+      "close_price": null,
+      "est_eps": 6.6,
+      "est_pe": 16.0,
+      "content": "三福化(4755)今年CoWoS相關營收8.74億、明年估14.98億(整體半導體破18億)，新增SoIC清洗/蝕刻/電鍍液；規劃投入約15億建高雄橋科新廠(2029年量產1萬噸)。估EPS 6.6元(P/E 16倍)。",
+      "key_points": [
+        "CoWoS化學品明年估增至14.98億",
+        "估EPS 6.6元(P/E 16倍)"
+      ]
+    },
     {
       "date": "2026-12-04",
       "source_file": "reports/12月份/萬寶晚報-12_04.pdf",

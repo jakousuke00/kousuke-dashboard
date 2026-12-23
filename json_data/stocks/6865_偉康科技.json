@@ -5,14 +5,24 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "數位金融與FIDO零信任資安",
-      "加密技術與身份認證(PUF)"
+      "加密技術與身份認證(PUF)",
+      "資安軟體",
+      "AI資安與PQC"
     ],
     "theme_tags": [
       "12/7開盤跳空漲停收37.5元",
       "12月漲68%",
-      "FIDO零信任身份認證"
+      "FIDO零信任身份認證",
+      "AI資安與PQC",
+      "12月飆134%",
+      "創52週新高"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "AI資安與PQC"
+      },
       {
         "date": "2026-12-17",
         "source": "萬寶晚報-資安概念股表",
@@ -26,11 +36,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-17",
-    "close_price": 47.4,
+    "as_of_date": "2026-12-23",
+    "close_price": 66.1,
     "est_eps_2026": -2.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "創52週新高66.1元(+6)，12月狂飆134%！",
+      "close_price": 66.1,
+      "est_eps": -2.5,
+      "est_pe": null,
+      "content": "偉康科技(6865)12/23逆勢大漲6元收66.1元創52週新高(距低點+169.2%)，12月累計飆漲134%；列名萬寶精選三大避風港族群(AI資安與PQC)，估2026/2027 EPS分別為-2.5元/-2.4元。",
+      "key_points": [
+        "創52週新高66.1元，12月飆134%",
+        "估2026/2027 EPS -2.5/-2.4元"
+      ]
+    },
     {
       "date": "2026-12-17",
       "source_file": "reports/12月份/萬寶晚報-12_17.pdf",

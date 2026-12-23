@@ -5,13 +5,22 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "被動元件",
-      "熱敏電阻"
+      "熱敏電阻",
+      "保護元件",
+      "軍工電子"
     ],
     "theme_tags": [
       "PPTC",
-      "散熱基板"
+      "散熱基板",
+      "前三季EPS 2.52元",
+      "美子公司軍工訂單滿手"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-10-01",
         "source": "萬寶晚報-1001",
@@ -20,12 +29,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-01",
+    "as_of_date": "2026-12-23",
     "close_price": 81.7,
-    "est_eps_2026": 4.0,
-    "est_pe": 20.4
+    "est_eps_2026": 3.6,
+    "est_pe": 14.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "Q3毛利率35%/EPS 1.14元，美子公司TCLAD軍工訂單滿手",
+      "close_price": null,
+      "est_eps": 3.6,
+      "est_pe": 14.0,
+      "content": "聚鼎(6224)Q3營收9.15億(+31.87%)、毛利率35%、單季EPS 1.14元，前三季EPS 2.52元已超去年0.67元，全年獲利拚近五年最佳；美子公司TCLAD軍工訂單滿手。估EPS 3.6元(P/E 14倍)。",
+      "key_points": [
+        "前三季EPS 2.52元，TCLAD軍工滿單",
+        "估EPS 3.6元(P/E 14倍)"
+      ]
+    },
     {
       "date": "2026-10-01",
       "source_file": "萬寶晚報-1001.pdf",

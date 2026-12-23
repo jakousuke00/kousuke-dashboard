@@ -1,0 +1,42 @@
+{
+  "stock_id": "1903",
+  "stock_name": "士紙",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "造紙",
+      "資產開發"
+    ],
+    "theme_tags": [
+      "兩大旅館案2027試營運",
+      "士林紙廠舊址送都更"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-23",
+    "est_eps_2026": 0.6,
+    "est_pe": 67.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "兩大旅館都更案2027試營運！士林紙廠舊址12月送都更處審查",
+      "close_price": null,
+      "est_eps": 0.6,
+      "est_pe": 67.0,
+      "content": "資產股士紙(1903)5號倉庫(12層)及福德路18號(10層)旅館都更案均預計2027試營運；規模更大的士林紙廠舊址12月送北市都更處審查(約2-3年)。估EPS 0.6元(P/E 67倍)。",
+      "key_points": [
+        "兩大旅館2027試營運，舊廠址送都更審查",
+        "估EPS 0.6元(P/E 67倍)"
+      ]
+    }
+  ]
+}

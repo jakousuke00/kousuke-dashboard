@@ -1,0 +1,40 @@
+{
+  "stock_id": "6733",
+  "stock_name": "博晟生醫",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "再生醫療",
+      "醫材"
+    ],
+    "theme_tags": [
+      "愛膝康授權美國5,000萬美元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-23",
+    "est_eps_2026": -0.6
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "愛膝康美國權利授權Zentia，對價5,000萬美元(約16億台幣)",
+      "close_price": null,
+      "est_eps": -0.6,
+      "est_pe": null,
+      "content": "博晟生醫(6733)通過將愛膝康(RevoCart)美國開發及商業化權利授權美商Zentia，對價5,000萬美元(約16億台幣)，博晟保有製造權；估EPS -0.6元、營收年增8.14%。",
+      "key_points": [
+        "美國授權金對價5,000萬美元並保製造權",
+        "估EPS -0.6元、營收年增8.14%"
+      ]
+    }
+  ]
+}

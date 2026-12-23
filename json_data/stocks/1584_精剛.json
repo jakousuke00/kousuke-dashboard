@@ -5,14 +5,23 @@
     "main_industry": "傳產製造、營建航運與利基消費",
     "sub_industries": [
       "鈦合金與鎳基合金",
-      "航太國防材料"
+      "航太國防材料",
+      "特殊金屬",
+      "航太軍工"
     ],
     "theme_tags": [
       "前三季純益增68%",
       "每股賺0.40元",
-      "高毛利合金放量"
+      "高毛利合金放量",
+      "鈦合金VAR稼動率逾100%",
+      "目標2030切入波音"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-11-02",
         "source": "萬寶晚報-11_02",
@@ -21,12 +30,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-02",
+    "as_of_date": "2026-12-23",
     "close_price": 27.8,
-    "est_eps_2026": 0.65,
-    "est_pe": 42.8
+    "est_eps_2026": 0.5,
+    "est_pe": 35.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "鈦合金VAR稼動率逾100%，再添6噸設備搶非紅供應鏈",
+      "close_price": null,
+      "est_eps": 0.5,
+      "est_pe": 35.0,
+      "content": "精剛(1584)受惠AI能源、航太與半導體，訂單見度到明年Q3-Q4，鈦合金VAR稼動率破100%，規劃再添一台6噸VAR設備搶非紅鈦合金，目標2030切入波音。估EPS 0.5元(P/E 35倍)。",
+      "key_points": [
+        "VAR稼動率破100%，訂單見度到明年Q3-Q4",
+        "目標2030切入波音，估EPS 0.5元"
+      ]
+    },
     {
       "date": "2026-11-02",
       "source_file": "萬寶晚報-11_02.pdf",

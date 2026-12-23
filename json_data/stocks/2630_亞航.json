@@ -1,0 +1,42 @@
+{
+  "stock_id": "2630",
+  "stock_name": "亞航",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "航太概念股",
+      "航太-維修"
+    ],
+    "theme_tags": [
+      "航太概念股",
+      "11月營收年減38.2%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶產業報告-航太概念股",
+        "category_mentioned": "航太-維修"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-23",
+    "close_price": 31.0,
+    "est_eps_2026": 0.2,
+    "est_pe": 155.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶產業報告-1223(萬寶晚報贈品).pdf",
+      "title": "11月營收年減38.2%，估EPS 0.2元偏低",
+      "close_price": 31.0,
+      "est_eps": 0.2,
+      "est_pe": 155.0,
+      "content": "亞航(2630)12/23收31.00元，近5日漲1.14%；11月營收年減38.2%為表列少數衰退者，近5日外資賣超130張。萬寶估2026 EPS 0.2元(P/E 155.0倍，報告註記偏低不具比較意義)。",
+      "key_points": [
+        "11月營收年減38.2%，估EPS 0.2元"
+      ]
+    }
+  ]
+}

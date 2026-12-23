@@ -1,0 +1,42 @@
+{
+  "stock_id": "3447",
+  "stock_name": "展達",
+  "industry_profile": {
+    "main_industry": "網通/電信與光通訊",
+    "sub_industries": [
+      "網通設備",
+      "網通安全升級"
+    ],
+    "theme_tags": [
+      "網通安全升級",
+      "12月漲18%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-23",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "網通安全升級"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-23",
+    "close_price": 23.1,
+    "est_eps_2026": 1.0,
+    "est_pe": 23.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-23",
+      "source_file": "reports/12月份/萬寶晚報-12_23.pdf",
+      "title": "收23.1元(12月+18%)，估2026/2027 EPS 1.0/0.9元",
+      "close_price": 23.1,
+      "est_eps": 1.0,
+      "est_pe": 23.1,
+      "content": "展達(3447)列名網通安全升級族群，12/23收23.1元、12月漲18%；估2026/2027 EPS分別為1.0元/0.9元。",
+      "key_points": [
+        "12月漲18%，估2026/2027 EPS 1.0/0.9元"
+      ]
+    }
+  ]
+}
