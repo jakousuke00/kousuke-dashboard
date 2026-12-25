@@ -1,0 +1,39 @@
+{
+  "stock_id": "7957",
+  "stock_name": "第一傳動",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "電動傳動系統",
+      "興櫃"
+    ],
+    "theme_tags": [
+      "東莞新廠動土",
+      "整合九個廠區"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃搶先爆"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-24"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "東莞新廠動土整合九個廠區，打造AI智慧製造基地",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "興櫃智慧電動傳動系統廠第一傳動(7957)廣東東莞新廠動土(占地31,493平方公尺，工期1.5-2年)，整合現有九個廠區，完善台/中/越三大基地。",
+      "key_points": [
+        "東莞新廠動土整合九廠區，完善台/中/越三地布局"
+      ]
+    }
+  ]
+}

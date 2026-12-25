@@ -5,13 +5,22 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "Edge AI聲學與穿戴",
-      "多感測系統整合"
+      "多感測系統整合",
+      "機器人",
+      "AI感測"
     ],
     "theme_tags": [
       "與美律換股1:1.35(持有美律13.49%)",
-      "攜手布局Edge AI聲學與穿戴"
+      "攜手布局Edge AI聲學與穿戴",
+      "攜鴻準推服務型機器人",
+      "2027量產攻日餐旅"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-16",
         "source": "萬寶晚報-今晚爆個股",
@@ -20,12 +29,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-16",
-    "close_price": 41.95,
+    "as_of_date": "2026-12-24",
+    "close_price": 45.4,
     "est_eps_2026": 4.0,
-    "est_pe": 10.0
+    "est_pe": 11.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "攜鴻準合作服務型機器人！2027量產進軍日本餐旅市場",
+      "close_price": 45.4,
+      "est_eps": 4.0,
+      "est_pe": 11.0,
+      "content": "致伸(4915)12/24收45.4元(-0.33%，量7,662張)。與鴻準策略合作推出台灣設計/晶片/製造服務型機器人(可於45公分窄道自主穿梭)，預計2027量產攻日本餐旅及美國市場。估EPS 4元(P/E 11倍)。",
+      "key_points": [
+        "攜鴻準推服務型機器人2027量產",
+        "估EPS 4元(P/E 11倍)"
+      ]
+    },
     {
       "date": "2026-12-16",
       "source_file": "reports/12月份/萬寶晚報-12_16.pdf",

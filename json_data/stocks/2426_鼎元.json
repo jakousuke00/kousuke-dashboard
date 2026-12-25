@@ -5,18 +5,43 @@
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
       "感測元件",
-      "LED"
+      "LED",
+      "光通訊元件"
     ],
     "theme_tags": [
       "轉虧為盈",
-      "感測元件"
+      "感測元件",
+      "今年轉盈確立",
+      "2027光通訊占比拚破3成"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-09"
+    "as_of_date": "2026-12-24",
+    "close_price": 52.8,
+    "est_eps_2026": 1.2,
+    "est_pe": 44.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "今年轉盈確立(Q3毛利率31%)，明年光通訊營收占比拚破三成",
+      "close_price": 52.8,
+      "est_eps": 1.2,
+      "est_pe": 44.0,
+      "content": "鼎元(2426)12/24跌2.58%收52.8元(量6,191張)。受惠AI光通訊長單，Q3毛利率31%、前三季EPS 0.71元轉盈；因應NPO/CPO投入Monitor PD開發，明年光通訊占比估破3成。估EPS 1.2元(P/E 44倍)。",
+      "key_points": [
+        "前三季EPS 0.71元轉盈，投入CPO用PD",
+        "估EPS 1.2元(P/E 44倍)"
+      ]
+    },
     {
       "date": "2026-11-09",
       "source": "今晚爆個股",

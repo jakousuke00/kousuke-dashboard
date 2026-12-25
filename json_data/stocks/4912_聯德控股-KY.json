@@ -4,19 +4,44 @@
   "industry_profile": {
     "main_industry": "PCB/MB產業",
     "sub_industries": [
-      "玻纖布與電子材料"
+      "玻纖布與電子材料",
+      "機殼相關",
+      "金屬沖壓"
     ],
     "theme_tags": [
       "液冷浮動架構",
       "低軌衛星",
-      "車用"
+      "車用",
+      "機殼相關",
+      "11月營收年增25.2%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-25",
+        "source": "萬寶產業報告-機殼相關",
+        "category_mentioned": "金屬沖壓"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2026-12-25",
+    "close_price": 80.3,
+    "est_eps_2026": 7.0,
+    "est_pe": 11.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-25",
+      "source_file": "reports/12月份/萬寶產業報告-1225(萬寶晚報贈品).pdf",
+      "title": "11月營收年增25.2%，收80.3元估EPS 7.0元(P/E 11.5倍)",
+      "close_price": 80.3,
+      "est_eps": 7.0,
+      "est_pe": 11.5,
+      "content": "聯德控股-KY(4912)12/24收80.30元，近5日漲4.02%；11月營收年增25.2%，近5日外資賣超1,331張。萬寶估2026 EPS 7.0元(P/E 11.5倍)。",
+      "key_points": [
+        "11月營收年增25.2%，估EPS 7.0元(P/E 11.5倍)"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "今晚爆個股",

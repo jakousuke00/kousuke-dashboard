@@ -6,14 +6,22 @@
     "sub_industries": [
       "檢測設備",
       "測試探針",
-      "連接器"
+      "連接器",
+      "連接線器"
     ],
     "theme_tags": [
       "測試探針",
       "檢測設備",
-      "外資連買9天"
+      "外資連買9天",
+      "連接線器",
+      "11月營收年減10.3%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶產業報告-連接線器",
+        "category_mentioned": "連接器"
+      },
       {
         "date": "2026-11-23",
         "source": "萬寶產業報告-連接線器",
@@ -27,12 +35,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-24",
-    "close_price": 88.6,
+    "as_of_date": "2026-12-24",
+    "close_price": 78.7,
     "est_eps_2026": -1.2,
     "est_pe": 125.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶產業報告-1224(萬寶晚報贈品).pdf",
+      "title": "近5日跌13.23%，11月營收年減10.3%、估EPS -1.2元",
+      "close_price": 78.7,
+      "est_eps": -1.2,
+      "est_pe": null,
+      "content": "中探針(6217)12/24收78.70元，近5日跌13.23%；11月營收年減10.3%，近5日外資賣超545張。萬寶估2026 EPS -1.2元。",
+      "key_points": [
+        "近5日跌13.23%，估EPS -1.2元"
+      ]
+    },
     {
       "date": "2026-11-24",
       "source_file": "reports/11月份/萬寶晚報-11_24.pdf",

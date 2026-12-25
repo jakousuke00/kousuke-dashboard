@@ -9,7 +9,9 @@
       "中國消費通路",
       "AI伺服器與工業電腦",
       "3C消費通路",
-      "製造與電子零組件"
+      "製造與電子零組件",
+      "NB/PC",
+      "AI筆電"
     ],
     "theme_tags": [
       "NB代工與商用通路",
@@ -22,9 +24,16 @@
       "高附加價值筆電",
       "11月營收年增30.5%",
       "累計年增14.9%表列最高",
-      "低PBR 0.47倍/殖利率5.19%"
+      "低PBR 0.47倍/殖利率5.19%",
+      "前三季獲利超過去12年",
+      "明年推RTX Spark迷你AI桌機"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-22",
         "source": "萬寶產業報告-3C消費通路",
@@ -48,12 +57,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-22",
+    "as_of_date": "2026-12-24",
     "close_price": 39.4,
     "est_eps_2026": 4.2,
-    "est_pe": 9.4
+    "est_pe": 9.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "前三季獲利超過去12年各年度！明年Q1推RTX Spark迷你AI桌機",
+      "close_price": null,
+      "est_eps": 4.2,
+      "est_pe": 9.0,
+      "content": "藍天(2362)前三季獲利超過去12年各年度，營收年增23%；明年Q1推輝達RTX Spark迷你AI桌機、H1推AI筆電，明年出貨拚145萬台。估EPS 4.2元(P/E 9倍)。",
+      "key_points": [
+        "前三季獲利超過去12年，明年出貨拚145萬台"
+      ]
+    },
     {
       "date": "2026-12-22",
       "source_file": "reports/12月份/萬寶產業報告-1222(萬寶晚報贈品).pdf",

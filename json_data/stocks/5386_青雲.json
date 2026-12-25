@@ -6,14 +6,23 @@
     "sub_industries": [
       "伺服器與顯卡通路",
       "DRAM模組通路",
-      "顯卡"
+      "顯卡",
+      "記憶體代理",
+      "AI伺服器"
     ],
     "theme_tags": [
       "2026估EPS下調至70元",
       "上櫃Q3 EPS年增878%",
-      "累計營收年增537.9%"
+      "累計營收年增537.9%",
+      "前11月營收+454%",
+      "估EPS 70元/P/E 2倍"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-11-24",
         "source": "萬寶產業報告-挖礦顯卡概念股",
@@ -27,11 +36,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-24",
+    "as_of_date": "2026-12-24",
     "est_eps_2026": 70.0,
-    "close_price": 143.0
+    "close_price": 143.0,
+    "est_pe": 2.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "前11月營收282.99億(+454.43%)！估EPS 70元/P/E僅2倍",
+      "close_price": null,
+      "est_eps": 70.0,
+      "est_pe": 2.0,
+      "content": "青雲(5386)受惠記憶體飆漲，前11月營收282.99億(+454.43%)；明年轉型AI伺服器應用解決方案供應商，與SI合作地端部署。估EPS 70元(P/E 2倍)。",
+      "key_points": [
+        "前11月營收+454.43%，估EPS 70元"
+      ]
+    },
     {
       "date": "2026-11-24",
       "source_file": "reports/11月份/萬寶產業報告-1124(萬寶晚報贈品).pdf",

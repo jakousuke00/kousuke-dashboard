@@ -6,16 +6,25 @@
     "sub_industries": [
       "半導體可靠度驗證與太空輻射測試",
       "IC驗證測試與可靠度分析",
-      "半導體驗證分析與測試座"
+      "半導體驗證分析與測試座",
+      "驗證分析",
+      "ASIC"
     ],
     "theme_tags": [
       "SpaceX太空算力與FCC去中化雙重紅利",
       "高檔跌48%後反彈32%收111元",
       "11月營收4.31億(月增19.54%)雙增",
       "自製導電膠測試座獲國際客戶採用占比5-10%",
-      "CSP加速AI ASIC帶動可靠度/FA/MA需求"
+      "CSP加速AI ASIC帶動可靠度/FA/MA需求",
+      "CSP自研ASIC驗證強",
+      "明年業績拚雙位數成長"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-11",
         "source": "萬寶晚報-今晚爆個股",
@@ -34,12 +43,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-11",
+    "as_of_date": "2026-12-24",
     "close_price": 99.9,
     "est_eps_2026": 5.2,
-    "est_pe": 19.0
+    "est_pe": 20.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "CSP自研ASIC驗證強勁！導電膠測試座獲國際大廠導入",
+      "close_price": null,
+      "est_eps": 5.2,
+      "est_pe": 20.0,
+      "content": "宜特(3289)明年目標雙位數成長，動能來自CSP AI與自研ASIC驗證、AI晶片客製化及導電膠測試座獲國際大廠導入；前三季EPS 4.14元。估EPS 5.2元(P/E 20倍)。",
+      "key_points": [
+        "明年雙位數成長，估EPS 5.2元(P/E 20倍)"
+      ]
+    },
     {
       "date": "2026-12-11",
       "source_file": "reports/12月份/萬寶晚報-12_11.pdf",

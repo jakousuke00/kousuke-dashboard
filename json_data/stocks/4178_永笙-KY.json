@@ -1,0 +1,40 @@
+{
+  "stock_id": "4178",
+  "stock_name": "永笙-KY",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "細胞治療",
+      "臍帶血公庫"
+    ],
+    "theme_tags": [
+      "跨保險合作新業務破3成",
+      "RegeneCyte申請藥證"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-24",
+    "est_eps_2026": -0.8
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "臍帶血公庫攜手台新新光/富邦人壽，新業務占比破三成",
+      "close_price": null,
+      "est_eps": -0.8,
+      "est_pe": null,
+      "content": "永笙-KY(4178)活化3.6萬筆臍帶血公庫，攜台新新光/富邦人壽並跨CDMO，新業務破3成；美FDA核准的RegeneCyte已向台食藥署申請查驗登記。估EPS -0.8元。",
+      "key_points": [
+        "RegeneCyte向食藥署申請再生醫療查驗登記"
+      ]
+    }
+  ]
+}

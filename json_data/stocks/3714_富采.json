@@ -8,15 +8,22 @@
       "Micro LED",
       "AI光通訊光源",
       "Micro LED光互連",
-      "光電半導體"
+      "光電半導體",
+      "LED光電"
     ],
     "theme_tags": [
       "業外挹注前三季轉盈",
       "聚焦AI光通訊與車用",
       "攜美商Avicena推LightBundle光互連進軍AI Scale-up/in",
-      "11月營收年增15%"
+      "11月營收年增15%",
+      "全年認列9.52億商譽減損"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-14",
         "source": "萬寶晚報-今晚爆個股",
@@ -25,11 +32,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-14",
+    "as_of_date": "2026-12-24",
     "est_eps_2026": 3.2,
     "est_pe": 22.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "Q4認列7.54億商譽減損(全年9.52億，非現金)；唐修穆任富采光電董座",
+      "close_price": null,
+      "est_eps": 3.2,
+      "est_pe": 22.0,
+      "content": "富采(3714)Q4認列7.54億商譽減損(全年9.52億，無現金流出)；由唐修穆出任富采光電董事長兼總經理。估EPS 3.2元(P/E 22倍)。",
+      "key_points": [
+        "全年認列9.52億非現金商譽減損"
+      ]
+    },
     {
       "date": "2026-12-14",
       "source_file": "reports/12月份/萬寶晚報-12_14.pdf",

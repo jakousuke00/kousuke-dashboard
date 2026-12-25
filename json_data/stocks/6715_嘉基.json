@@ -6,14 +6,23 @@
     "sub_industries": [
       "高速傳輸線",
       "光通訊NPO/LPO",
-      "高速光電傳輸線"
+      "高速光電傳輸線",
+      "連接線器",
+      "連接線器全部"
     ],
     "theme_tags": [
       "近封裝光學NPO",
       "800G LPO",
-      "Thunderbolt與高速線"
+      "Thunderbolt與高速線",
+      "連接線器",
+      "11月營收年減19.9%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶產業報告-連接線器",
+        "category_mentioned": "連接線器全部"
+      },
       {
         "date": "2026-11-23",
         "source": "萬寶產業報告-連接線器",
@@ -27,12 +36,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-23",
-    "close_price": 274.0,
+    "as_of_date": "2026-12-24",
+    "close_price": 186.0,
     "est_eps_2026": 1.6,
-    "est_pe": 240
+    "est_pe": 116.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶產業報告-1224(萬寶晚報贈品).pdf",
+      "title": "近5日跌14.87%表列最弱，11月營收年減19.9%",
+      "close_price": 186.0,
+      "est_eps": 1.6,
+      "est_pe": 116.3,
+      "content": "嘉基(6715)12/24收186.00元，近5日跌14.87%；11月營收年減19.9%，近5日外資買超2,066張。萬寶估2026 EPS 1.6元(P/E 116.3倍)。",
+      "key_points": [
+        "11月營收年減19.9%，估EPS 1.6元(P/E 116.3倍)"
+      ]
+    },
     {
       "date": "2026-11-23",
       "source_file": "reports/11月份/萬寶產業報告-1123(萬寶晚報贈品).pdf",

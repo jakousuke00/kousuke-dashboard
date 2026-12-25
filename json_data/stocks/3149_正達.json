@@ -6,14 +6,23 @@
     "sub_industries": [
       "無人機軍工",
       "HAMR硬碟玻璃基板",
-      "晶圓鍵合設備"
+      "晶圓鍵合設備",
+      "無人機",
+      "半導體設備"
     ],
     "theme_tags": [
       "12/15強鎖漲停64.6元(+9.86%)",
       "無人機在手訂單約100億(2027起供貨)",
-      "HAMR玻璃基板營業額估增25%"
+      "HAMR玻璃基板營業額估增25%",
+      "攜Aerkomm攻軍規無人機",
+      "美國廠2027Q1出貨"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-15",
         "source": "萬寶晚報-今晚爆個股",
@@ -22,12 +31,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-15",
-    "close_price": 64.6,
+    "as_of_date": "2026-12-24",
+    "close_price": 58.2,
     "est_eps_2026": 1.2,
-    "est_pe": 54.0
+    "est_pe": 49.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "攜美Aerkomm攻軍規無人機！美國加州新廠明年Q1出貨中東",
+      "close_price": 58.2,
+      "est_eps": 1.2,
+      "est_pe": 49.0,
+      "content": "正達(3149)12/24收58.2元(+0.17%)。子公司正達戰術結盟美Aerkomm攻中型軍規無人機(11月小量出貨)，加州廠Q1完工出貨中東；半導體後段Bonding設備明年Q1交貨，市場估明年營收挑戰百億轉盈。估EPS 1.2元(P/E 49倍)。",
+      "key_points": [
+        "軍規無人機與Bonding設備明年Q1出貨",
+        "市場估明年營收挑戰百億轉盈"
+      ]
+    },
     {
       "date": "2026-12-15",
       "source_file": "reports/12月份/萬寶晚報-12_15.pdf",

@@ -1,0 +1,41 @@
+{
+  "stock_id": "1444",
+  "stock_name": "力麗",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "紡織",
+      "綠能儲能"
+    ],
+    "theme_tags": [
+      "前三季轉盈EPS 0.14元",
+      "印尼三廠Q1投產"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-24",
+    "est_eps_2026": 0.1,
+    "est_pe": 59.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "前三季轉盈EPS 0.14元，印尼三廠明年Q1投產",
+      "close_price": null,
+      "est_eps": 0.1,
+      "est_pe": 59.0,
+      "content": "力麗(1444)業外挹注前三季轉盈(淨利1.35億、EPS 0.14元)；印尼織布三廠第一期明年Q1投產、彰化兩座儲能案場已啟用。估EPS 0.1元。",
+      "key_points": [
+        "前三季轉盈EPS 0.14元，印尼三廠Q1投產"
+      ]
+    }
+  ]
+}

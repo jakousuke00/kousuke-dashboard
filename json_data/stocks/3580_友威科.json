@@ -6,15 +6,23 @@
     "sub_industries": [
       "真空濺(蒸)鍍",
       "先進封裝設備",
-      "FOPLP設備"
+      "FOPLP設備",
+      "機殼相關"
     ],
     "theme_tags": [
       "真空濺鍍設備",
       "FOPLP先進封裝",
       "Q4半導體設備占比估達7成",
-      "FOPLP貢獻超越CoWoS"
+      "FOPLP貢獻超越CoWoS",
+      "機殼相關",
+      "11月營收年增61.7%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-25",
+        "source": "萬寶產業報告-機殼相關",
+        "category_mentioned": "真空濺(蒸)鍍"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶晚報-今晚爆個股",
@@ -28,12 +36,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
-    "close_price": 116.0,
+    "as_of_date": "2026-12-25",
+    "close_price": 76.0,
     "est_eps_2026": 2.9,
-    "est_pe": 26.0
+    "est_pe": 26.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-25",
+      "source_file": "reports/12月份/萬寶產業報告-1225(萬寶晚報贈品).pdf",
+      "title": "11月營收年增61.7%表列第3，收76元估EPS 2.9元",
+      "close_price": 76.0,
+      "est_eps": 2.9,
+      "est_pe": 26.2,
+      "content": "友威科(3580)12/24收76.00元，近5日漲1.74%；11月營收年增61.7%居表列第3，近5日外資賣超474張。萬寶估2026 EPS 2.9元(P/E 26.2倍)。",
+      "key_points": [
+        "11月營收年增61.7%，估EPS 2.9元(P/E 26.2倍)"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶晚報-12_21.pdf",

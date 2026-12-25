@@ -5,12 +5,20 @@
     "main_industry": "生技醫療與保健",
     "sub_industries": [
       "再生醫療",
-      "醫材"
+      "醫材",
+      "骨科醫材"
     ],
     "theme_tags": [
-      "愛膝康授權美國5,000萬美元"
+      "愛膝康授權美國5,000萬美元",
+      "愛膝康美國授權5,000萬美元",
+      "輕資產授權並保製造權"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-阿樂情報站",
+        "category_mentioned": "骨科醫材"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-今晚爆個股",
@@ -19,10 +27,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-24",
     "est_eps_2026": -0.6
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "阿樂情報站專訪：愛膝康RevoCart授權美商Zentia 5,000萬美元！輕資產攻美",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "博晟生醫(6733)12/23董事會通過將一次性自體軟骨修補產品「愛膝康(RevoCart)」美國開發與商業化權利授權予位於Mayo Clinic創新園區的Zentia RevoCart，對價5,000萬美元，並保有製造權；由Zentia負擔美國臨床、FDA申請及商業化費用，博晟以輕資產模式分享美國市場成長。此前7月取得完整IP，僅5個月即促成授權。",
+      "key_points": [
+        "授權金對價5,000萬美元，Zentia負擔美國臨床與FDA費用",
+        "保有製造權，輕資產切入美國骨科醫材市場"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

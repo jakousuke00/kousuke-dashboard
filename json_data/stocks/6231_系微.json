@@ -5,14 +5,22 @@
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
       "IC設計",
-      "BIOS與BMC韌體"
+      "BIOS與BMC韌體",
+      "韌體BIOS"
     ],
     "theme_tags": [
       "近5日上漲18.21%",
       "外資近5日買超180張",
-      "11月營收年增10.6%"
+      "11月營收年增10.6%",
+      "11月自結EPS 0.53元",
+      "前11月營收創同期高"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "自結獲利"
+      },
       {
         "date": "2026-12-16",
         "source": "萬寶產業報告-IC設計",
@@ -21,12 +29,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-16",
+    "as_of_date": "2026-12-24",
     "close_price": 217.5,
     "est_eps_2026": 7.5,
     "est_pe": 29.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "11月自結EPS 0.53元(-31%)，前11月營收16.57億(+11.1%)創新高",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "系微(6231)11月自結稅後純益2,413萬元(-31%)、EPS 0.53元；前11月營收16.57億元(+11.1%)創同期新高；12/24主動ETF續加碼+121張。",
+      "key_points": [
+        "11月EPS 0.53元，前11月營收創同期新高"
+      ]
+    },
     {
       "date": "2026-12-16",
       "source_file": "reports/12月份/萬寶產業報告-1216(萬寶晚報贈品).pdf",

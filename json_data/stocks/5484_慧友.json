@@ -5,12 +5,21 @@
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
       "安全監控",
-      "DVR安全監控"
+      "DVR安全監控",
+      "機器人"
     ],
     "theme_tags": [
-      "11月營收年減45.6%/月減40.9%"
+      "11月營收年減45.6%/月減40.9%",
+      "機器人題材",
+      "12/24漲停",
+      "累計營收+49%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "機器人"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶產業報告-安全監控",
@@ -19,12 +28,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
-    "close_price": 25.4,
+    "as_of_date": "2026-12-24",
+    "close_price": 27.75,
     "est_eps_2026": 1.4,
-    "est_pe": 18.1
+    "est_pe": 19.8
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "12/24漲停收27.75元，累計營收年增49%",
+      "close_price": 27.75,
+      "est_eps": 1.4,
+      "est_pe": 19.8,
+      "content": "慧友(5484)12/24漲停收27.75元(12月+9%)，累計營收年增49%；估2026 EPS 1.4元(P/E 19.8倍)。",
+      "key_points": [
+        "12/24漲停收27.75元，累計+49%"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶產業報告-1221(萬寶晚報贈品).pdf",

@@ -6,14 +6,22 @@
     "sub_industries": [
       "寬頻網通與衛星降頻器",
       "網通設備與終端",
-      "PQC強勢網通股"
+      "PQC強勢網通股",
+      "有線寬頻設備"
     ],
     "theme_tags": [
       "12/7反彈11.3%翻紅(+2.61%)收37.3元",
       "12/21漲停收34元",
-      "累計營收年增28.5%"
+      "累計營收年增28.5%",
+      "1.8GHz智慧放大器打入北美",
+      "DOCSIS 4.0升級"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶晚報-13檔強勢網通股彙整",
@@ -27,12 +35,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
-    "close_price": 34.0,
+    "as_of_date": "2026-12-24",
+    "close_price": 35.05,
     "est_eps_2026": 0.4,
-    "est_pe": 85.0
+    "est_pe": 88.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "1.8GHz智慧型放大器打入北美有線電視供應鏈",
+      "close_price": 35.05,
+      "est_eps": 0.4,
+      "est_pe": 88.0,
+      "content": "兆赫(2485)12/24跌7.76%收35.05元(量22,576張)。轉向高附加價值有線寬頻傳輸，1.8GHz智慧型放大器打入北美MSO供應鏈，隨DOCSIS 4.0升級延續數年。估EPS 0.4元(P/E 88倍)。",
+      "key_points": [
+        "1.8GHz放大器打入北美MSO，估EPS 0.4元"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶晚報-12_21.pdf",

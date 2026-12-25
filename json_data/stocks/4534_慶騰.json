@@ -1,0 +1,42 @@
+{
+  "stock_id": "4534",
+  "stock_name": "慶騰",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "機器人",
+      "精密機械與零組件"
+    ],
+    "theme_tags": [
+      "機器人題材",
+      "12/24漲停",
+      "12月飆49%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "機器人"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-24",
+    "close_price": 31.7,
+    "est_eps_2026": 0.1
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "12/24漲停收31.7元(12月+49%)，累計營收年增39%",
+      "close_price": 31.7,
+      "est_eps": 0.1,
+      "est_pe": null,
+      "content": "慶騰(4534)12/24漲停收31.7元(12月+49%)，前11月累計營收年增39%；近一週外資賣超450張。估2026 EPS 0.1元。",
+      "key_points": [
+        "12/24漲停收31.7元(12月+49%)"
+      ]
+    }
+  ]
+}

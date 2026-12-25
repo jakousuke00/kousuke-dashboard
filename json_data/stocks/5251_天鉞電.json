@@ -4,12 +4,20 @@
   "industry_profile": {
     "main_industry": "AI伺服器硬體、機構件與周邊",
     "sub_industries": [
-      "安全監控"
+      "安全監控",
+      "AIoT"
     ],
     "theme_tags": [
-      "11月營收年增6.1%"
+      "11月營收年增6.1%",
+      "代理感測器獲國防部青睞",
+      "明年營收估+10~15%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-24",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶產業報告-安全監控",
@@ -18,12 +26,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
+    "as_of_date": "2026-12-24",
     "close_price": 19.25,
     "est_eps_2026": 0.4,
-    "est_pe": 48.1
+    "est_pe": 45.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-24",
+      "source_file": "reports/12月份/萬寶晚報-12_24.pdf",
+      "title": "代理日本OPTEX感測器獲國防部青睞，明年營收拚增10~15%",
+      "close_price": null,
+      "est_eps": 0.4,
+      "est_pe": 45.0,
+      "content": "天鉞電(5251)代理日本OPTEX高精密感測器獲國防部與半導體大廠青睞，明年營收估增10-15%、毛利率守40%。估EPS 0.4元(P/E 45倍)。",
+      "key_points": [
+        "獲國防部與半導體大廠採用，估EPS 0.4元"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶產業報告-1221(萬寶晚報贈品).pdf",
