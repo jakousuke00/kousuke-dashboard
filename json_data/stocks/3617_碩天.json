@@ -11,14 +11,34 @@
       "資料中心PDU",
       "毛利率攀升",
       "UPS",
-      "強彈前20名"
+      "強彈前20名",
+      "前三季EPS 19.18元超去年全年",
+      "資料中心電源占37%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "UPS"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-10"
+    "as_of_date": "2026-12-28"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "前三季EPS 19.18元超去年全年，菲律賓新廠明年H1投產",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "碩天(3617)前三季EPS 19.18元已超越去年全年，資料中心電源占比升至37%，菲律賓新廠明年上半年投產。",
+      "key_points": [
+        "資料中心電源占37%，菲律賓新廠明年H1投產"
+      ]
+    },
     {
       "date": "2026-11-10",
       "source": "20強彈股",

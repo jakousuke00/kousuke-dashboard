@@ -4,14 +4,23 @@
   "industry_profile": {
     "main_industry": "生技醫療與保健",
     "sub_industries": [
-      "運動保健品牌與益生菌原料(興櫃)"
+      "運動保健品牌與益生菌原料(興櫃)",
+      "保健食品",
+      "興櫃"
     ],
     "theme_tags": [
       "11月營收3.37億年增271.5%",
       "併購國際運動保健品牌WGN發酵",
-      "明年結合保瑞CDMO與WGN全球通路"
+      "明年結合保瑞CDMO與WGN全球通路",
+      "原晨暉生技更名",
+      "前11月營收年增220%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃搶先爆"
+      },
       {
         "date": "2026-12-09",
         "source": "萬寶晚報-興櫃搶先爆",
@@ -20,9 +29,21 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-09"
+    "as_of_date": "2026-12-28"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "晨暉生技更名保瑞威德健康(保威)，前11月營收28.2億年增220%",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "保瑞集團旗下晨暉生技(1271)更名為保瑞威德健康(簡稱保威)，整合保瑞聯邦/望德斯國際/Weider Global Nutrition躍台灣前三大保健品廠，前11月營收28.2億(+220%)，搶攻逾100國通路。",
+      "key_points": [
+        "前11月營收28.2億(+220%)，躍台灣前三大保健品"
+      ]
+    },
     {
       "date": "2026-12-09",
       "source_file": "reports/12月份/萬寶晚報-12_09.pdf",

@@ -4,13 +4,22 @@
   "industry_profile": {
     "main_industry": "傳產製造、營建航運與利基消費",
     "sub_industries": [
-      "預拌混凝土"
+      "預拌混凝土",
+      "水泥",
+      "建材"
     ],
     "theme_tags": [
       "預拌混凝土與建材",
-      "潤泰集團"
+      "潤泰集團",
+      "水泥",
+      "11月營收年增25.4%第1"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-27",
+        "source": "萬寶產業報告-水泥",
+        "category_mentioned": "水泥"
+      },
       {
         "date": "2026-10-23",
         "source": "萬寶產業報告-1023",
@@ -19,12 +28,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-23",
-    "close_price": 21.25,
-    "est_eps_2026": 2.0,
-    "est_pe": 10.6
+    "as_of_date": "2026-12-27",
+    "close_price": 20.9,
+    "est_eps_2026": 2.1,
+    "est_pe": 10.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-27",
+      "source_file": "reports/12月份/萬寶產業報告-1227(萬寶晚報贈品).pdf",
+      "title": "11月營收年增25.4%表列第1，估EPS 2.1元(P/E 10.0倍)",
+      "close_price": 20.9,
+      "est_eps": 2.1,
+      "est_pe": 10.0,
+      "content": "潤泰材(8463)12/24收20.90元，近5日漲0.72%；11月營收年增25.4%居水泥表列第1，外資近5日微買29張。估EPS 2.1元(P/E 10.0倍)。",
+      "key_points": [
+        "11月營收年增25.4%表列第1",
+        "估EPS 2.1元(P/E 10.0倍)"
+      ]
+    },
     {
       "date": "2026-10-23",
       "source_file": "萬寶產業報告-1023(萬寶晚報贈品).pdf",

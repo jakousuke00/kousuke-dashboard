@@ -4,14 +4,23 @@
   "industry_profile": {
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
-      "半導體特化與先進封裝材料"
+      "半導體特化與先進封裝材料",
+      "塑化",
+      "電子級化學品"
     ],
     "theme_tags": [
       "電子級二氧化碳",
       "半導體特化",
-      "MEG轉盈"
+      "MEG轉盈",
+      "電子級CO2拚一線直供",
+      "前三季EPS 0.2元轉盈"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-09-23",
         "source": "reports/10月份/萬寶晚報0923-測試版.pdf",
@@ -20,9 +29,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-09-23"
+    "as_of_date": "2026-12-28",
+    "est_eps_2026": 0.5,
+    "est_pe": 28.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "電子級CO2明年初拚一線晶圓廠直供，電子化學品今年拚占7%",
+      "close_price": null,
+      "est_eps": 0.5,
+      "est_pe": 28.0,
+      "content": "東聯(1710)電子級CO2最快明年初獲一線晶圓廠認證直供，力拚年底電子化學品占比達7%；前11月營收247.15億(+19.89%)，前三季EPS 0.2元轉盈。估EPS 0.5元(P/E 28倍)。",
+      "key_points": [
+        "電子級CO2明年拚直供一線晶圓廠",
+        "前11月+19.89%、前三季EPS 0.2元"
+      ]
+    },
     {
       "date": "2026-09-23",
       "source_file": "reports/10月份/萬寶晚報0923-測試版.pdf",

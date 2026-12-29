@@ -1,0 +1,39 @@
+{
+  "stock_id": "7951",
+  "stock_name": "大易橙",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "廠務工程",
+      "興櫃"
+    ],
+    "theme_tags": [
+      "大咬台積電美/德/台電力訂單",
+      "明年拚賺5股本"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃搶先爆"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-29"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "大咬台積電全球擴廠電力訂單(含亞利桑那/德國ESMC)，明年拚賺5股本",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "興櫃大易橙(7951)承接台積電中科/竹科寶山/高雄電力工程，取得亞利桑那直接承攬資格並斥905萬美元購工業設施，透過德國子公司拿下ESMC電力設備安裝訂單；另握美光/世界先進/恩智浦合資廠工程，明年挑戰賺5個股本。",
+      "key_points": [
+        "手握台積電台/美/德電力訂單，明年挑戰賺5股本"
+      ]
+    }
+  ]
+}

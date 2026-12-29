@@ -1,0 +1,41 @@
+{
+  "stock_id": "3543",
+  "stock_name": "州巧",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "伺服器機櫃",
+      "機殼相關"
+    ],
+    "theme_tags": [
+      "美超微大訊入股24.66%",
+      "明年AI機櫃拚倍增"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-28",
+    "est_eps_2026": -1.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "大訊入股24.66%強強結合！越南二廠完工、明年AI機櫃拚倍增",
+      "close_price": null,
+      "est_eps": -1.0,
+      "est_pe": null,
+      "content": "州巧(3543)獲美超微集團大訊8月入股24.66%，越南二廠已完工總月產能達6,000櫃以上；前三季AI機櫃營收1.6億(去年不到1億)，明年保守估增50%以上、挑戰倍增。估EPS -1元。",
+      "key_points": [
+        "大訊入股24.66%，總產能逾6,000櫃/月",
+        "明年AI機櫃保守+50%、挑戰倍增"
+      ]
+    }
+  ]
+}

@@ -7,9 +7,15 @@
       "水泥"
     ],
     "theme_tags": [
-      "水泥廠"
+      "水泥廠",
+      "水泥"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-27",
+        "source": "萬寶產業報告-水泥",
+        "category_mentioned": "水泥"
+      },
       {
         "date": "2026-10-23",
         "source": "萬寶產業報告-1023",
@@ -18,12 +24,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-23",
-    "close_price": 10.95,
-    "est_eps_2026": 0.5,
-    "est_pe": 21.9
+    "as_of_date": "2026-12-27",
+    "close_price": 10.45,
+    "est_eps_2026": 0.2,
+    "est_pe": 52.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-27",
+      "source_file": "reports/12月份/萬寶產業報告-1227(萬寶晚報贈品).pdf",
+      "title": "11月營收年增0.5%，今年累計年減15.5%",
+      "close_price": 10.45,
+      "est_eps": 0.2,
+      "est_pe": 52.2,
+      "content": "幸福(1108)12/24收10.45元，近5日漲2.96%；11月營收年增0.5%、累計年減15.5%。估EPS 0.2元(P/E 52.2倍)。",
+      "key_points": [
+        "今年累計年減15.5%，估EPS 0.2元"
+      ]
+    },
     {
       "date": "2026-10-23",
       "source_file": "萬寶產業報告-1023(萬寶晚報贈品).pdf",

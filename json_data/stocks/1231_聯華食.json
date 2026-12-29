@@ -4,12 +4,20 @@
   "industry_profile": {
     "main_industry": "傳產製造、營建航運與利基消費",
     "sub_industries": [
-      "綜合食品"
+      "綜合食品",
+      "食品"
     ],
     "theme_tags": [
-      "鮮食與休閒食品"
+      "鮮食與休閒食品",
+      "食品",
+      "觀音新廠2027Q1投產"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶產業報告-食品",
+        "category_mentioned": "綜合食品"
+      },
       {
         "date": "2026-11-22",
         "source": "萬寶產業報告-食品",
@@ -18,11 +26,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-22",
-    "close_price": 67.0,
-    "est_eps_2026": 4.5
+    "as_of_date": "2026-12-28",
+    "close_price": 72.3,
+    "est_eps_2026": 4.5,
+    "est_pe": 16.1
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶產業報告-1228(萬寶晚報贈品).pdf",
+      "title": "估全年獲利優於去年，觀音新廠明年Q1投產",
+      "close_price": 72.3,
+      "est_eps": 4.5,
+      "est_pe": 16.1,
+      "content": "聯華食(1231)12/28收72.30元，近5日漲3.29%；11月營收年增4.0%、累計+2.7%。12/22法說估全年獲利優於去年，觀音新廠2027Q1投產。萬寶估2026 EPS 4.5元(P/E 16.1倍)。",
+      "key_points": [
+        "觀音新廠2027Q1投產",
+        "估EPS 4.5元(P/E 16.1倍)"
+      ]
+    },
     {
       "date": "2026-11-22",
       "source_file": "reports/11月份/萬寶產業報告-1122(萬寶晚報贈品).pdf",

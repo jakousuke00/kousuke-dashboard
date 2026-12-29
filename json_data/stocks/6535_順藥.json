@@ -5,15 +5,24 @@
     "main_industry": "生技醫療與保健",
     "sub_industries": [
       "新藥開發",
-      "生技醫療"
+      "生技醫療",
+      "新藥研發",
+      "中風新藥"
     ],
     "theme_tags": [
       "中風新藥",
       "CAR-T",
       "生技避風港",
-      "12月漲22%"
+      "12月漲22%",
+      "LT3001獲國家新創獎",
+      "中國2/3期臨床啟動收案"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-精選圖表",
@@ -22,11 +31,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-29",
     "close_price": 85.9,
     "est_eps_2026": -2.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "中風新藥LT3001獲國家新創獎，中國二/三期無縫橋接啟動收案",
+      "close_price": null,
+      "est_eps": -2.5,
+      "est_pe": null,
+      "content": "順藥(6535)缺血性腦中風新藥LT3001將用藥窗延至24小時，攜上海醫藥啟動中國2/3期收案(二期預計300人)，明年啟動器械取栓併用臨床搶攻10億美元市場。估EPS -2.5元。",
+      "key_points": [
+        "中國2/3期啟動收案，明年啟動取栓併用臨床"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

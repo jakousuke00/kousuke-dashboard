@@ -1,0 +1,43 @@
+{
+  "stock_id": "3051",
+  "stock_name": "力特",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "偏光片",
+      "車載/AR"
+    ],
+    "theme_tags": [
+      "退出電視轉攻利基型",
+      "明年出售閒置廠房"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-28",
+    "close_price": 25.85,
+    "est_eps_2026": 2.0,
+    "est_pe": 13.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "退出電視與IT轉攻車載/AR/VR偏光片，明年出售閒置廠房",
+      "close_price": 25.85,
+      "est_eps": 2.0,
+      "est_pe": 13.0,
+      "content": "力特(3051)前11月營收17.18億、毛利率升至35.36%、營業利益年增40%、前三季EPS 1.53元；全面退出TV/IT轉攻車載與AR/VR(廣達/亞光/宏達電已量產)，轉投資智必立明年初IPO。收25.85元(-4.79%)，估EPS 2元。",
+      "key_points": [
+        "毛利率35.36%、前三季EPS 1.53元",
+        "明年招標出售閒置廠房、估EPS 2元"
+      ]
+    }
+  ]
+}

@@ -6,14 +6,21 @@
     "sub_industries": [
       "不斷電系統(UPS)",
       "800VDC電源",
-      "UPS不斷電系統"
+      "UPS不斷電系統",
+      "800V HVDC"
     ],
     "theme_tags": [
       "800VDC電源送樣",
       "前三季EPS 12.58元",
-      "萬寶下修2026估EPS至27元"
+      "萬寶下修2026估EPS至27元",
+      "800V HVDC明年H2出貨"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "UPS"
+      },
       {
         "date": "2026-11-20",
         "source": "萬寶晚報-EPS預估調整",
@@ -27,11 +34,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-20",
+    "as_of_date": "2026-12-28",
     "est_eps_2026": 27.0,
     "est_pe": 32
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "前三季EPS 12.58元，明年Online UPS估增10~15%、800V HVDC將出貨",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "旭隼(6409)前三季EPS 12.58元，看好國際大廠擴大委外，明年Online UPS估年增10-15%，800V高壓直流電源最快2027H2出貨。",
+      "key_points": [
+        "明年Online UPS估+10~15%，800V HVDC最快H2出貨"
+      ]
+    },
     {
       "date": "2026-11-20",
       "source_file": "reports/11月份/萬寶晚報-11_20.pdf",

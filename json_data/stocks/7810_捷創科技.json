@@ -1,0 +1,37 @@
+{
+  "stock_id": "7810",
+  "stock_name": "捷創科技",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "半導體設備維修"
+    ],
+    "theme_tags": [
+      "獲南茂斥資2.278億私募入股"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-29"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "獲南茂參與私募斥2.278億取得7.74%股權，強化設備服務合作",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "半導體設備技術服務廠捷創科技(7810)獲南茂(8150)斥資2.278億元參與私募現增取得7.74%股權，簽署長期服務合約支援記憶體與混合訊號/光通訊測試機台維修。",
+      "key_points": [
+        "獲南茂2.278億私募入股7.74%"
+      ]
+    }
+  ]
+}

@@ -23,9 +23,15 @@
       "12/23漲停",
       "12月飆89%",
       "停北加州廠年省1,500萬美元",
-      "12.5億售竹南廠"
+      "12.5億售竹南廠",
+      "12/28跌停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "華山論劍"
+      },
       {
         "date": "2026-12-24",
         "source": "萬寶晚報-今晚爆個股",
@@ -54,11 +60,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-24",
+    "as_of_date": "2026-12-28",
     "close_price": 19.05,
     "est_eps_2026": -4.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "上週三漲停、12/28急殺跌停，生技個股震盪劇烈",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "北極星藥業-KY(6550)上週三公告售廠後漲停，12/28急轉跌停，顯示非AI資金輪動快、短線籌碼劇烈。",
+      "key_points": [
+        "幾天內由漲停變跌停"
+      ]
+    },
     {
       "date": "2026-12-24",
       "source_file": "reports/12月份/萬寶晚報-12_24.pdf",

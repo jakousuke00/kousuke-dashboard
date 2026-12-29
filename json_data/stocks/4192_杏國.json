@@ -1,0 +1,39 @@
+{
+  "stock_id": "4192",
+  "stock_name": "杏國",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "外泌體",
+      "保健食品"
+    ],
+    "theme_tags": [
+      "魚源胞外囊泡商業化"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-28",
+    "est_eps_2026": -1.4
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "轉型雙軌商業化，魚源胞外囊泡FECV-01獲INCI國際原料名稱",
+      "close_price": null,
+      "est_eps": -1.4,
+      "est_pe": null,
+      "content": "杏國(4192)加速轉型，以原料與成品雙軌推動魚源胞外囊泡FECV-01商業化(已獲國際化粧品原料名稱)，並擴大保健食品銷售。估EPS -1.4元。",
+      "key_points": [
+        "魚源胞外囊泡原料與成品雙軌商業化"
+      ]
+    }
+  ]
+}

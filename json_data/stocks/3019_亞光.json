@@ -11,7 +11,8 @@
       "機器人概念股(機器視覺)",
       "車載與機器人光學鏡頭",
       "光學鏡頭與車載鏡頭",
-      "CPO玻璃模造與Metalens"
+      "CPO玻璃模造與Metalens",
+      "車載鏡頭"
     ],
     "theme_tags": [
       "Q3獲利同期新高",
@@ -24,9 +25,16 @@
       "估2026 EPS 7.2元(P/E 17倍)",
       "明年數位相機目標500萬台(今年416萬)",
       "今年車載鏡頭1,055萬顆(+36%)",
-      "CPO與Metalens送樣中"
+      "CPO與Metalens送樣中",
+      "歐盟支持特斯拉FSD",
+      "今年車載鏡頭估1,055萬顆(+36%)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "電動車"
+      },
       {
         "date": "2026-12-14",
         "source": "萬寶晚報-今晚爆個股",
@@ -45,12 +53,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-14",
+    "as_of_date": "2026-12-28",
     "close_price": 109.5,
     "est_eps_2026": 8.8,
     "est_pe": 12.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "受惠歐盟支持特斯拉FSD，今年車載鏡頭出貨估1,055萬顆(+36%)",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "歐盟會員國表決支持特斯拉FSD(歐洲前11月登記31.2萬輛+53.3%)；亞光(3019)今年車載鏡頭出貨估達1,055萬顆、年增36%。",
+      "key_points": [
+        "車載鏡頭出貨估1,055萬顆(+36%)"
+      ]
+    },
     {
       "date": "2026-12-14",
       "source_file": "reports/12月份/萬寶晚報-12_14.pdf",

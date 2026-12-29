@@ -1,0 +1,39 @@
+{
+  "stock_id": "6549",
+  "stock_name": "景凱",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "新藥研發",
+      "興櫃"
+    ],
+    "theme_tags": [
+      "獲Attune無償配股至146.8萬股",
+      "JKB-122 FDA快速通道"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃搶先爆"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-29"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "獲Attune Biotech無償配股71.8萬股，持股增至146.8萬股",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "景凱(6549)授權夥伴Attune Biotech推進JKB-122臨床(獲FDA快速通道)，近日再無償配發718,445股，總持股增至1,468,445股(參考價值約146.84萬美元)。",
+      "key_points": [
+        "持股增至146.8萬股(約146.84萬美元)"
+      ]
+    }
+  ]
+}

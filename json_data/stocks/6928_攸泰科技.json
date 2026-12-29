@@ -7,16 +7,25 @@
       "強固移動電腦",
       "無人機地面控制器",
       "IPC工業電腦",
-      "海事衛星與無人機"
+      "海事衛星與無人機",
+      "強固型電腦",
+      "低軌衛星"
     ],
     "theme_tags": [
       "簽美AeroVironment MOU",
       "手持GCS出貨歐美",
       "低軌衛星",
       "大眾控持股44%背書",
-      "12/15逆勢漲1.4元"
+      "12/15逆勢漲1.4元",
+      "Q4回溫",
+      "明年搶攻無人載具與衛星"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-15",
         "source": "萬寶晚報-華山論劍",
@@ -30,12 +39,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-15",
+    "as_of_date": "2026-12-28",
     "close_price": 76.0,
-    "est_eps_2026": 3.8,
+    "est_eps_2026": -1.3,
     "est_pe": 20.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "Q4營運明顯回溫，明年搶攻無人載具與衛星應用",
+      "close_price": null,
+      "est_eps": -1.3,
+      "est_pe": null,
+      "content": "攸泰科技(6928)海事業務回溫與E3 Display效益顯現，Q4業績回溫；明年搶攻無人載具與衛星應用，已對長交期零件策略性備料。估EPS -1.3元。",
+      "key_points": [
+        "Q4回溫，明年搶攻無人載具與衛星"
+      ]
+    },
     {
       "date": "2026-12-15",
       "source_file": "reports/12月份/萬寶晚報-12_15.pdf",

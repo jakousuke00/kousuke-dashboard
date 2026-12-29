@@ -12,7 +12,8 @@
       "RISC-V處理器矽智財",
       "PQC後量子密碼安全處理器",
       "PQC後量子密碼",
-      "IP/晶片設計"
+      "IP/晶片設計",
+      "RISC-V矽智財"
     ],
     "theme_tags": [
       "RISC-V",
@@ -29,9 +30,16 @@
       "RISC-V與PQC晶片布局",
       "12/16強鎖漲停(6檔IP漲停之一)",
       "打入虹光多功能印表機ASIC",
-      "營收年增32.6%"
+      "營收年增32.6%",
+      "OpenAI啟動Voyager計畫",
+      "AI設計RISC-V受惠"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-22",
         "source": "萬寶晚報-今晚爆個股",
@@ -70,11 +78,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-22",
+    "as_of_date": "2026-12-28",
     "close_price": 248.5,
     "est_eps_2026": -6.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "OpenAI以GPT-Ada從零設計RISC-V晶片，法人看好授權商機",
+      "close_price": null,
+      "est_eps": -6.0,
+      "est_pe": null,
+      "content": "OpenAI啟動Voyager計畫，GPT-Ada可從零設計RISC-V核心並順利開機(九成達標)，法人看好主攻RISC-V的晶心科(6533)受惠雲端大廠投入帶來的技術授權與分潤商機；惟留意標準設計降價壓力。估EPS -6元，累計營收+32.60%。",
+      "key_points": [
+        "OpenAI GPT-Ada AI設計RISC-V，利多授權商機"
+      ]
+    },
     {
       "date": "2026-12-22",
       "source_file": "reports/12月份/萬寶晚報-12_22.pdf",

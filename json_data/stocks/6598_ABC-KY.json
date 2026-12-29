@@ -1,0 +1,40 @@
+{
+  "stock_id": "6598",
+  "stock_name": "ABC-KY",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "分子診斷",
+      "醫材"
+    ],
+    "theme_tags": [
+      "整合式磁珠裝置獲美專利"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-28",
+    "est_eps_2026": 0.1,
+    "est_pe": 242.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "整合式磁珠檢測裝置獲美國發明專利，搶攻大型檢測實驗室",
+      "close_price": null,
+      "est_eps": 0.1,
+      "est_pe": 242.0,
+      "content": "瑞磁ABC-KY(6598)繼與HealthTrackRx簽約後，整合式磁珠檢測裝置獲美國發明專利，降低數位生物條碼損耗，搶攻美國醫療體系。估EPS 0.1元。",
+      "key_points": [
+        "獲美國發明專利，搶攻大型實驗室"
+      ]
+    }
+  ]
+}

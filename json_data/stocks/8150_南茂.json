@@ -5,16 +5,23 @@
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
       "記憶體封測",
-      "晶圓代工與ASIC"
+      "晶圓代工與ASIC",
+      "封測"
     ],
     "theme_tags": [
       "記憶體封測漲價",
       "轉單效應",
       "DDR4",
       "DDR5",
-      "高階測試"
+      "高階測試",
+      "斥資2.278億入股捷創科技7.74%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-05-27",
         "source": "reports/10月份/萬寶IA倚天日報-0527.pdf",
@@ -23,9 +30,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-10"
+    "as_of_date": "2026-12-29",
+    "close_price": 62.0,
+    "est_eps_2026": 6.0,
+    "est_pe": 10.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "大漲6.53%收62元！斥2.278億入股捷創科技7.74%",
+      "close_price": 62.0,
+      "est_eps": 6.0,
+      "est_pe": 10.0,
+      "content": "南茂(8150)斥資2.278億參與捷創科技(7810)私募取得7.74%股權，鎖定設備維修優先支援權以紓解工程人力缺口、提升稼動率。收62元(+6.53%)，估EPS 6元(P/E 10倍)。",
+      "key_points": [
+        "入股捷創科技7.74%，估EPS 6元(P/E 10倍)"
+      ]
+    },
     {
       "date": "2026-11-10",
       "source": "今晚爆個股",

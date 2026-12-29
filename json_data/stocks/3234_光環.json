@@ -8,16 +8,25 @@
       "CPO/NPO雷射光源",
       "CW Laser代工",
       "QKD量子金鑰",
-      "雷射光源"
+      "雷射光源",
+      "光通訊",
+      "VCSEL/CW雷射"
     ],
     "theme_tags": [
       "12/9股價拉回",
       "規劃投入11億元擴產自動化布局CPO/NPO",
       "70mW/100mW已量產、400mW預計2027量產",
       "11月營收+146.48%",
-      "QKD雷射光源受惠"
+      "QKD雷射光源受惠",
+      "1060nm VCSEL完成開發",
+      "明年拚轉盈"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶晚報-今晚產業新聞",
@@ -36,12 +45,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
-    "close_price": 125.0,
+    "as_of_date": "2026-12-28",
+    "close_price": 107.5,
     "est_eps_2026": 0.1,
-    "est_pe": 1250.0
+    "est_pe": 1075.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "1060nm VCSEL完成開發鎖定NPO/CPO，明年拚轉虧為盈",
+      "close_price": 107.5,
+      "est_eps": 0.1,
+      "est_pe": 1075.0,
+      "content": "光環(3234)1060nm VCSEL 56G已完成開發，100G明年Q1送樣、400mW高功率明年初推出；InP平台CW雷射代工已量產70mW/100mW，明年產能大幅擴增拚轉盈。收107.5元(-1.83%)，估EPS 0.1元。",
+      "key_points": [
+        "1060nm VCSEL 100G明年Q1送樣",
+        "明年CW雷射代工擴產拚轉盈"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶晚報-12_21.pdf",

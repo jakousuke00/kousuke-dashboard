@@ -9,7 +9,8 @@
       "相機模組與機器視覺",
       "機器人概念股(機器視覺)",
       "3D雙目視覺與無人機/後量子資安",
-      "機器人"
+      "機器人",
+      "車載鏡頭"
     ],
     "theme_tags": [
       "豐田機器人",
@@ -22,9 +23,22 @@
       "入股誠雲科技32%跨足後量子資安",
       "機器人概念",
       "12月漲39%",
-      "前11月營收+35%"
+      "前11月營收+35%",
+      "盤中由黑翻紅",
+      "獲日系機器人視覺訂單Q1出貨",
+      "與Agility Robotics合作"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "盤中由黑翻紅"
+      },
       {
         "date": "2026-12-22",
         "source": "萬寶晚報-精選圖表",
@@ -43,12 +57,36 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-22",
-    "close_price": 64.0,
+    "as_of_date": "2026-12-29",
+    "close_price": 64.3,
     "est_eps_2026": 3.6,
-    "est_pe": 17.8
+    "est_pe": 18.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "機器人視覺獲日系訂單Q1出貨，攜Agility Robotics攻人形機器人",
+      "close_price": 64.3,
+      "est_eps": 3.6,
+      "est_pe": 18.0,
+      "content": "佳能(2374)與日本TIER IV合作車載鏡頭已獲採用；機器人視覺獲日系訂單預計2027Q1出貨，並與Agility Robotics開發人形機器人視覺模組。前11月營收117.95億(+34.63%)已超去年全年；無人機模組通過AS9100。收64.3元(+0.78%)，估EPS 3.6元(P/E 18倍)。",
+      "key_points": [
+        "機器人視覺2027Q1出貨，前11月+34.63%超去年全年"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "盤中由黑翻紅(12月+39%)，估EPS 3.6元",
+      "close_price": null,
+      "est_eps": 3.6,
+      "est_pe": null,
+      "content": "佳能(2374)12/28盤中由黑翻紅(12月+39%)，12月外資賣5,226張，估EPS 3.6元。",
+      "key_points": [
+        "12月+39%，估EPS 3.6元"
+      ]
+    },
     {
       "date": "2026-12-22",
       "source_file": "reports/12月份/萬寶晚報-12_22.pdf",

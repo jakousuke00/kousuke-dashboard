@@ -18,9 +18,16 @@
       "12/10漲停收67.4元",
       "累計營收年增31.8%/前三季EPS 1.39元",
       "12/18連兩日漲停收74.3元",
-      "累計營收+31.8%"
+      "累計營收+31.8%",
+      "12/28漲停",
+      "12月漲32%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "盤中由黑翻紅"
+      },
       {
         "date": "2026-12-18",
         "source": "萬寶晚報-18檔IPC工業電腦與機器人表",
@@ -39,12 +46,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-18",
+    "as_of_date": "2026-12-28",
     "close_price": 74.3,
     "est_eps_2026": 1.9,
     "est_pe": 39.1
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "12/28盤中由黑翻紅漲停(12月+32%)，估EPS 1.9元",
+      "close_price": null,
+      "est_eps": 1.9,
+      "est_pe": null,
+      "content": "羅昇(8374)12/28漲停(12月+32%)，估2026 EPS 1.9元。",
+      "key_points": [
+        "12/28漲停，12月+32%"
+      ]
+    },
     {
       "date": "2026-12-18",
       "source_file": "reports/12月份/萬寶晚報-12_18.pdf",

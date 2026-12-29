@@ -34,9 +34,15 @@
       "封存六條產線轉向追求獲利",
       "估2026 EPS 0.2元(P/E 86倍)",
       "11月稅前8.81億",
-      "前11月轉盈年增214%"
+      "前11月轉盈年增214%",
+      "中龍1月H型鋼漲800元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "鋼鐵"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-今晚爆個股",
@@ -80,12 +86,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-28",
     "close_price": 17.35,
     "est_eps_2026": 0.2,
     "est_pe": 87.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "子公司中龍1月H型鋼盤價漲800元/噸，波段累計漲7,300元",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "AI與半導體建廠帶動前三季H型鋼需求年增7%，中鋼(2002)子公司中龍1月H型鋼每噸大漲800元，波段累計漲7,300元。",
+      "key_points": [
+        "中龍1月H型鋼每噸漲800元(波段+7,300元)"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

@@ -7,14 +7,22 @@
       "主機板與迷你電腦",
       "邊緣AI與無人載具",
       "主機板與Edge AI工作站",
-      "無人載具自主飛行解決方案"
+      "無人載具自主飛行解決方案",
+      "Edge AI無人機",
+      "NB/PC"
     ],
     "theme_tags": [
       "轉攻地端AI與無人載具",
       "攜國際平台大廠開發AI工作站",
-      "離線AI無人載具2027年量產"
+      "離線AI無人載具2027年量產",
+      "攜新樂飛推AI機載電腦"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-11-26",
         "source": "萬寶晚報-今晚爆個股",
@@ -23,11 +31,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-26",
+    "as_of_date": "2026-12-29",
     "est_eps_2026": 0.7,
-    "est_pe": 20.0
+    "est_pe": 21.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "攜新樂飛推AI機載電腦UANT690，布局Edge AI商用無人機",
+      "close_price": null,
+      "est_eps": 0.7,
+      "est_pe": 21.0,
+      "content": "精英(2331)推無人載具專用AI機載電腦UANT690(6.4 TOPS、功耗6.5W)，攜新樂飛無人機推動視覺避障/辨識POC。估EPS 0.7元(P/E 21倍)。",
+      "key_points": [
+        "推UANT690布局商用無人機Edge AI"
+      ]
+    },
     {
       "date": "2026-11-26",
       "source_file": "reports/11月份/萬寶晚報-11_26.pdf",

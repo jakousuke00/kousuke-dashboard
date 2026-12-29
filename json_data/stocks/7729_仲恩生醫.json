@@ -1,0 +1,41 @@
+{
+  "stock_id": "7729",
+  "stock_name": "仲恩生醫",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "再生醫療",
+      "異體幹細胞新藥"
+    ],
+    "theme_tags": [
+      "1/12掛牌上市",
+      "12/30公開申購",
+      "Stemchymal日本試量產"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-阿樂情報站",
+        "category_mentioned": "新股掛牌"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-29"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "12/30公開申購(1/12上市)，2027取證、臨床、全球授權三箭齊發",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "仲恩生醫(7729)競拍6,337張(低標130元)，12/30-1/4公開申購，預計2027/1/12上市。核心異體脂肪間質幹細胞新藥Stemchymal已完成日韓授權並於日本展開試量產(攜手Kohjin Bio/Cyto-Facto/Terumo)，部分專利效期至2037年，2027年邁向商業化關鍵轉折年。",
+      "key_points": [
+        "12/30公開申購、2027/1/12掛牌上市",
+        "Stemchymal已完成日韓授權並於日本試量產"
+      ]
+    }
+  ]
+}

@@ -4,14 +4,23 @@
   "industry_profile": {
     "main_industry": "傳產製造、營建航運與利基消費",
     "sub_industries": [
-      "預拌混凝土"
+      "預拌混凝土",
+      "水泥"
     ],
     "theme_tags": [
       "營造與資產",
       "低本益比",
-      "累計營收居冠"
+      "累計營收居冠",
+      "水泥",
+      "今年漲27.8%表列第1",
+      "估P/E 5.3倍"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-27",
+        "source": "萬寶產業報告-水泥",
+        "category_mentioned": "預拌混凝土"
+      },
       {
         "date": "2026-10-23",
         "source": "萬寶產業報告-1023",
@@ -20,12 +29,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-23",
-    "close_price": 49.4,
+    "as_of_date": "2026-12-27",
+    "close_price": 42.35,
     "est_eps_2026": 8.0,
-    "est_pe": 6.2
+    "est_pe": 5.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-27",
+      "source_file": "reports/12月份/萬寶產業報告-1227(萬寶晚報贈品).pdf",
+      "title": "今年漲27.8%/累計營收+18.7%雙冠！估EPS 8.0元(P/E 5.3倍)",
+      "close_price": 42.35,
+      "est_eps": 8.0,
+      "est_pe": 5.3,
+      "content": "建國(5515)12/24收42.35元，近5日漲1.80%、今年上漲27.8%居表列第1；11月營收年增18.0%、今年累計年增18.7%居首。萬寶估2026 EPS 8.0元(P/E 5.3倍)。",
+      "key_points": [
+        "今年漲27.8%、累計營收+18.7%雙居冠",
+        "估EPS 8.0元(P/E 5.3倍)"
+      ]
+    },
     {
       "date": "2026-10-23",
       "source_file": "萬寶產業報告-1023(萬寶晚報贈品).pdf",

@@ -1,0 +1,40 @@
+{
+  "stock_id": "9919",
+  "stock_name": "康那香",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "防疫",
+      "口罩不織布"
+    ],
+    "theme_tags": [
+      "歐洲代工訂單落地",
+      "MERS防疫題材"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-28",
+    "est_eps_2026": -2.4
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "歐洲代工訂單Q4落地，力拚明年扭轉營運",
+      "close_price": null,
+      "est_eps": -2.4,
+      "est_pe": null,
+      "content": "康那香(9919)前三季EPS -1.89元；Q4歐洲代工訂單落地進行生產準備，明年整合基地調整產線。另有新疆再現MERS病例帶動防疫題材。估EPS -2.4元。",
+      "key_points": [
+        "歐洲代工訂單落地、MERS防疫題材"
+      ]
+    }
+  ]
+}

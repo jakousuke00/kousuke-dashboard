@@ -5,16 +5,24 @@
     "main_industry": "觀光餐飲與航運旅遊",
     "sub_industries": [
       "多品牌集團與宴會型業者",
-      "連鎖餐飲"
+      "連鎖餐飲",
+      "食品"
     ],
     "theme_tags": [
       "連鎖餐飲龍頭",
       "高殖利率",
       "尾牙聚餐",
       "10月營收創同期新高",
-      "殖利率7.39%最高"
+      "殖利率7.39%最高",
+      "食品",
+      "連鎖餐飲"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶產業報告-食品",
+        "category_mentioned": "連鎖餐飲"
+      },
       {
         "date": "2026-11-22",
         "source": "萬寶產業報告-食品",
@@ -28,12 +36,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-22",
-    "close_price": 218.0,
+    "as_of_date": "2026-12-28",
+    "close_price": 222.0,
     "est_eps_2026": 19.0,
-    "est_pe": 11.3
+    "est_pe": 11.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶產業報告-1228(萬寶晚報贈品).pdf",
+      "title": "11月營收年增6.1%，估EPS 19.0元(P/E 11.7倍)",
+      "close_price": 222.0,
+      "est_eps": 19.0,
+      "est_pe": 11.7,
+      "content": "王品(2727)12/28收222.00元，近5日跌1.11%；11月營收年增6.1%，近5日外資賣超216張。估EPS 19.0元(P/E 11.7倍)。",
+      "key_points": [
+        "11月營收+6.1%，估EPS 19.0元(P/E 11.7倍)"
+      ]
+    },
     {
       "date": "2026-11-22",
       "source_file": "reports/11月份/萬寶產業報告-1122(萬寶晚報贈品).pdf",

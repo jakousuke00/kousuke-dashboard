@@ -5,14 +5,23 @@
     "main_industry": "生技醫療與保健",
     "sub_industries": [
       "核醫藥物",
-      "阿茲海默檢測與PIC/S GMP廠"
+      "阿茲海默檢測與PIC/S GMP廠",
+      "核醫藥",
+      "新股掛牌"
     ],
     "theme_tags": [
       "12月底上櫃",
       "阿茲海默檢測藥",
-      "國內首家具雙廠"
+      "國內首家具雙廠",
+      "12/29掛牌上櫃",
+      "逾15億建苗栗核醫新廠"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "新股掛牌"
+      },
       {
         "date": "2026-10-30",
         "source": "萬寶晚報-10_30",
@@ -21,10 +30,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-30",
+    "as_of_date": "2026-12-28",
     "close_price": 58.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "核醫藥廠12/29上櫃，前三季淨利+197%、砸15億建竹南新廠",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "核醫藥廠吉晟生12/29上櫃，前三季營收1.96億(+30%)、淨利3,384萬(+197%)、EPS 0.59元超去年全年；砸逾15億於苗栗竹南興建第三座核醫藥廠引進30MeV迴旋加速器。",
+      "key_points": [
+        "12/29上櫃，前三季淨利+197%、砸15億建新廠"
+      ]
+    },
     {
       "date": "2026-10-30",
       "source_file": "萬寶晚報-10_30.pdf",

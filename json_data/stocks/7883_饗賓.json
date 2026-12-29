@@ -1,0 +1,39 @@
+{
+  "stock_id": "7883",
+  "stock_name": "饗賓",
+  "industry_profile": {
+    "main_industry": "觀光餐飲與航運旅遊",
+    "sub_industries": [
+      "連鎖餐飲",
+      "新股掛牌"
+    ],
+    "theme_tags": [
+      "公開申購凍資137億",
+      "中籤率1.83%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "新股掛牌"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-28"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "上市公開申購凍資137億(中籤率1.83%)！前三季EPS 12.35元",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "饗賓上市公開申購吸引72,763件(超額54.63倍)，凍資137億、中籤率1.83%；前11月營收逾127億(+20.35%)、前三季EPS 12.35元已超去年全年，旗下12品牌106家店明年擬新開逾20家。",
+      "key_points": [
+        "申購凍資137億、前三季EPS 12.35元"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "stock_id": "6558",
+  "stock_name": "興能高",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "無線充電及電池",
+      "無人機非中電芯"
+    ],
+    "theme_tags": [
+      "無人載具占比衝65%",
+      "明年3月量產非中電芯",
+      "12/29飆9.82%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-29",
+    "est_eps_2026": -1.6
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "無人機占比將衝65%，明年3月量產非中電芯、BBU獲電信驗證",
+      "close_price": null,
+      "est_eps": -1.6,
+      "est_pe": null,
+      "content": "興能高(6558)指2-3年內無人載具占比將增至65%，攜長利科技台南廠明年3月量產非中電芯(第一階段月產5萬顆)，BBU已通過數家電信POC。12/29大漲9.82%，估EPS -1.6元。",
+      "key_points": [
+        "明年3月量產非中電芯，BBU通過電信POC"
+      ]
+    }
+  ]
+}

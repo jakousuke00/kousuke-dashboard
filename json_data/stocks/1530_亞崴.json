@@ -1,0 +1,38 @@
+{
+  "stock_id": "1530",
+  "stock_name": "亞崴",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "工具機"
+    ],
+    "theme_tags": [
+      "在手訂單增至18億",
+      "能見度至2027Q2"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "工具機"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-29"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶晚報-12_29.pdf",
+      "title": "在手訂單增至18億元(B/B>1)，能見度看到明年Q2",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "亞崴(1530)法說看好航太/半導體/自動化加工需求，訂單出貨比(B/B)大於1，在手訂單增至18億元、能見度達2027Q2。",
+      "key_points": [
+        "在手18億、B/B>1，能見度至2027Q2"
+      ]
+    }
+  ]
+}

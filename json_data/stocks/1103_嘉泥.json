@@ -7,9 +7,16 @@
       "水泥"
     ],
     "theme_tags": [
-      "水泥與旅宿資產"
+      "水泥與旅宿資產",
+      "水泥",
+      "近5日漲5.56%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-27",
+        "source": "萬寶產業報告-水泥",
+        "category_mentioned": "水泥"
+      },
       {
         "date": "2026-10-23",
         "source": "萬寶產業報告-1023",
@@ -18,12 +25,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-10-23",
-    "close_price": 13.6,
-    "est_eps_2026": 0.4,
-    "est_pe": 34.0
+    "as_of_date": "2026-12-27",
+    "close_price": 12.35,
+    "est_eps_2026": 1.0,
+    "est_pe": 12.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-27",
+      "source_file": "reports/12月份/萬寶產業報告-1227(萬寶晚報贈品).pdf",
+      "title": "近5日漲5.56%，11月營收年減9.8%、估EPS 1.0元",
+      "close_price": 12.35,
+      "est_eps": 1.0,
+      "est_pe": 12.4,
+      "content": "嘉泥(1103)12/24收12.35元，近5日漲5.56%；11月營收年減9.8%，近5日外資賣超1,733張。估EPS 1.0元(P/E 12.4倍)。",
+      "key_points": [
+        "近5日漲5.56%，估EPS 1.0元(P/E 12.4倍)"
+      ]
+    },
     {
       "date": "2026-10-23",
       "source_file": "萬寶產業報告-1023(萬寶晚報贈品).pdf",

@@ -9,7 +9,8 @@
       "鋼珠導軌",
       "散熱與滑軌",
       "伺服器導軌",
-      "電子零組件"
+      "電子零組件",
+      "滑軌"
     ],
     "theme_tags": [
       "輝達Vera Rubin滑軌",
@@ -22,9 +23,16 @@
       "越南廠",
       "11/25黑翻紅強勢股",
       "累計營收年增44%",
-      "近5日大漲27.11%"
+      "近5日大漲27.11%",
+      "Vera Rubin滑軌出貨",
+      "12/28漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-精選圖表",
+        "category_mentioned": "盤中由黑翻紅"
+      },
       {
         "date": "2026-11-27",
         "source": "萬寶產業報告-電子零組件",
@@ -43,12 +51,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-27",
+    "as_of_date": "2026-12-28",
     "est_eps_2026": 12.6,
     "est_pe": 22.7,
     "close_price": 286.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "受惠輝達Vera Rubin滑軌小量出貨，12/28攻漲停！",
+      "close_price": null,
+      "est_eps": 12.6,
+      "est_pe": null,
+      "content": "南俊國際(6584)受惠輝達Vera Rubin平台滑軌開始小量出貨，12/28攻上漲停(12月+6%)，估2026 EPS 12.6元。",
+      "key_points": [
+        "Vera Rubin滑軌小量出貨，12/28漲停"
+      ]
+    },
     {
       "date": "2026-11-27",
       "source_file": "reports/11月份/萬寶產業報告-1127(萬寶晚報贈品).pdf",

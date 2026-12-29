@@ -4,12 +4,22 @@
   "industry_profile": {
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
-      "電子支付終端機POS"
+      "電子支付終端機POS",
+      "IPC工業電腦",
+      "IPC-POS機"
     ],
     "theme_tags": [
-      "12/7盤中反彈9.5%翻紅大漲7.83%收35.1元"
+      "12/7盤中反彈9.5%翻紅大漲7.83%收35.1元",
+      "IPC工業電腦",
+      "11月營收+57.0%",
+      "外資連3買"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-29",
+        "source": "萬寶產業報告-IPC工業電腦",
+        "category_mentioned": "IPC-POS機"
+      },
       {
         "date": "2026-12-07",
         "source": "萬寶晚報-精選圖表(20檔逆勢股)",
@@ -18,12 +28,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-07",
-    "close_price": 35.1,
+    "as_of_date": "2026-12-29",
+    "close_price": 51.9,
     "est_eps_2026": 3.0,
-    "est_pe": 11.7
+    "est_pe": 17.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-29",
+      "source_file": "reports/12月份/萬寶產業報告-1229(萬寶晚報贈品).pdf",
+      "title": "11月營收年增57.0%，外資近5日買3,246張",
+      "close_price": 51.9,
+      "est_eps": 3.0,
+      "est_pe": 17.3,
+      "content": "同亨(5490)12/29收51.90元(近5日-2.08%)；11月營收年增57.0%，外資近5日買超3,246張連3買(近20日+4,993張)。估EPS 3.0元(P/E 17.3倍)。",
+      "key_points": [
+        "11月營收+57.0%，外資5日買3,246張"
+      ]
+    },
     {
       "date": "2026-12-07",
       "source_file": "reports/12月份/萬寶晚報-12_07.pdf",

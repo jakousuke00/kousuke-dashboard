@@ -5,14 +5,23 @@
     "main_industry": "生技醫療與保健",
     "sub_industries": [
       "雙特異性抗體新藥",
-      "雙特異性抗體與ADC新藥"
+      "雙特異性抗體與ADC新藥",
+      "雙抗新藥",
+      "眼科"
     ],
     "theme_tags": [
       "雙抗ADC",
       "浩鼎帶動比價效應",
-      "12/9大漲9.7%收113.5元"
+      "12/9大漲9.7%收113.5元",
+      "IBI302中國上市申請受理",
+      "再授權分潤15%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-09",
         "source": "萬寶晚報-強勢生技族群表",
@@ -21,11 +30,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-09",
+    "as_of_date": "2026-12-28",
     "close_price": 113.5,
     "est_eps_2026": -4.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "授權信達眼科雙靶點新藥IBI302，中國上市申請獲受理！",
+      "close_price": null,
+      "est_eps": -4.4,
+      "est_pe": null,
+      "content": "圓祥生技(6945)授權信達之眼科雙靶點新藥IBI302(濕性黃斑部病變)獲中國藥監局受理上市申請，為首款叩關藥證新藥；三期達標且72.8%可每4個月注射一次。信達若再授權海外可分得15%。估EPS -4.4元。",
+      "key_points": [
+        "IBI302首款叩關中國藥證，海外再授權分15%"
+      ]
+    },
     {
       "date": "2026-12-09",
       "source_file": "reports/12月份/萬寶晚報-12_09.pdf",

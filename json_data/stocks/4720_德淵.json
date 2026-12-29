@@ -5,13 +5,21 @@
     "main_industry": "綠能基建、重電與特殊材料",
     "sub_industries": [
       "特用化學",
-      "AI伺服器UV硬化三防漆"
+      "AI伺服器UV硬化三防漆",
+      "AI伺服器材料"
     ],
     "theme_tags": [
       "AI用UV三防漆年增128%",
-      "越南新廠已落成明年H1拉升產能"
+      "越南新廠已落成明年H1拉升產能",
+      "AI特化產品年增128%",
+      "投入矽光子材料研發"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶晚報-今晚爆個股",
@@ -20,11 +28,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
+    "as_of_date": "2026-12-28",
     "est_eps_2026": 0.5,
-    "est_pe": 39.0
+    "est_pe": 37.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "AI伺服器/UPS/BBU特用UV三防漆年增128%，印度越南擴產",
+      "close_price": null,
+      "est_eps": 0.5,
+      "est_pe": 37.0,
+      "content": "德淵(4720)前11月營收37.95億(+15.49%)，前三季EPS 0.33元；AI伺服器/UPS/BBU特用UV硬化三防漆營收年增128%成第二成長曲線，並研發矽光子光達模組材料。估EPS 0.5元。",
+      "key_points": [
+        "AI特用三防漆+128%，研發矽光子材料"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶晚報-12_21.pdf",

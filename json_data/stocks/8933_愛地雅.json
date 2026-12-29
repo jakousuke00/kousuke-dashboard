@@ -1,0 +1,39 @@
+{
+  "stock_id": "8933",
+  "stock_name": "愛地雅",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "自行車"
+    ],
+    "theme_tags": [
+      "美國直營經銷商增至800家",
+      "Q3毛利率轉正3%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-28",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-28",
+    "est_eps_2026": -1.2
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-28",
+      "source_file": "reports/12月份/萬寶晚報-12_28.pdf",
+      "title": "美國直營經銷商快增至800家！前11月營收超越去年全年",
+      "close_price": null,
+      "est_eps": -1.2,
+      "est_pe": null,
+      "content": "愛地雅(8933)美國自有品牌直營合作經銷商增至約800家，前11月營收24.08億(+17.65%)超過去年全年，Q3毛利率由負轉正至3%；明年歐洲成長、美國補庫存。估EPS -1.2元。",
+      "key_points": [
+        "美國直營增至800家，Q3毛利率轉正至3%"
+      ]
+    }
+  ]
+}
