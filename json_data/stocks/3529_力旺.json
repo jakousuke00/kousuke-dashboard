@@ -22,7 +22,10 @@
       "IP矽智財",
       "PQC題材",
       "IC設計與IP",
-      "PQC"
+      "PQC",
+      "ASIC/IP",
+      "後量子密碼PQC",
+      "千金股"
     ],
     "theme_tags": [
       "矽智財IP",
@@ -68,9 +71,16 @@
       "12月飆96%",
       "PQC龍頭",
       "12月飆87%",
-      "4檔主動ETF同步加碼"
+      "4檔主動ETF同步加碼",
+      "盤中衝4,150元",
+      "主動ETF連6買516張(力道縮)"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-ETF Watch",
+        "category_mentioned": "ETF Watch"
+      },
       {
         "date": "2026-12-28",
         "source": "萬寶晚報-精選圖表",
@@ -154,12 +164,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-28",
-    "close_price": 3825.0,
+    "as_of_date": "2026-12-30",
+    "close_price": 3980.0,
     "est_eps_2026": 34.0,
     "est_pe": 112.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "攻上4,150元後震盪收3,980元，主動ETF連6買但力道明顯縮減",
+      "close_price": 3980.0,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "力旺(3529)高檔震盪(p.2指衝上4,150元後拉回小跌，p.14 ETF Watch載收3,980元+4.18%)；主動ETF本日僅00996A增持8張(連6日淨增516張，近8成集中週一二)，三大法人賣超297張(-11.84億)居上櫃金額第1。",
+      "key_points": [
+        "主動ETF連6買516張但力道轉弱",
+        "三大法人賣超11.84億居上櫃第1"
+      ]
+    },
     {
       "date": "2026-12-28",
       "source_file": "reports/12月份/萬寶晚報-12_28.pdf",

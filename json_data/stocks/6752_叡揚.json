@@ -13,7 +13,9 @@
       "企業軟體與資安",
       "加密技術與身份認證(PUF)",
       "資安軟體",
-      "AI資安與PQC"
+      "AI資安與PQC",
+      "資安",
+      "軟體服務"
     ],
     "theme_tags": [
       "AI加值訂單占20%",
@@ -28,9 +30,15 @@
       "資安加密與AI軟體",
       "AI資安與PQC",
       "12月飆66%",
-      "創52週新高"
+      "創52週新高",
+      "12/30資安漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "資安"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-精選圖表",
@@ -59,12 +67,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-30",
     "close_price": 139.5,
     "est_eps_2026": 7.0,
     "est_pe": 19.9
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "12/30資安族群點火齊飆漲停",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "叡揚(6752)12/30與中華資安、安碁資訊等指標股同步亮燈漲停，領軍軟體業(+4.22%)與綜合資訊軟體服務(+7.62%)大漲。",
+      "key_points": [
+        "12/30七檔資安指標漲停之一"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

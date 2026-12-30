@@ -5,12 +5,20 @@
     "main_industry": "工業電腦與軍工",
     "sub_industries": [
       "工業電腦",
-      "醫療與零售POS"
+      "醫療與零售POS",
+      "IPC工業電腦",
+      "智慧醫療"
     ],
     "theme_tags": [
-      "2026估EPS上調至8.8元"
+      "2026估EPS上調至8.8元",
+      "智慧醫療IPC"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-IPC概念股表",
+        "category_mentioned": "智慧醫療"
+      },
       {
         "date": "2026-11-19",
         "source": "萬寶晚報-精選圖表",
@@ -19,10 +27,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-19",
-    "est_eps_2026": 8.8
+    "as_of_date": "2026-12-30",
+    "est_eps_2026": 8.0,
+    "close_price": 113.5,
+    "est_pe": 14.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "12/30收113.5元，估2026 EPS 8元(PE 14倍)",
+      "close_price": 113.5,
+      "est_eps": 8.0,
+      "est_pe": 14.0,
+      "content": "安勤(3479)12/30收113.5元，前11月累計營收+19.4%，估2026 EPS 8元(P/E 14倍)。",
+      "key_points": [
+        "估EPS 8元(P/E 14倍)"
+      ]
+    },
     {
       "date": "2026-11-19",
       "source_file": "reports/11月份/萬寶晚報-11_19.pdf",

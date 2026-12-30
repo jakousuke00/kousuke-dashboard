@@ -4,12 +4,20 @@
   "industry_profile": {
     "main_industry": "生技醫療與保健",
     "sub_industries": [
-      "醫療專業顯示器"
+      "醫療專業顯示器",
+      "IPC工業電腦",
+      "智慧醫療"
     ],
     "theme_tags": [
-      "11月營收1億元(月增19.6%、年增41.9%)"
+      "11月營收1億元(月增19.6%、年增41.9%)",
+      "智慧醫療IPC"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-IPC概念股表",
+        "category_mentioned": "智慧醫療"
+      },
       {
         "date": "2026-12-02",
         "source": "萬寶晚報-11月營收快報",
@@ -18,9 +26,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-02"
+    "as_of_date": "2026-12-30",
+    "close_price": 35.85,
+    "est_eps_2026": 1.7,
+    "est_pe": 21.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "12/30收35.85元，估2026 EPS 1.7元(PE 21倍)",
+      "close_price": 35.85,
+      "est_eps": 1.7,
+      "est_pe": 21.0,
+      "content": "鈺緯(4153)12/30收35.85元，前11月累計營收+17.2%，估2026 EPS 1.7元(P/E 21倍)。",
+      "key_points": [
+        "估EPS 1.7元(P/E 21倍)"
+      ]
+    },
     {
       "date": "2026-12-02",
       "source_file": "reports/12月份/萬寶晚報-12_02.pdf",

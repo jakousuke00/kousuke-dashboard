@@ -20,7 +20,8 @@
       "PQC題材",
       "資安軟體",
       "AI資安與PQC",
-      "資安"
+      "資安",
+      "後量子密碼PQC"
     ],
     "theme_tags": [
       "資安題材",
@@ -51,9 +52,16 @@
       "AI資安與PQC",
       "12/23漲停創高675元",
       "12月飆119%",
-      "12/29創52週新高707元"
+      "12/29創52週新高707元",
+      "12/30資安漲停",
+      "美國加速導入PQC"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "資安"
+      },
       {
         "date": "2026-12-29",
         "source": "萬寶晚報-創52週新高",
@@ -112,12 +120,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-29",
+    "as_of_date": "2026-12-30",
     "close_price": 707.0,
     "est_eps_2026": 11.8,
     "est_pe": 57.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "Google Gemini程式碼遭竊點火資安！12/30續鎖漲停",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "Google Gemini模型程式碼遭竊引發AI資安風暴，加上美國加速導入後量子密碼(PQC)，激勵中華資安(7765)12/30強勢漲停。",
+      "key_points": [
+        "資安成為盤面最強主流(+7.62%)",
+        "12/30強勢漲停"
+      ]
+    },
     {
       "date": "2026-12-29",
       "source_file": "reports/12月份/萬寶晚報-12_29.pdf",

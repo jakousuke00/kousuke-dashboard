@@ -17,7 +17,9 @@
       "PQC強勢網通股",
       "網通IC",
       "PQC題材",
-      "低軌衛星"
+      "低軌衛星",
+      "IC設計",
+      "光通訊DSP"
     ],
     "theme_tags": [
       "逆勢強勢股",
@@ -37,9 +39,17 @@
       "法人買超上市金額第2",
       "網通安全升級",
       "低軌衛星地面終端",
-      "50G/100G PAM4 DSP"
+      "50G/100G PAM4 DSP",
+      "50G PAM4 DSP已量產",
+      "100G明年H1放量",
+      "聯發科集團"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "IC設計"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-今晚產業新聞",
@@ -73,12 +83,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-30",
     "est_eps_2026": 22.0,
     "close_price": 904.0,
     "est_pe": 41.1
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "光通訊DSP吃緊搶單！50G已量產、100G明年H1放量、200G定案",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "邁威爾/博通主導的光通訊DSP供應吃緊，聯發科旗下達發(6526)卡位搶單：單通道50G PAM4 DSP已量產，100G已Q3出貨明年H1放量，200G目標明年底定案，明年光通訊營收拚延續數倍成長。",
+      "key_points": [
+        "光通訊DSP搶單，100G明年H1放量",
+        "明年光通訊營收拚數倍成長"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

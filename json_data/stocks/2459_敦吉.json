@@ -1,0 +1,43 @@
+{
+  "stock_id": "2459",
+  "stock_name": "敦吉",
+  "industry_profile": {
+    "main_industry": "半導體與設備檢測",
+    "sub_industries": [
+      "電子檢測驗證服務",
+      "檢測驗證"
+    ],
+    "theme_tags": [
+      "殖利率6.98%表列最高",
+      "P/E 12倍/P/B 1.05倍最低"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶產業報告-電子檢測驗證服務",
+        "category_mentioned": "電子檢測驗證服務"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30",
+    "close_price": 60.0,
+    "est_eps_2026": 5.0,
+    "est_pe": 12.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶產業報告-1230(萬寶晚報贈品).pdf",
+      "title": "殖利率6.98%居冠、預估PE僅12倍！11月營收月增17.7%",
+      "close_price": 60.0,
+      "est_eps": 5.0,
+      "est_pe": 12.0,
+      "content": "敦吉(2459)12/30收60.00元(近5日+0.67%、近20日+9.9%)；殖利率6.98%表列最高，近四季P/E 12.5倍、P/B 1.05倍及預估P/E 12.0倍皆表列最低。11月營收月增17.7%、年增12.8%，惟近20日法人賣超489張。估EPS 5.0元。",
+      "key_points": [
+        "殖利率6.98%最高，估PE 12倍最低",
+        "11月營收+12.8%，近20日法人賣489張"
+      ]
+    }
+  ]
+}

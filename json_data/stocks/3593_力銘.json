@@ -1,0 +1,38 @@
+{
+  "stock_id": "3593",
+  "stock_name": "力銘",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "電源供應器/電子零組件"
+    ],
+    "theme_tags": [
+      "11月自結EPS -0.39元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-11月自結獲利",
+        "category_mentioned": "11月自結獲利"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30",
+    "close_price": 8.11
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "11月自結營收4,430萬、單月稅後虧2,400萬(EPS -0.39元)",
+      "close_price": 8.11,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "力銘(3593)12/30收8.11元(-7.84%)；公布11月自結單月營收44.3百萬元、稅後虧損24百萬元、單月EPS -0.39元。",
+      "key_points": [
+        "11月自結單月EPS -0.39元"
+      ]
+    }
+  ]
+}

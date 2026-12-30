@@ -15,7 +15,9 @@
       "加密技術與身分認證(PUF)",
       "資安軟體",
       "PQC題材",
-      "AI資安與PQC"
+      "AI資安與PQC",
+      "資安",
+      "後量子密碼PQC"
     ],
     "theme_tags": [
       "12/4漲停收104元",
@@ -31,9 +33,15 @@
       "12月飆144%精選表第1",
       "AI資安與PQC",
       "12月飆169%表列第1",
-      "創52週新高"
+      "創52週新高",
+      "12/30資安漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "資安"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-精選圖表",
@@ -72,12 +80,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-30",
     "close_price": 220.5,
     "est_eps_2026": 4.4,
     "est_pe": 50.1
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "12/30資安族群點火齊飆漲停",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "全景軟體(8272)12/30與中華資安、安碁資訊、精誠、敦陽科、叡揚、奧義賽博-KY創等七檔資安指標同步亮燈漲停。",
+      "key_points": [
+        "12/30七檔資安指標漲停之一"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

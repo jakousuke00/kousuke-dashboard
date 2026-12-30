@@ -1,0 +1,43 @@
+{
+  "stock_id": "5288",
+  "stock_name": "豐祥-KY",
+  "industry_profile": {
+    "main_industry": "汽車與車用零組件",
+    "sub_industries": [
+      "低軌衛星",
+      "太空端機構件"
+    ],
+    "theme_tags": [
+      "12/30大漲8.65%",
+      "低軌衛星太空端明年Q1底量產"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30",
+    "close_price": 213.5,
+    "est_eps_2026": 16.0,
+    "est_pe": 13.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "飆8.65%收213.5元！跨足低軌衛星太空端機構件、明年Q1底量產",
+      "close_price": 213.5,
+      "est_eps": 16.0,
+      "est_pe": 13.0,
+      "content": "豐祥-KY(5288)12/30大漲8.65%收213.5元；繼地面接收端已出貨後，太空端衛星機構件外殼明年Q1底量產，電子營收占比拚8%-10%。11月營收9.13億(+66.27%)、前11月+40.71%；越南機櫃焊接明年Q2底建置(年產約5萬櫃)。估EPS 16元(P/E 13倍)。",
+      "key_points": [
+        "低軌衛星太空端明年Q1底量產",
+        "11月營收+66.27%，估EPS 16元(P/E 13倍)"
+      ]
+    }
+  ]
+}

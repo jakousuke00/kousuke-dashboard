@@ -1,0 +1,39 @@
+{
+  "stock_id": "8424",
+  "stock_name": "紅木-KY",
+  "industry_profile": {
+    "main_industry": "傳產製造、營建航運與利基消費",
+    "sub_industries": [
+      "精品裝潢",
+      "私有化下櫃"
+    ],
+    "theme_tags": [
+      "股臨會通過私有化",
+      "明年3/15終止上櫃"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "包打聽快報"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "股臨會通過反向三角合併私有化，暫定2027/3/15終止上櫃",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "國際精品(寶格麗/Tiffany)裝潢廠紅木-KY(8424)股臨會通過與母集團STARLITE CAPITAL反向三角合併，暫定2027/3/15終止上櫃。前三季稅後虧160萬(EPS -0.03元)、前11月營收22.88億(-4.54%)。",
+      "key_points": [
+        "暫定2027/3/15私有化終止上櫃"
+      ]
+    }
+  ]
+}

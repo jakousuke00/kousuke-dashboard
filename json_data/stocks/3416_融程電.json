@@ -5,16 +5,24 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "資安與工業電腦",
-      "強固型工業平板與國防醫療IPC"
+      "強固型工業平板與國防醫療IPC",
+      "IPC工業電腦",
+      "強固型與車載物流"
     ],
     "theme_tags": [
       "邊緣AI",
       "國防軍工",
       "無人載具",
       "10月營收年增17.4%",
-      "2026估EPS 10.0元、本益比13.5倍"
+      "2026估EPS 10.0元、本益比13.5倍",
+      "累計營收+30.6%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-IPC概念股表",
+        "category_mentioned": "強固型、車載物流"
+      },
       {
         "date": "2026-11-28",
         "source": "萬寶產業報告-IPC工業電腦",
@@ -23,12 +31,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-28",
-    "close_price": 134.5,
+    "as_of_date": "2026-12-30",
+    "close_price": 146.0,
     "est_eps_2026": 10.0,
-    "est_pe": 13.5
+    "est_pe": 15.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "IPC強固型代表，12/30收146元、估EPS 10元(PE 15倍)",
+      "close_price": 146.0,
+      "est_eps": 10.0,
+      "est_pe": 15.0,
+      "content": "融程電(3416)12/30收146元，前11月累計營收年增30.6%，估2026 EPS 10元(P/E 15倍)。",
+      "key_points": [
+        "累計+30.6%，估EPS 10元(PE 15倍)"
+      ]
+    },
     {
       "date": "2026-11-28",
       "source_file": "reports/11月份/萬寶產業報告-1128(萬寶晚報贈品).pdf",

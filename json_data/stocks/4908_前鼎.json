@@ -4,13 +4,21 @@
   "industry_profile": {
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
-      "高速光收發模組與CPO"
+      "高速光收發模組與CPO",
+      "光通訊",
+      "光收發模組"
     ],
     "theme_tags": [
       "800G/1.6T光模組",
-      "CPO矽光子"
+      "CPO矽光子",
+      "非紅光通訊模組跟漲受惠"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "光通訊"
+      },
       {
         "date": "2026-05-27",
         "source": "reports/10月份/萬寶IA倚天日報-0527.pdf",
@@ -19,9 +27,21 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-05-27"
+    "as_of_date": "2026-12-30"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "強化模組端搭上陸廠漲價潮，受惠非紅光通訊轉單",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "前鼎(4908)列為強化模組端非紅供應鏈代表，受惠800G/1.6T模組漲價預期(惟業界提醒現多屬通路現貨急單)。",
+      "key_points": [
+        "非紅光通訊模組跟漲概念"
+      ]
+    },
     {
       "date": "2026-05-27",
       "source_file": "reports/10月份/萬寶IA倚天日報-0527.pdf",

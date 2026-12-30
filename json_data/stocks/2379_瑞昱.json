@@ -12,7 +12,8 @@
       "網通晶片",
       "PQC強勢網通股",
       "網通安全升級",
-      "IC設計與IP"
+      "IC設計與IP",
+      "光通訊DSP"
     ],
     "theme_tags": [
       "網通IC",
@@ -29,9 +30,16 @@
       "11月營收年增55.15%創高",
       "無人機/機器人交換器",
       "盤中由黑翻紅",
-      "12月外資買28,514張"
+      "12月外資買28,514張",
+      "明年H2推400G/800G PAM4 DSP",
+      "外資連13買251.1億"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "IC設計"
+      },
       {
         "date": "2026-12-28",
         "source": "萬寶晚報-精選圖表",
@@ -65,12 +73,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-28",
+    "as_of_date": "2026-12-30",
     "close_price": 856.0,
     "est_eps_2026": 32.0,
     "est_pe": 26.8
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "明年H2推400G/800G PAM4 DSP！外資連13買達251.1億元",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "受惠光通訊DSP供應吃緊，瑞昱(2379)將於明年下半年推出400G及800G PAM4 DSP解決方案。籌碼面外資已連13買累計+27,383張(+251.1億元)，主動ETF亦加碼+100張。",
+      "key_points": [
+        "明年H2推400G/800G PAM4 DSP",
+        "外資連13買251.1億元"
+      ]
+    },
     {
       "date": "2026-12-28",
       "source_file": "reports/12月份/萬寶晚報-12_28.pdf",

@@ -5,15 +5,23 @@
     "main_industry": "綜合資訊軟體服務",
     "sub_industries": [
       "系統整合與工程軟體 (其他)",
-      "資安系統整合"
+      "資安系統整合",
+      "資安",
+      "系統整合"
     ],
     "theme_tags": [
       "大型系統整合",
       "高殖利率資服",
       "前10月營收年增25.1%",
-      "估2026 EPS 10元"
+      "估2026 EPS 10元",
+      "12/30資安漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "資安"
+      },
       {
         "date": "2026-12-04",
         "source": "萬寶晚報-精選圖表",
@@ -27,12 +35,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-30",
     "close_price": 207.0,
     "est_eps_2026": 10.0,
     "est_pe": 20.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "12/30資安族群點火齊飆漲停",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "敦陽科(2480)受惠AI資安事件與PQC加速導入，12/30強勢亮燈漲停。",
+      "key_points": [
+        "12/30七檔資安指標漲停之一"
+      ]
+    },
     {
       "date": "2026-12-04",
       "source_file": "reports/12月份/萬寶晚報-12_04.pdf",

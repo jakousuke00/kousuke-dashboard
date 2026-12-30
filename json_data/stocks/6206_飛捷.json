@@ -7,7 +7,8 @@
       "POS系統/支付整合",
       "IPC-POS機系統與餐飲零售自動化",
       "IPC工業電腦",
-      "智慧零售POS系統"
+      "智慧零售POS系統",
+      "零售設備與博弈"
     ],
     "theme_tags": [
       "獲利創高",
@@ -15,9 +16,16 @@
       "10月營收年增48.8%",
       "2026估EPS 11.0元、本益比10.1倍",
       "累計營收年增31.6%",
-      "P/E 11倍"
+      "P/E 11倍",
+      "低本益比12倍",
+      "累計營收+30.7%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-IPC概念股表",
+        "category_mentioned": "零售設備、博弈"
+      },
       {
         "date": "2026-12-08",
         "source": "萬寶晚報-精選圖表(15檔強勢IPC)",
@@ -31,12 +39,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-08",
-    "close_price": 116.5,
+    "as_of_date": "2026-12-30",
+    "close_price": 130.0,
     "est_eps_2026": 11.0,
-    "est_pe": 11.0
+    "est_pe": 12.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "12/30收130元，累計+30.7%、估EPS 11元(PE僅12倍)",
+      "close_price": 130.0,
+      "est_eps": 11.0,
+      "est_pe": 12.0,
+      "content": "飛捷(6206)12/30收130元，前11月累計營收+30.7%，估2026 EPS 11元(P/E 12倍，IPC表最低)。",
+      "key_points": [
+        "估EPS 11元(PE 12倍)"
+      ]
+    },
     {
       "date": "2026-12-08",
       "source_file": "reports/12月份/萬寶晚報-12_08.pdf",

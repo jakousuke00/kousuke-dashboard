@@ -1,0 +1,42 @@
+{
+  "stock_id": "4175",
+  "stock_name": "杏一",
+  "industry_profile": {
+    "main_industry": "生技醫療與保健",
+    "sub_industries": [
+      "醫療通路",
+      "連鎖藥局"
+    ],
+    "theme_tags": [
+      "329家門市/31商場",
+      "累積425萬會員/長照3.0"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30",
+    "est_eps_2026": 3.8,
+    "est_pe": 13.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "藥局洗牌未見底不盲目展店，聚焦獲利品質與425萬會員經營",
+      "close_price": null,
+      "est_eps": 3.8,
+      "est_pe": 13.0,
+      "content": "杏一(4175)法說指藥局過度競爭洗牌難判尾聲，集團329家門市/31商場(今年增3商場近5年最大)，明年聚焦會員力(425萬)/商品力/數位力並掌握長照3.0商機。估EPS 3.8元(P/E 13倍)。",
+      "key_points": [
+        "不盲目展店聚焦獲利與425萬會員",
+        "估EPS 3.8元(P/E 13倍)"
+      ]
+    }
+  ]
+}

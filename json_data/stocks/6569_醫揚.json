@@ -4,13 +4,21 @@
   "industry_profile": {
     "main_industry": "生技醫療與保健",
     "sub_industries": [
-      "醫療電子"
+      "醫療電子",
+      "IPC工業電腦",
+      "智慧醫療"
     ],
     "theme_tags": [
       "生技醫療",
-      "前11月營收+8.3%"
+      "前11月營收+8.3%",
+      "智慧醫療IPC"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-IPC概念股表",
+        "category_mentioned": "智慧醫療"
+      },
       {
         "date": "2026-12-22",
         "source": "萬寶晚報-精選圖表",
@@ -19,12 +27,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-22",
-    "close_price": 78.9,
+    "as_of_date": "2026-12-30",
+    "close_price": 75.1,
     "est_eps_2026": 4.0,
-    "est_pe": 19.7
+    "est_pe": 19.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "12/30收75.1元，估2026 EPS 4元(PE 19倍)",
+      "close_price": 75.1,
+      "est_eps": 4.0,
+      "est_pe": 19.0,
+      "content": "醫揚(6569)12/30收75.1元，前11月累計營收+8.3%，估2026 EPS 4元(P/E 19倍)。",
+      "key_points": [
+        "估EPS 4元(P/E 19倍)"
+      ]
+    },
     {
       "date": "2026-12-22",
       "source_file": "reports/12月份/萬寶晚報-12_22.pdf",

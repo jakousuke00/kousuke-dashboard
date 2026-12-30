@@ -1,0 +1,41 @@
+{
+  "stock_id": "3339",
+  "stock_name": "泰谷",
+  "industry_profile": {
+    "main_industry": "網通/電信與光通訊",
+    "sub_industries": [
+      "光通訊",
+      "800G雷射晶粒"
+    ],
+    "theme_tags": [
+      "70mW CW-LD試產",
+      "鎖定800G明年Q2量產"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30",
+    "est_eps_2026": -6.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "70mW CW-LD進入試產！鎖定AI 800G模組明年Q2量產",
+      "close_price": null,
+      "est_eps": -6.0,
+      "est_pe": null,
+      "content": "泰谷(3339)70mW連續波雷射二極體晶粒進入試產，鎖定AI資料中心800G光收發模組預計明年Q2量產；發5億CB購設備，現增案明年4/13前完成募集。Q3營收2.01億，毛利率-1.1%(較Q2 -6.7%改善)。估EPS -6元。",
+      "key_points": [
+        "800G光通訊雷射晶粒試產中",
+        "預計明年Q2量產"
+      ]
+    }
+  ]
+}

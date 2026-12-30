@@ -14,7 +14,8 @@
       "企業資安整合",
       "資安系統整合",
       "企業IT系統整合、雲端與AI資安",
-      "AI資安與PQC"
+      "AI資安與PQC",
+      "資安"
     ],
     "theme_tags": [
       "雲端服務",
@@ -37,9 +38,16 @@
       "估EPS 9.6元(P/E 19倍)",
       "AI資安與PQC",
       "12/23漲停",
-      "創52週新高"
+      "創52週新高",
+      "12/30資安漲停",
+      "台灣大結盟伊藤忠跨境ICT"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "資安"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-精選圖表",
@@ -78,12 +86,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-30",
     "close_price": 235.0,
     "est_eps_2026": 9.6,
     "est_pe": 24.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "攜台灣大/伊藤忠拓展跨境ICT！12/30同步強鎖漲停",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "精誠(6214)12/30強勢漲停；母公司台灣大(3045，持股61.02%)與日本伊藤忠商事結盟，串聯四方生態系拓展日本/東協/美國跨境ICT與長線維運商機。",
+      "key_points": [
+        "12/30漲停",
+        "受惠台灣大結盟伊藤忠生態系"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

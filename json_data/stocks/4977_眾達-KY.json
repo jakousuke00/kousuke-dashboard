@@ -8,7 +8,8 @@
       "光收發模組",
       "CPO外置光源ELS",
       "雷射封裝",
-      "光通訊"
+      "光通訊",
+      "800G/1.6T光模組"
     ],
     "theme_tags": [
       "800G/1.6T光模組",
@@ -18,9 +19,15 @@
       "博通供應鏈",
       "光通訊",
       "12/29逼近漲停+9.69%",
-      "64G/128G看旺至2030年"
+      "64G/128G看旺至2030年",
+      "非紅光通訊模組跟漲受惠"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "光通訊"
+      },
       {
         "date": "2026-12-29",
         "source": "萬寶晚報-今晚爆個股",
@@ -34,12 +41,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-29",
+    "as_of_date": "2026-12-30",
     "close_price": 141.5,
     "est_eps_2026": 6.0,
     "est_pe": 24.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "陸800G/1.6T光模組喊漲，強化模組端有望跟漲",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "眾達-KY(4977)與華星光、波若威、前鼎並列非紅光通訊模組端指標，有望受惠北美雲端轉單與漲價潮推升明年業績。",
+      "key_points": [
+        "受惠非紅供應鏈與模組漲價"
+      ]
+    },
     {
       "date": "2026-12-29",
       "source_file": "reports/12月份/萬寶晚報-12_29.pdf",

@@ -1,0 +1,42 @@
+{
+  "stock_id": "3323",
+  "stock_name": "加百裕",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "無人機電池",
+      "BBU"
+    ],
+    "theme_tags": [
+      "無人機電池明年占比23.23%",
+      "BBU明年Q4量產"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30",
+    "close_price": 22.6,
+    "est_eps_2026": -2.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "無人機+BBU挹注，明年營收拚增15%、毛利率升至14%-15%",
+      "close_price": 22.6,
+      "est_eps": -2.0,
+      "est_pe": null,
+      "content": "加百裕(3323)12/30跌2.38%收22.6元；降筆電比重轉攻無人機(今年估3億、明年占比23.23%)與BBU(明年H1認證/Q4量產，與系統電互補合作)，拚明年營收+15%、毛利率14%-15%。前三季EPS -1.45元，估EPS -2元。",
+      "key_points": [
+        "無人機明年占比升至23.23%",
+        "BBU明年Q4量產，與系統電互補"
+      ]
+    }
+  ]
+}

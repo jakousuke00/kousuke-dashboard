@@ -5,15 +5,24 @@
     "main_industry": "金融保險產業",
     "sub_industries": [
       "科技創投",
-      "永續型創投"
+      "永續型創投",
+      "創投",
+      "智慧醫療/人形機器人投資"
     ],
     "theme_tags": [
       "人形機器人",
       "11月營收因金融資產未實現評價轉負(帳上現金6億/資產逾27億)",
       "新投資液冷散熱/稀有金屬/AIoT/高速IC設計",
-      "估2026 EPS 0.6元"
+      "估2026 EPS 0.6元",
+      "慧誠智醫2027 Q1登興櫃",
+      "Agility Robotics獲3億美元訂單"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-10",
         "source": "萬寶晚報-個股聚焦",
@@ -22,11 +31,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-10",
+    "as_of_date": "2026-12-30",
     "est_eps_2026": 0.6,
-    "est_pe": 45.0
+    "est_pe": 52.0,
+    "close_price": 31.45
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "主導投資慧誠智醫明年Q1登興櫃！Agility Robotics CES展新品",
+      "close_price": 31.45,
+      "est_eps": 0.6,
+      "est_pe": 52.0,
+      "content": "能率亞洲(7777)12/30跌2.48%收31.45元；主導投資智慧醫療廠慧誠智醫(北榮10台AMR回收成功率98.2%)預計明年Q1登興櫃；另轉投資Agility Robotics獲逾3億美元多年期訂單，將於CES 2027展出Digit 5。估EPS 0.6元(P/E 52倍)。",
+      "key_points": [
+        "慧誠智醫2027Q1登興櫃",
+        "轉投資Agility獲逾3億美元訂單"
+      ]
+    },
     {
       "date": "2026-12-10",
       "source_file": "reports/12月份/萬寶晚報-12_10.pdf",

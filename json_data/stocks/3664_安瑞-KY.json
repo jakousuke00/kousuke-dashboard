@@ -1,0 +1,40 @@
+{
+  "stock_id": "3664",
+  "stock_name": "安瑞-KY",
+  "industry_profile": {
+    "main_industry": "綜合資訊軟體服務",
+    "sub_industries": [
+      "資安",
+      "雲端網路安全"
+    ],
+    "theme_tags": [
+      "11月自結由虧轉盈",
+      "12/30漲停+9.99%"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-30",
+        "source": "萬寶晚報-11月自結獲利",
+        "category_mentioned": "11月自結獲利"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-30",
+    "close_price": 9.14
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-30",
+      "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
+      "title": "漲停收9.14元！11月自結由虧轉盈、單月EPS 0.26元",
+      "close_price": 9.14,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "安瑞-KY(3664)12/30漲停(+9.99%)收9.14元；11月自結營收28.2百萬元、稅後獲利20百萬元(去年同期虧)，單月EPS 0.26元由虧轉盈。",
+      "key_points": [
+        "漲停收9.14元，11月EPS 0.26元轉盈"
+      ]
+    }
+  ]
+}
