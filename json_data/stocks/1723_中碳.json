@@ -1,0 +1,43 @@
+{
+  "stock_id": "1723",
+  "stock_name": "中碳",
+  "industry_profile": {
+    "main_industry": "綠能基建、重電與特殊材料",
+    "sub_industries": [
+      "特殊碳材料",
+      "負極材料"
+    ],
+    "theme_tags": [
+      "中國石墨管制轉單",
+      "BBU負極材料明年拚倍增"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-31",
+    "close_price": 71.5,
+    "est_eps_2026": 3.9,
+    "est_pe": 18.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "搶下半導體高階石墨轉單！明年負極材料出貨拚倍增至2,000噸",
+      "close_price": 71.5,
+      "est_eps": 3.9,
+      "est_pe": 18.0,
+      "content": "中碳(1723)12/31收71.5元(+3.03%)。受惠中國強化石墨出口管制，等方性石墨塊材取得半導體轉單(年產240噸擴建明年初完工)；高功率負極材料導入伺服器BBU，明年出貨估從1,000-1,100噸攀升至1,800-2,000噸。前11月稅前10.13億(+56%)。估EPS 3.9元(PE 18倍)。",
+      "key_points": [
+        "負極材料明年出貨拚倍增",
+        "前11月稅前+56%"
+      ]
+    }
+  ]
+}

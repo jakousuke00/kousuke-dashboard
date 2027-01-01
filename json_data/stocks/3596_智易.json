@@ -12,7 +12,8 @@
       "網通設備",
       "網通安全升級",
       "網通資安",
-      "WiFi 8/5G FWA"
+      "WiFi 8/5G FWA",
+      "資安換機"
     ],
     "theme_tags": [
       "前三季EPS 9.96元創高",
@@ -27,9 +28,16 @@
       "12月漲49%",
       "企業網通明年占逾1成",
       "12月飆53%",
-      "投信12月買10,389張"
+      "投信12月買10,389張",
+      "12/31漲停",
+      "資安換機需求"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "網通設備"
+      },
       {
         "date": "2026-12-28",
         "source": "萬寶晚報-今晚爆個股",
@@ -58,12 +66,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-28",
+    "as_of_date": "2026-12-31",
     "est_eps_2026": 13.0,
     "est_pe": 16.0,
     "close_price": 214.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "受惠資安換機需求！12/31強鎖漲停",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "智易(3596)受惠Google模型遭竊引發的網通資安換機需求，12/31強勢亮燈漲停，與中磊(+7.5元)、啟碁(+16.5元)領軍網通反彈。",
+      "key_points": [
+        "資安換機點火，12/31漲停"
+      ]
+    },
     {
       "date": "2026-12-28",
       "source_file": "reports/12月份/萬寶晚報-12_28.pdf",

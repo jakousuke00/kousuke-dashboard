@@ -30,9 +30,16 @@
       "12/22千金股唯一漲停",
       "前11月營收+110%",
       "機器人靈巧手",
-      "2027估EPS 100元"
+      "2027估EPS 100元",
+      "下周CES展",
+      "12/31大漲105元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-華山論劍",
+        "category_mentioned": "機器人"
+      },
       {
         "date": "2026-12-29",
         "source": "萬寶晚報-精選圖表",
@@ -71,12 +78,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-29",
+    "as_of_date": "2026-12-31",
     "close_price": 1605.0,
     "est_eps_2026": 88.0,
     "est_pe": 18.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "CES展機器人題材發酵，12/31大漲105元",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "新代(7750)受惠下周CES展與中國機器人出口管制題材，12/31強勢大漲105元。",
+      "key_points": [
+        "CES機器人題材大漲105元"
+      ]
+    },
     {
       "date": "2026-12-29",
       "source_file": "reports/12月份/萬寶晚報-12_29.pdf",

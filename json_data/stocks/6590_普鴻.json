@@ -28,9 +28,16 @@
       "12月狂飆121%居資安表列第1",
       "12/17反彈收187元",
       "12/21資安概念股漲停",
-      "國內唯一獲NIST PQC演算法驗證"
+      "國內唯一獲NIST PQC演算法驗證",
+      "12月狂飆196%",
+      "12/31漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "資安防護升級"
+      },
       {
         "date": "2026-12-30",
         "source": "萬寶晚報-今晚爆個股",
@@ -64,12 +71,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-30",
-    "close_price": 187.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 251.0,
     "est_eps_2026": 5.1,
-    "est_pe": 45.0
+    "est_pe": 49.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "12月狂飆196%奪冠！12/31收251元漲停，2027 EPS估5.3元",
+      "close_price": 251.0,
+      "est_eps": 5.1,
+      "est_pe": 49.2,
+      "content": "普鴻(6590)12/31漲停收251元，12月單月飆漲196%居16檔AI落地漲停股之首。萬寶估2026 EPS 5.1元、2027 5.3元。",
+      "key_points": [
+        "12月+196%收251元漲停"
+      ]
+    },
     {
       "date": "2026-12-30",
       "source_file": "reports/12月份/萬寶晚報-12_30.pdf",

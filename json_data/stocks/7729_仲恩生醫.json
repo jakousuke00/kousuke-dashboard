@@ -5,14 +5,22 @@
     "main_industry": "生技醫療與保健",
     "sub_industries": [
       "再生醫療",
-      "異體幹細胞新藥"
+      "異體幹細胞新藥",
+      "幹細胞新藥"
     ],
     "theme_tags": [
       "1/12掛牌上市",
       "12/30公開申購",
-      "Stemchymal日本試量產"
+      "Stemchymal日本試量產",
+      "競拍均價135.98元",
+      "2027/1/12掛牌上市"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-包打聽快報",
+        "category_mentioned": "新股掛牌"
+      },
       {
         "date": "2026-12-29",
         "source": "萬寶晚報-阿樂情報站",
@@ -21,9 +29,21 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-29"
+    "as_of_date": "2026-12-31"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "競拍均價135.98元(6,337張全拍出)，2027/1/12掛牌上市",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "細胞新藥廠仲恩生醫(7729)完成上市前競拍(得標130.56-153元、均價135.98元、總額約8.62億)；公開申購1,584張至1/4、1/6抽籤、1/12掛牌。Stemchymal獲美日孤兒藥認定，明年目標取得台日藥證。",
+      "key_points": [
+        "承銷價135.98元，1/12掛牌上市"
+      ]
+    },
     {
       "date": "2026-12-29",
       "source_file": "reports/12月份/萬寶晚報-12_29.pdf",

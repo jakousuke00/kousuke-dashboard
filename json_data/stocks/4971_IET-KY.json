@@ -12,7 +12,9 @@
       "InP磷化銦供應鏈",
       "MBE分子束磊晶",
       "化合物半導體",
-      "InP磷化銦"
+      "InP磷化銦",
+      "量子通訊QKD",
+      "磷化銦/化合物半導體"
     ],
     "theme_tags": [
       "MBE磷化銦與砷化鎵磊晶",
@@ -28,9 +30,16 @@
       "近5日上漲12.26%收348元",
       "10月營收年增22.0%",
       "InP供不應求僅滿足1/3",
-      "美國晶片法補助已核准"
+      "美國晶片法補助已核准",
+      "分子束磊晶",
+      "前期NRE 2027 H2貢獻"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "量子通訊"
+      },
       {
         "date": "2026-12-22",
         "source": "萬寶晚報-今晚爆個股",
@@ -64,12 +73,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-22",
+    "as_of_date": "2026-12-31",
     "close_price": 285.5,
     "est_eps_2026": 4.5,
     "est_pe": 63.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "卡位量子點雷射取得前期NRE，預計2027 H2貢獻營收",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "IET-KY(4971)憑分子束磊晶與自主機台設計能力與德日廠共同開發量子點雷射，已取得前期NRE預計明年下半年貢獻營收；最大單一股東光聖(6442)同步開發單光子偵測器光學次模組。",
+      "key_points": [
+        "前期NRE 2027 H2貢獻營收"
+      ]
+    },
     {
       "date": "2026-12-22",
       "source_file": "reports/12月份/萬寶晚報-12_22.pdf",

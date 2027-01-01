@@ -15,7 +15,9 @@
       "大電流電源線束",
       "NB/PC連接線",
       "連接線器",
-      "電源線"
+      "電源線",
+      "大電流線材",
+      "AWS供應鏈"
     ],
     "theme_tags": [
       "AI大電流線材",
@@ -34,9 +36,16 @@
       "12/16開低V轉漲停收173元(振幅18.4%)",
       "前三季EPS 8.48元/估今年12元",
       "連接線器",
-      "電源線族群回檔"
+      "電源線族群回檔",
+      "AWS調漲B200算力",
+      "明年AWS占比4-5成"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚HOT NEWS",
+        "category_mentioned": "AWS供應鏈"
+      },
       {
         "date": "2026-12-24",
         "source": "萬寶產業報告-連接線器",
@@ -75,12 +84,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-24",
+    "as_of_date": "2026-12-31",
     "est_eps_2026": 12.0,
     "close_price": 164.0,
     "est_pe": 13.7
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "受惠AWS B200算力漲價10%！明年亞馬遜占比望升至4-5成",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "亞馬遜AWS宣布1/7起P6-B200預留算力漲價約10%(上線20月累漲92%)；大電流線材供應商良維(6290)明年AWS營收占比有望攀升至4至5成。",
+      "key_points": [
+        "明年AWS占比望升至4-5成"
+      ]
+    },
     {
       "date": "2026-12-24",
       "source_file": "reports/12月份/萬寶產業報告-1224(萬寶晚報贈品).pdf",

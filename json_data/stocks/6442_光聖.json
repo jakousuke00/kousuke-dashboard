@@ -15,7 +15,8 @@
       "CPO光主動/被動元件",
       "CPO光被動元件與資料中心光模組",
       "QKD量子金鑰",
-      "QKD光學次模組"
+      "QKD光學次模組",
+      "量子通訊QKD"
     ],
     "theme_tags": [
       "美系CSP光纖跳接線",
@@ -36,9 +37,15 @@
       "2026估EPS 50元(P/E 23倍)",
       "低點強彈54%收1,200元",
       "近5日外資投信同步買超",
-      "布局QKD光學次模組"
+      "布局QKD光學次模組",
+      "單光子偵測器光學次模組"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "量子通訊"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶晚報-今晚產業新聞",
@@ -72,12 +79,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
+    "as_of_date": "2026-12-31",
     "close_price": 1200.0,
     "est_eps_2026": 50.0,
     "est_pe": 24.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "開發單光子偵測器光學次模組，搶攻QKD量子通訊商機",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "光聖(6442)為IET-KY最大單一股東，並自行開發單光子偵測器光學次模組，攜手搶攻QKD量子通訊商機。",
+      "key_points": [
+        "開發單光子偵測器次模組"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶晚報-12_21.pdf",

@@ -22,7 +22,8 @@
       "手機SoC與AI ASIC/TPU晶片設計",
       "矽光子CPO與光學引擎",
       "半導體產業",
-      "AI ASIC"
+      "AI ASIC",
+      "ASIC/IP"
     ],
     "theme_tags": [
       "Google TPU v9",
@@ -69,9 +70,16 @@
       "12/17三大法人買超36.34億上市第1",
       "11月營收年增52.5%",
       "12/21大漲200元",
-      "三大法人買超88.32億上市第2"
+      "三大法人買超88.32億上市第2",
+      "Google TPU v8/v9專案",
+      "2027 AI加速器挑戰160億美元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚HOT NEWS",
+        "category_mentioned": "Google TPU"
+      },
       {
         "date": "2026-12-21",
         "source": "萬寶晚報-華山論劍 / 籌碼排行",
@@ -135,12 +143,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-21",
+    "as_of_date": "2026-12-31",
     "close_price": 3610.0,
     "est_eps_2026": 72.0,
     "est_pe": 50.1
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "承接Google TPU v8/v9專案！2027 AI加速器營收挑戰160億美元",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "路透報導Google明年TPU投片量大致與輝達相當(台積電代工)，Meta亦同意向Google與Crux AI租用大半產能；聯發科(2454)承接TPU v8、v9專案，明年AI加速器營收挑戰約160億美元(占ASIC市場兩成)。",
+      "key_points": [
+        "承接TPU v8/v9",
+        "明年AI加速器估挑戰160億美元"
+      ]
+    },
     {
       "date": "2026-12-21",
       "source_file": "reports/12月份/萬寶晚報-12_21.pdf",

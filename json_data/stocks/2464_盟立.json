@@ -44,9 +44,16 @@
       "機器人題材",
       "近一週外資+5,789張/投信+1,372張",
       "機器人靈巧手",
-      "12月漲35%"
+      "12月漲35%",
+      "盤中漲停",
+      "主動型ETF加碼第1"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-ETF Watch",
+        "category_mentioned": "機器人"
+      },
       {
         "date": "2026-12-29",
         "source": "萬寶晚報-精選圖表",
@@ -95,12 +102,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-29",
+    "as_of_date": "2026-12-31",
     "close_price": 201.0,
     "est_eps_2026": 6.6,
     "est_pe": 30.5
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "盤中觸漲停終場+4元！三大法人買5.98億、主動ETF加碼2,055張奪冠",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "盟立(2464)12/31盤中攻上漲停後收漲4元；三大法人大買2,881張(+5.98億)居上市金額第6，同時獲主動ETF加碼+2,055張居加碼榜第1(2檔持有2,555張)。",
+      "key_points": [
+        "主動ETF加碼+2,055張奪冠"
+      ]
+    },
     {
       "date": "2026-12-29",
       "source_file": "reports/12月份/萬寶晚報-12_29.pdf",

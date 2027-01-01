@@ -23,9 +23,17 @@
       "12/24漲停",
       "12月飆44%",
       "累計營收+54.8%",
-      "強固型電腦"
+      "強固型電腦",
+      "12/31漲停收261元",
+      "12月漲41%",
+      "2027 EPS估19元"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "機器人商業化"
+      },
       {
         "date": "2026-12-30",
         "source": "萬寶晚報-IPC概念股表",
@@ -44,12 +52,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-30",
+    "as_of_date": "2026-12-31",
     "est_eps_2026": 15.0,
-    "est_pe": 16.0,
-    "close_price": 237.5
+    "est_pe": 17.4,
+    "close_price": 261.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "12/31強鎖漲停收261元(12月+41%)！2027 EPS估衝19元",
+      "close_price": 261.0,
+      "est_eps": 15.0,
+      "est_pe": 17.4,
+      "content": "宸曜(6922)12/31漲停收261元(12月+41%)，受惠IPC強固型與機器人商業化雙動能。估2026 EPS 15元、2027 19元。",
+      "key_points": [
+        "漲停收261元，12月+41%",
+        "2026 EPS 15 → 2027 19元"
+      ]
+    },
     {
       "date": "2026-12-30",
       "source_file": "reports/12月份/萬寶晚報-12_30.pdf",

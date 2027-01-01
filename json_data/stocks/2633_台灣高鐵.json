@@ -5,14 +5,22 @@
     "main_industry": "陸海空運輸",
     "sub_industries": [
       "貨運承攬與陸運",
-      "軌道運輸"
+      "軌道運輸",
+      "陸運業",
+      "陸海空運輸"
     ],
     "theme_tags": [
       "內需客運",
       "外資買超",
-      "近5日跌3.10%抗跌"
+      "近5日跌3.10%抗跌",
+      "陸運防禦"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶產業報告-陸海空運輸",
+        "category_mentioned": "陸運業"
+      },
       {
         "date": "2026-11-21",
         "source": "萬寶產業報告-陸海空運輸",
@@ -26,12 +34,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-21",
-    "close_price": 25.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 24.9,
     "est_eps_2026": 1.2,
-    "est_pe": 22.0
+    "est_pe": 20.8
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶產業報告-1231(萬寶晚報贈品).pdf",
+      "title": "11月營收+6.4%，外資近5日買超2,328張",
+      "close_price": 24.9,
+      "est_eps": 1.2,
+      "est_pe": 20.8,
+      "content": "台灣高鐵(2633)12/31收24.90元(近5日-0.40%)；11月營收年增6.4%，近5日外資買超2,328張。估EPS 1.2元(P/E 20.8倍)。",
+      "key_points": [
+        "外資5日買超2,328張，估EPS 1.2元"
+      ]
+    },
     {
       "date": "2026-11-21",
       "source_file": "reports/11月份/萬寶產業報告-1121(萬寶晚報贈品).pdf",

@@ -16,7 +16,8 @@
       "晶圓探針卡",
       "探針卡與測試設備",
       "MEMS/VPC垂直探針卡",
-      "AI/HPC晶圓探針卡與CPO測試設備"
+      "AI/HPC晶圓探針卡與CPO測試設備",
+      "測試介面"
     ],
     "theme_tags": [
       "AI晶片測試",
@@ -50,9 +51,16 @@
       "11月營收23.13億創新高(+79.6%)",
       "合作開發能見度達2028年",
       "進行國際客戶CPO設備驗證",
-      "估EPS 70元(P/E 57倍)"
+      "估EPS 70元(P/E 57倍)",
+      "2027獲利成長60%",
+      "2027估破百元EPS"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "12月投信大砍明年成長股"
+      },
       {
         "date": "2026-12-09",
         "source": "萬寶晚報-今晚爆個股 / 籌碼",
@@ -91,12 +99,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-09",
-    "close_price": 4020.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 3040.0,
     "est_eps_2026": 70.0,
-    "est_pe": 57.0
+    "est_pe": 43.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "2027 EPS估衝112元(+60%)！12月投信小砍845張",
+      "close_price": 3040.0,
+      "est_eps": 70.0,
+      "est_pe": 43.4,
+      "content": "旺矽(6223)12/31收3,040元；12月投信賣超845張，萬寶估2026 EPS 70元、2027 112元(+60%)。",
+      "key_points": [
+        "2026 EPS 70 → 2027 112元(+60%)"
+      ]
+    },
     {
       "date": "2026-12-09",
       "source_file": "reports/12月份/萬寶晚報-12_09.pdf",

@@ -1,0 +1,41 @@
+{
+  "stock_id": "5011",
+  "stock_name": "久陽",
+  "industry_profile": {
+    "main_industry": "網通/電信與光通訊",
+    "sub_industries": [
+      "量子通訊QKD",
+      "矽光子"
+    ],
+    "theme_tags": [
+      "量子點梳狀雷射",
+      "工研院合作",
+      "2028導入AI算力"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚產業新聞",
+        "category_mentioned": "量子通訊"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-31"
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "攜工研院開發量子點梳狀雷射晶片，卡位QKD與AI算力中心",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "久陽(5011)攜手工研院開發量子點梳狀雷射晶片，挑戰單晶片整合8-16波長，預計2027 Q4進行矽光子整合驗證、2028 Q4導入AI算力中心。",
+      "key_points": [
+        "單晶片整合8-16波長",
+        "2027 Q4矽光子整合驗證"
+      ]
+    }
+  ]
+}

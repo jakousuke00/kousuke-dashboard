@@ -32,9 +32,16 @@
       "AI資安與PQC",
       "12月飆107%",
       "12/30資安漲停",
-      "11月自結EPS -0.12元"
+      "11月自結EPS -0.12元",
+      "12月飆180%",
+      "12/31漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "資安防護升級"
+      },
       {
         "date": "2026-12-30",
         "source": "萬寶晚報-華山論劍",
@@ -73,11 +80,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-30",
-    "close_price": 164.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 180.0,
     "est_eps_2026": -1.6
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "12月飆漲180%！12/31續鎖漲停收180元",
+      "close_price": 180.0,
+      "est_eps": -1.6,
+      "est_pe": null,
+      "content": "奧義賽博-KY創(7823)12/31續鎖漲停收180元，12月狂漲180%。估2026 EPS -1.6元、2027 -1.3元。",
+      "key_points": [
+        "12月+180%收180元漲停"
+      ]
+    },
     {
       "date": "2026-12-30",
       "source_file": "reports/12月份/萬寶晚報-12_30.pdf",

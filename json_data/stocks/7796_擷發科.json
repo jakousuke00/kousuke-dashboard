@@ -5,15 +5,24 @@
     "main_industry": "半導體與設備檢測",
     "sub_industries": [
       "六軸無人機整機",
-      "ASIC設計服務與邊緣AI晶片"
+      "ASIC設計服務與邊緣AI晶片",
+      "AI晶片設計",
+      "無人機/車載AI"
     ],
     "theme_tags": [
       "興櫃搶先爆",
       "非紅供應鏈",
       "11月營收1,733.5萬(+1,493.29%)創今年新高/連8月成長",
-      "搶攻非紅供應鏈邊緣AI與無人載具商機"
+      "搶攻非紅供應鏈邊緣AI與無人載具商機",
+      "CES 2027首發AI無人機",
+      "100%非紅供應鏈"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-興櫃搶先爆",
+        "category_mentioned": "興櫃搶先爆"
+      },
       {
         "date": "2026-12-08",
         "source": "萬寶晚報-興櫃搶先爆",
@@ -22,9 +31,22 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-08"
+    "as_of_date": "2026-12-31"
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "CES 2027首發100%非紅AI無人機系統！車載AIMS進軍美國",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "擷發科(7796)於CES 2027雙展位首發一站式AI無人機系統(關鍵零組件100%非紅供應鏈)，並以印度商轉的AIMS車載AI安全系統(TI TDA4晶片)進軍美國。",
+      "key_points": [
+        "100%非紅AI無人機系統",
+        "AIMS車載AI進軍美國"
+      ]
+    },
     {
       "date": "2026-12-08",
       "source_file": "reports/12月份/萬寶晚報-12_08.pdf",

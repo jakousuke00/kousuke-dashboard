@@ -4,16 +4,23 @@
   "industry_profile": {
     "main_industry": "陸海空運輸",
     "sub_industries": [
-      "散裝航運"
+      "散裝航運",
+      "陸海空運輸"
     ],
     "theme_tags": [
       "散裝航運",
       "遠東集團",
       "造船百億",
       "百船計畫",
-      "10月營收年增56.9%"
+      "10月營收年增56.9%",
+      "11月營收+35.1%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶產業報告-陸海空運輸",
+        "category_mentioned": "散裝航運"
+      },
       {
         "date": "2026-11-21",
         "source": "萬寶產業報告-陸海空運輸",
@@ -32,12 +39,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-21",
-    "close_price": 63.1,
+    "as_of_date": "2026-12-31",
+    "close_price": 71.4,
     "est_eps_2026": 7.7,
-    "est_pe": 9.8
+    "est_pe": 9.3
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶產業報告-1231(萬寶晚報贈品).pdf",
+      "title": "近5日漲7.37%、11月營收年增35.1%，估EPS 7.7元(PE 9.3倍)",
+      "close_price": 71.4,
+      "est_eps": 7.7,
+      "est_pe": 9.3,
+      "content": "裕民(2606)12/31收71.40元(近5日+7.37%)；11月營收年增35.1%，近5日外資賣超3,710張。估EPS 7.7元(P/E 9.3倍)。",
+      "key_points": [
+        "11月營收+35.1%",
+        "估EPS 7.7元(PE 9.3倍)"
+      ]
+    },
     {
       "date": "2026-11-21",
       "source_file": "reports/11月份/萬寶產業報告-1121(萬寶晚報贈品).pdf",

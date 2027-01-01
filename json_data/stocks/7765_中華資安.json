@@ -54,9 +54,16 @@
       "12月飆119%",
       "12/29創52週新高707元",
       "12/30資安漲停",
-      "美國加速導入PQC"
+      "美國加速導入PQC",
+      "12/31創歷史天價854元",
+      "12月飆177%"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "資安防護升級"
+      },
       {
         "date": "2026-12-30",
         "source": "萬寶晚報-華山論劍",
@@ -120,12 +127,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-30",
-    "close_price": 707.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 854.0,
     "est_eps_2026": 11.8,
-    "est_pe": 57.2
+    "est_pe": 72.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "再攻漲停飆854元歷史天價！12月漲177%、2027 EPS估13.7元",
+      "close_price": 854.0,
+      "est_eps": 11.8,
+      "est_pe": 72.4,
+      "content": "中華資安(7765)12/31再攻漲停飆歷史天價854元(12月+177%)。萬寶估2026 EPS 11.8元、2027 13.7元。",
+      "key_points": [
+        "漲停854元創歷史天價",
+        "12月+177%"
+      ]
+    },
     {
       "date": "2026-12-30",
       "source_file": "reports/12月份/萬寶晚報-12_30.pdf",

@@ -14,9 +14,16 @@
       "高殖利率資服",
       "前10月營收年增25.1%",
       "估2026 EPS 10元",
-      "12/30資安漲停"
+      "12/30資安漲停",
+      "12月漲44%",
+      "12/31漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "資安防護升級"
+      },
       {
         "date": "2026-12-30",
         "source": "萬寶晚報-華山論劍",
@@ -35,12 +42,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-30",
-    "close_price": 207.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 255.5,
     "est_eps_2026": 10.0,
-    "est_pe": 20.7
+    "est_pe": 25.6
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "12/31續漲停收255.5元(12月+44%)！2027 EPS估10.9元",
+      "close_price": 255.5,
+      "est_eps": 10.0,
+      "est_pe": 25.6,
+      "content": "敦陽科(2480)12/31漲停收255.5元(12月+44%)。估2026 EPS 10元、2027 10.9元。",
+      "key_points": [
+        "12月+44%收255.5元漲停"
+      ]
+    },
     {
       "date": "2026-12-30",
       "source_file": "reports/12月份/萬寶晚報-12_30.pdf",

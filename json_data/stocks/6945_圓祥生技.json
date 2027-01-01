@@ -14,9 +14,15 @@
       "浩鼎帶動比價效應",
       "12/9大漲9.7%收113.5元",
       "IBI302中國上市申請受理",
-      "再授權分潤15%"
+      "再授權分潤15%",
+      "雙抗AP505獲中國核准二期"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-28",
         "source": "萬寶晚報-今晚爆個股",
@@ -30,11 +36,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-28",
+    "as_of_date": "2026-12-31",
     "close_price": 113.5,
     "est_eps_2026": -4.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "雙抗AP505獲中國藥監局核准二期臨床，明年H1展開海外試驗",
+      "close_price": null,
+      "est_eps": -4.4,
+      "est_pe": null,
+      "content": "圓祥生技(6945)授權夥伴天士力獲中國藥監局核准AP505(PD-L1/VEGF雙抗)晚期膽管癌二期臨床，並於澳洲提交全球二期，規劃台韓送審2027 H1陸續展開。估EPS -4.4元。",
+      "key_points": [
+        "AP505獲中國核准二期臨床"
+      ]
+    },
     {
       "date": "2026-12-28",
       "source_file": "reports/12月份/萬寶晚報-12_28.pdf",

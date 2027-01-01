@@ -15,7 +15,8 @@
       "資安整合",
       "PQC題材",
       "資安軟體",
-      "AI資安與PQC"
+      "AI資安與PQC",
+      "資安"
     ],
     "theme_tags": [
       "12/4漲停收173元",
@@ -33,9 +34,16 @@
       "12月飆87%",
       "AI資安與PQC",
       "12月飆101%",
-      "創52週新高"
+      "創52週新高",
+      "12月漲108%",
+      "12/31漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "資安防護升級"
+      },
       {
         "date": "2026-12-23",
         "source": "萬寶晚報-精選圖表",
@@ -69,12 +77,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-23",
-    "close_price": 272.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 282.0,
     "est_eps_2026": 10.0,
-    "est_pe": 27.2
+    "est_pe": 28.2
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "12/31漲停收282元(12月+108%)！2027 EPS估12元",
+      "close_price": 282.0,
+      "est_eps": 10.0,
+      "est_pe": 28.2,
+      "content": "創泓科技(7714)12/31漲停收282元(12月+108%)。萬寶估2026 EPS 10元、2027 12元。",
+      "key_points": [
+        "12月+108%收282元漲停"
+      ]
+    },
     {
       "date": "2026-12-23",
       "source_file": "reports/12月份/萬寶晚報-12_23.pdf",

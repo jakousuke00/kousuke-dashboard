@@ -24,7 +24,8 @@
       "NAND Flash控制晶片與企業級SSD",
       "IC設計",
       "PQC後量子密碼",
-      "PQC題材"
+      "PQC題材",
+      "NB/PC產業"
     ],
     "theme_tags": [
       "NAND Flash缺貨漲價",
@@ -80,9 +81,17 @@
       "E28/E37T獲NIST CAVP證書",
       "PQC題材",
       "累計營收年增301%",
-      "上櫃法人買超金額第2"
+      "上櫃法人買超金額第2",
+      "11月營收雙創歷史同期紀錄",
+      "估PE僅4.1倍",
+      "2027企業級SSD仍缺"
     ],
     "classification_history": [
+      {
+        "date": "2027-01-01",
+        "source": "萬寶產業報告-NB/PC產業",
+        "category_mentioned": "記憶體"
+      },
       {
         "date": "2026-12-22",
         "source": "萬寶晚報-精選圖表",
@@ -161,14 +170,27 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-22",
-    "close_price": 1600.0,
+    "as_of_date": "2027-01-01",
+    "close_price": 1845.0,
     "est_eps_2026": 450.0,
-    "est_pe": 3.6,
+    "est_pe": 4.1,
     "ia_rating": "A+",
     "ia_score": 6.4
   },
   "analysis_timeline": [
+    {
+      "date": "2027-01-01",
+      "source_file": "reports/1月份/萬寶產業報告-0101(萬寶晚報贈品).pdf",
+      "title": "11月/累計營收雙創歷史紀錄(+330.3%)！估EPS 450元(PE僅4.1倍)",
+      "close_price": 1845.0,
+      "est_eps": 450.0,
+      "est_pe": 4.1,
+      "content": "群聯(8299)12/31漲2.2%收1,845.00元(近5日+18.27%)；執行長潘健成指零售SSD/PC/手機面臨高價挑戰，但2027 AI伺服器企業級SSD仍供不應求。11月營收年增330.3%、累計+301.4%雙刷歷史同期高；投信5日買6,822張，估2026 EPS 450.0元(P/E 4.1倍)。",
+      "key_points": [
+        "11月+330.3%/累計+301.4%",
+        "估2026 EPS 450元(PE 4.1倍)"
+      ]
+    },
     {
       "date": "2026-12-22",
       "source_file": "reports/12月份/萬寶晚報-12_22.pdf",

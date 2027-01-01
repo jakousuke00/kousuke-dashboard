@@ -6,15 +6,24 @@
     "sub_industries": [
       "HDI與高階光模組PCB",
       "800G光模組板",
-      "HDI板"
+      "HDI板",
+      "mSAP光模組板",
+      "高階PCB"
     ],
     "theme_tags": [
       "800G光模組HDI小量出貨",
       "2027年有望轉虧為盈",
       "10月轉盈EPS 0.02元",
-      "800G光模組小量出貨"
+      "800G光模組小量出貨",
+      "轉攻高階光通訊模組板",
+      "10月單月轉盈"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-11-24",
         "source": "萬寶晚報-今晚爆個股",
@@ -28,10 +37,23 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-24",
+    "as_of_date": "2026-12-31",
     "est_eps_2026": -2.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "南通廠mSAP轉攻光通訊模組板！已開發13家客戶、10月轉盈",
+      "close_price": null,
+      "est_eps": -2.0,
+      "est_pe": null,
+      "content": "柏承(6141)年底結束LED直顯屏，南通廠mSAP全面轉向高階光通訊模組板，開發13家客戶(3項認證/9項測試)，10月已轉盈，明年每月望有2,500-3,000萬人民幣固定訂單。年增46.00%，估EPS -2元。",
+      "key_points": [
+        "轉攻光模組板、開發13家客戶",
+        "10月轉盈，年增46%"
+      ]
+    },
     {
       "date": "2026-11-24",
       "source_file": "reports/11月份/萬寶晚報-11_24.pdf",

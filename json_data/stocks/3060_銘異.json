@@ -1,0 +1,41 @@
+{
+  "stock_id": "3060",
+  "stock_name": "銘異",
+  "industry_profile": {
+    "main_industry": "AI伺服器硬體、機構件與周邊",
+    "sub_industries": [
+      "硬碟零組件"
+    ],
+    "theme_tags": [
+      "硬碟交期拉長至52週",
+      "前三季轉盈EPS 1.33元"
+    ],
+    "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      }
+    ]
+  },
+  "latest_metrics": {
+    "as_of_date": "2026-12-31",
+    "est_eps_2026": 1.6,
+    "est_pe": 14.0
+  },
+  "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "硬碟缺貨交期拉長至52週！前三季轉盈、估EPS 1.6元(PE 14倍)",
+      "close_price": null,
+      "est_eps": 1.6,
+      "est_pe": 14.0,
+      "content": "銘異(3060)指資料中心硬碟需求未減、交期拉長至52週以上；非硬碟業務占比目標17%→20%。前三季EPS 1.33元轉盈，前11月營收43.23億(+25.7%)，法人估全年47-48億。估EPS 1.6元(PE 14倍)。",
+      "key_points": [
+        "硬碟交期拉長至52週",
+        "估EPS 1.6元(PE 14倍)"
+      ]
+    }
+  ]
+}

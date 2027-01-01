@@ -4,18 +4,43 @@
   "industry_profile": {
     "main_industry": "網通/電信與光通訊",
     "sub_industries": [
-      "電源BBU與綠能電力"
+      "電源BBU與綠能電力",
+      "BBU/電池模組",
+      "NB/PC產業"
     ],
     "theme_tags": [
       "BBU",
-      "32檔電子強股"
+      "32檔電子強股",
+      "11月營收+97.7%",
+      "近5日漲12.60%"
     ],
-    "classification_history": []
+    "classification_history": [
+      {
+        "date": "2027-01-01",
+        "source": "萬寶產業報告-NB/PC產業",
+        "category_mentioned": "NB/PC產業"
+      }
+    ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-11-11"
+    "as_of_date": "2027-01-01",
+    "close_price": 143.0,
+    "est_eps_2026": 9.0,
+    "est_pe": 15.9
   },
   "analysis_timeline": [
+    {
+      "date": "2027-01-01",
+      "source_file": "reports/1月份/萬寶產業報告-0101(萬寶晚報贈品).pdf",
+      "title": "近5日漲12.6%、11月營收翻倍+97.7%，估EPS 9元(PE 15.9倍)",
+      "close_price": 143.0,
+      "est_eps": 9.0,
+      "est_pe": 15.9,
+      "content": "新盛力(4931)收143.00元(近5日+12.60%)；11月營收年增97.7%，近5日外資賣超1,173張。估2026 EPS 9.0元(P/E 15.9倍)。",
+      "key_points": [
+        "11月+97.7%，估EPS 9元(PE 15.9倍)"
+      ]
+    },
     {
       "date": "2026-11-11",
       "source": "精選電子股表",

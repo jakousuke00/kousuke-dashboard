@@ -7,7 +7,8 @@
       "車用與AI伺服器PCB",
       "AI伺服器PCB",
       "PCB與CCL載板",
-      "低價AI/車用PCB"
+      "低價AI/車用PCB",
+      "高階多層板/HDI"
     ],
     "theme_tags": [
       "AI伺服器與ASIC PCB",
@@ -18,9 +19,15 @@
       "PCB",
       "EPS上修",
       "12/10漲停板",
-      "PCB低價股反彈領漲"
+      "PCB低價股反彈領漲",
+      "超穎砸70.4億人民幣擴泰國二期"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-10",
         "source": "萬寶晚報-華山論劍",
@@ -34,9 +41,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-10"
+    "as_of_date": "2026-12-31",
+    "close_price": 163.5,
+    "est_eps_2026": 1.2,
+    "est_pe": 136.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "旗下超穎砸70.4億人民幣擴建泰國高階PCB二期(P6/P7廠)",
+      "close_price": 163.5,
+      "est_eps": 1.2,
+      "est_pe": 136.0,
+      "content": "定穎投控(3715)12/31收163.5元(+3.81%、量20,757張)。旗下超穎電子通過泰國高階PCB二期擴建案，總投資70.4億人民幣興建P6/P7廠與精密鑽孔中心(建期30個月)，鎖定AI伺服器/交換器/AI加速卡。估EPS 1.2元(PE 136倍)。",
+      "key_points": [
+        "超穎擴泰國P6/P7廠70.4億人民幣",
+        "估EPS 1.2元(PE 136倍)"
+      ]
+    },
     {
       "date": "2026-12-10",
       "source_file": "reports/12月份/萬寶晚報-12_10.pdf",

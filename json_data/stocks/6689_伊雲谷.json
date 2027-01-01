@@ -6,15 +6,23 @@
     "sub_industries": [
       "軟體、AI Agent與資服",
       "資安系統整合",
-      "雲端服務"
+      "雲端服務",
+      "資安"
     ],
     "theme_tags": [
       "AWS雲端",
       "日本合資",
       "AI應用",
-      "前10月營收年增5.2%"
+      "前10月營收年增5.2%",
+      "12月漲26%",
+      "12/31漲停"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-Key Charts",
+        "category_mentioned": "資安防護升級"
+      },
       {
         "date": "2026-12-04",
         "source": "萬寶晚報-精選圖表",
@@ -23,12 +31,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-04",
-    "close_price": 69.4,
+    "as_of_date": "2026-12-31",
+    "close_price": 76.4,
     "est_eps_2026": 1.7,
-    "est_pe": 40.8
+    "est_pe": 44.9
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "12/31漲停收76.4元(12月+26%)！2027 EPS估1.9元",
+      "close_price": 76.4,
+      "est_eps": 1.7,
+      "est_pe": 44.9,
+      "content": "伊雲谷(6689)12/31漲停收76.4元(12月+26%)。估2026 EPS 1.7元、2027 1.9元。",
+      "key_points": [
+        "12月+26%收76.4元漲停"
+      ]
+    },
     {
       "date": "2026-12-04",
       "source_file": "reports/12月份/萬寶晚報-12_04.pdf",

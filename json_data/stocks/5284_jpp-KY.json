@@ -13,7 +13,9 @@
       "航太概念股",
       "航太-零組件",
       "機殼相關",
-      "金屬沖壓"
+      "金屬沖壓",
+      "電源機櫃",
+      "AWS供應鏈"
     ],
     "theme_tags": [
       "10月營收同期最強",
@@ -30,9 +32,15 @@
       "估P/E 8.2倍表列最低",
       "11月營收年減24.2%",
       "機殼相關",
-      "估P/E 8.4倍表列最低"
+      "估P/E 8.4倍表列最低",
+      "AWS調漲B200算力"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚HOT NEWS",
+        "category_mentioned": "AWS供應鏈"
+      },
       {
         "date": "2026-12-25",
         "source": "萬寶產業報告-機殼相關",
@@ -56,12 +64,24 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-31",
     "close_price": 150.5,
     "est_eps_2026": 18.0,
     "est_pe": 8.4
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "AWS B200算力漲10%凸顯供不應求，電源機櫃供應鏈受惠",
+      "close_price": null,
+      "est_eps": null,
+      "est_pe": null,
+      "content": "AWS今年第3度調漲AI算力價格，jpp-KY(5284)為核心電源機櫃供應商同步受惠。",
+      "key_points": [
+        "AWS電源機櫃核心供應鏈"
+      ]
+    },
     {
       "date": "2026-12-25",
       "source_file": "reports/12月份/萬寶產業報告-1225(萬寶晚報贈品).pdf",

@@ -32,9 +32,17 @@
       "盤中由黑翻紅",
       "12月外資買28,514張",
       "明年H2推400G/800G PAM4 DSP",
-      "外資連13買251.1億"
+      "外資連13買251.1億",
+      "CES三大布局",
+      "Wi-Fi 8+PQC",
+      "400G/800G RDMA"
     ],
     "classification_history": [
+      {
+        "date": "2026-12-31",
+        "source": "萬寶晚報-今晚爆個股",
+        "category_mentioned": "今晚爆個股"
+      },
       {
         "date": "2026-12-30",
         "source": "萬寶晚報-今晚產業新聞",
@@ -73,12 +81,25 @@
     ]
   },
   "latest_metrics": {
-    "as_of_date": "2026-12-30",
-    "close_price": 856.0,
+    "as_of_date": "2026-12-31",
+    "close_price": 959.0,
     "est_eps_2026": 32.0,
-    "est_pe": 26.8
+    "est_pe": 30.0
   },
   "analysis_timeline": [
+    {
+      "date": "2026-12-31",
+      "source_file": "reports/12月份/萬寶晚報-12_31.pdf",
+      "title": "CES秀三大布局！Wi-Fi 8、PQC齊發搶AI資料中心商機",
+      "close_price": 959.0,
+      "est_eps": 32.0,
+      "est_pe": 30.0,
+      "content": "瑞昱(2379)12/31收959元(+4.58%、量11,653張)。2027 CES將展出智慧影音與終端AI、高速連網與環境感知、AI資料中心三大布局，並將PQC整合至各類晶片平台(AI PC/車用/工業/人形機器人)；網通推Wi-Fi 8、邊緣AI MatriX及400G/800G RDMA連網晶片。估EPS 32元(PE 30倍)。",
+      "key_points": [
+        "Wi-Fi 8/PQC/400G-800G RDMA",
+        "估EPS 32元(PE 30倍)"
+      ]
+    },
     {
       "date": "2026-12-30",
       "source_file": "reports/12月份/萬寶晚報-12_30.pdf",
